@@ -1,0 +1,105 @@
+{"Question":"pa_lines AS ( SELECT 'C0001-H002-P009-L144' AS production_line_code UNION ALL SELECT 'C0001-H002-P009-L95' UNION ALL SELECT 'C0001-H002-P009-L109' UNION ALL SELECT 'C0001-H002-P009-L108' UNION ALL SELECT 'C0001-H002-P009-L110' UNION ALL SELECT 'C0001-H002-P009-L111' )","record_id":"reczz28g12nGAr53","问题类型":"工作沟通"}
+{"Question":"这两边线体数量对不上哎， [图片]","record_id":"reczz28g12nG8nwA","问题类型":"工作沟通"}
+{"Question":"[图片] @蔺雨桐 蔺工，这个矩阵看板的岗位捞取的是那边的数据呀，这岗位咋缺失这么多 [图片]","record_id":"reczz28g12nG7tCT","问题类型":"运维问题"}
+{"Question":"东哥，这里帮忙看下，底表咋没数据嘞~ [图片] [图片]","record_id":"reczz28g12nGA1I2","问题类型":"流程咨询"}
+{"Question":"梁工 查下这个表为啥没有数据 ```BASH select * from isc_dwd.dwd_isc_mgf_emp_info_a_h where linename like '%SMT-C9%' and position_allot_time >= timestamp'2026-11-30' ```","record_id":"reczz28g12nG7W7X","问题类型":"技术讨论"}
+{"Question":"我看一下","record_id":"reczz28g12nG7Aec","问题类型":"工作沟通"}
+{"Question":"select * from hive.isc_ods.ods_isc_spm_group_emp_link_a_h ge where ge.group_id = 124 and emp_id in (99343,101162,56494) [图片] @樊德润 樊工 isc_spm_group_emp_link 这张表 有2个员工樊的状态在2026-11-28 被改为0 了，数仓表的逻辑是status = 1，所以被过滤掉了，麻烦帮忙看一下","record_id":"reczz28g12nGA2ZA","问题类型":"工作沟通"}
+{"Question":"0 表示解绑了","record_id":"reczz28g12nG72nV","问题类型":"工作沟通"}
+{"Question":"初步看是解绑的问题 是不是没按要求绑定，我只看到夏江来在这个班组里面","record_id":"reczz28g12nGADJn","问题类型":"工作沟通"}
+{"Question":"余工，看下上面，应该是人员绑定的问题，这个人是不是解绑了","record_id":"reczz28g12nGB2tm","问题类型":"工作沟通"}
+{"Question":"有绑定呀 [图片]","record_id":"reczz28g12nGAraZ","问题类型":"工作沟通"}
+{"Question":"看这里","record_id":"reczz28g12nGAaND","问题类型":"工作沟通"}
+{"Question":"岗位名称没有同步跟人员绑定关联吗？","record_id":"reczz28g12nGAocC","问题类型":"工作沟通"}
+{"Question":"振东，你待会帮我报下吧 我这不太方便","record_id":"reczz28g12nG9QaD","问题类型":"工作沟通"}
+{"Question":"我也不在[笑哭]","record_id":"reczz28g12nGA5Ot","问题类型":"工作沟通"}
+{"Question":"到你了","record_id":"reczz28g12nG8ZlP","问题类型":"工作沟通"}
+{"Question":"我这忙着呢 [笑哭]","record_id":"reczz28g12nG9bfZ","问题类型":"工作沟通"}
+{"Question":"金工说啥没","record_id":"reczz28g12nG8QhP","问题类型":"工作沟通"}
+{"Question":"没说啥 直接跳到马老师讲了 你啥时候回来[笑哭]","record_id":"reczz28g12nG8Ml5","问题类型":"工作沟通"}
+{"Question":"好的好的，多呆两天","record_id":"reczz28g12nG7mmA","问题类型":"工作沟通"}
+{"Question":"困死了","record_id":"reczz28g12nG90dc","问题类型":"工作沟通"}
+{"Question":"好好陪陪，感情增温[满月脸] 昨晚我儿子一点才睡，把我困成狗[捂脸]","record_id":"reczz28g12nG7Aey","问题类型":"工作沟通"}
+{"Question":"我昨晚就睡了2个小时 这两天都没怎么睡","record_id":"reczz28g12nGALyL","问题类型":"流程咨询"}
+{"Question":"你比我惨[尬笑] 再坚持两天 回来有1个月补补","record_id":"reczz28g12nG8ZDi","问题类型":"工作沟通"}
+{"Question":"你在苏州呢吗","record_id":"reczz28g12nG7Jw2","问题类型":"工作沟通"}
+{"Question":"[惊呆] 冯工他们去南京了 之前说叫你一起 老金也没去？","record_id":"reczz28g12nG9cc1","问题类型":"工作沟通"}
+{"Question":"金工没去 没喊我呢","record_id":"reczz28g12nG7Voc","问题类型":"工作沟通"}
+{"Question":"那冯工和谁去的[笑哭]","record_id":"reczz28g12nG8Md2","问题类型":"工作沟通"}
+{"Question":"万工？","record_id":"reczz28g12nG9EGR","问题类型":"工作沟通"}
+{"Question":"那能谈啥","record_id":"reczz28g12nG89WK","问题类型":"工作沟通"}
+{"Question":"老板之间先对齐方向，达成共识[笑哭]","record_id":"reczz28g12nG8JmR","问题类型":"工作沟通"}
+{"Question":"上周五那个会结论是啥","record_id":"reczz28g12nG9wHU","问题类型":"工作沟通"}
+{"Question":"没有结论","record_id":"reczz28g12nG83YI","问题类型":"工作沟通"}
+{"Question":"咋何老师还给驱控写了一页BP规划","record_id":"reczz28g12nG9Q8Y","问题类型":"流程咨询"}
+{"Question":"光聊班组聊了一小时 何老师的材料出的真快[笑哭] 南京IFG会开始了 你上不？","record_id":"reczz28g12nG93WZ","问题类型":"工作沟通"}
+{"Question":"不上，都没叫我","record_id":"reczz28g12nG96jv","问题类型":"工作沟通"}
+{"Question":"把我拉会上了","record_id":"reczz28g12nG9Hgg","问题类型":"工作沟通"}
+{"Question":"[图片] 能不快吗","record_id":"reczz28g12nG9RBy","问题类型":"工作沟通"}
+{"Question":"曹丽最近有什么事吗","record_id":"reczz28g12nG8P83","问题类型":"工作沟通"}
+{"Question":"接线测完了，没啥重要测试任务了","record_id":"reczz28g12nG75Xw","问题类型":"工作沟通"}
+{"Question":"那我让她去驱控视觉检测项目做数据标注去了","record_id":"reczz28g12nGAKQN","问题类型":"工作沟通"}
+{"Question":"可以啊，找点活给她干，不然有危机感","record_id":"reczz28g12nG8jwJ","问题类型":"工作沟通"}
+{"Question":"MNK和业务快吵起来了，MNK想让业务去标注，业务说他们没人[笑哭] 最后只能我们想办法","record_id":"reczz28g12nG90kh","问题类型":"工作沟通"}
+{"Question":"[笑哭]最怕这种，做些东西，一定要考虑业务投入成本 本身忙的跟哈士奇一样，还得干一些吃力不讨好的活 MNK谁吵的[笑哭]","record_id":"reczz28g12nGADDO","问题类型":"工作沟通"}
+{"Question":"这东西咋说呢，从两边看都有道理 业务觉得MNK的系统不智能，希望能标个几张后面能自动识别，MNK的意思至少要标100+","record_id":"reczz28g12nG8zr4","问题类型":"产品需求"}
+{"Question":"[尬笑]让我，我也崩溃 应该标注几个案例后，后面自动识别，然后微调就行","record_id":"reczz28g12nG6wXM","问题类型":"运维问题"}
+{"Question":"哎，那没办法，这明年的平台我都不知道要咋做了","record_id":"reczz28g12nG7ZVc","问题类型":"流程咨询"}
+{"Question":"此前看石峰在那标注，我看都看疯了 是有这种工具的，让MNK找找，后面我们用[满月脸]","record_id":"reczz28g12nG722D","问题类型":"工具使用"}
+{"Question":"大传动高压测试上电前接线自互检群 2026-11-30 共上报 13 条自检/通报记录（涉及项目：万华化学、约克、南通寅燊、内蒙古圣通、河北梦合信、德汇智能 等）","record_id":"reczz28g12nGB2tM","问题类型":"工作沟通"}
+{"Question":"拉我进群","record_id":"reczz28g12nG9YlW","问题类型":"工作沟通"}
+{"Question":"[图片] 现在我一配置完参数它运行会报错，说是**hdfsplusreader spark 模式下，常量列不会自动追加 AS 别名，相同常量值会导致列名重复**","record_id":"reczz28g12oUaA6d","问题类型":"开发问题"}
+{"Question":"陈兄，咱们ISC PaaS有UAT环境吗？","record_id":"reczz28g12oUXqfC","问题类型":"工具使用"}
+{"Question":"咱们协同平台，好像没发布uat [泪奔] 这和其他领域咋对接 别人要咱们uat的客户端","record_id":"reczz28g12oUXviF","问题类型":"流程咨询"}
+{"Question":"直接在集团paas UAT对接啊","record_id":"reczz28g12oUZ8ds","问题类型":"工具使用"}
+{"Question":"好主意","record_id":"reczz28g12oUXNaH","问题类型":"工作沟通"}
+{"Question":"Claw内置浏览器下载的文件 无法打开路径、文件也无法打开，点击后无反应 [图片]","record_id":"reczz28g12oUWXSC","问题类型":"工具使用"}
+{"Question":"从内置浏览器下载OA上的文件吗","record_id":"reczz28g12oUW6eX","问题类型":"工具使用"}
+{"Question":"这个问题我先记录一下，有验证结果联系你。","record_id":"reczz28g12oUWoag","问题类型":"工作沟通"}
+{"Question":"更新后的InoClaw经常出现鼠标点击/滚动无响应 是出BUG了还是我的打开方式有问题啊? 在左侧工作目录里表现尤为明显","record_id":"reczz28g12oUXd9v","问题类型":"开发问题"}
+{"Question":"这个问题我们正在验证排查","record_id":"reczz28g12oUWRWI","问题类型":"运维问题"}
+{"Question":"模型崩了 [图片]","record_id":"reczz28g12oUYSjq","问题类型":"运维问题"}
+{"Question":"稍等 我们看下","record_id":"reczz28g12oUX6Ro","问题类型":"工作沟通"}
+{"Question":"[图片] 这个有谁可以帮忙看看吗","record_id":"reczz28g12oUXVwi","问题类型":"工作沟通"}
+{"Question":":Lark_Emoji_Facepalm_0:好像宕机了? [图片]","record_id":"reczz28g12oUWqBt","问题类型":"运维问题"}
+{"Question":"inoclaw，已读不回","record_id":"reczz28g12oUZ9Z8","问题类型":"工作沟通"}
+{"Question":"在看 稍等","record_id":"reczz28g12oUZNLA","问题类型":"工作沟通"}
+{"Question":"[图片] 也出现了","record_id":"reczz28g12oUZUxz","问题类型":"工作沟通"}
+{"Question":"大家再试下","record_id":"reczz28g12oUXSL6","问题类型":"工作沟通"}
+{"Question":"已恢复使用[抱拳][送你小红花]","record_id":"reczz28g12oUZCxF","问题类型":"运维问题"}
+{"Question":"仪表盘不同指标能否共用Y轴","record_id":"reczz28g12oUY1zU","问题类型":"产品需求"}
+{"Question":"在可视化建模中预览过滤和直接过滤数据显示不一致（同样是全量数据）","record_id":"reczz28g12oUZj5Q","问题类型":"运维问题"}
+{"Question":"可视化建模运行超时","record_id":"reczz28g12oUZZes","问题类型":"运维问题"}
+{"Question":"筛选项值与明细不一致","record_id":"reczz28g12oUWerD","问题类型":"运维问题"}
+{"Question":"用户属性内新增数据集同步的属性，重复值怎么去重","record_id":"reczz28g12oUXMMI","问题类型":"开发问题"}
+{"Question":"透视表中能否在组织名称和实际值中间加一列固定的目标值","record_id":"reczz28g12oUYIQ8","问题类型":"产品需求"}
+{"Question":"振东，冯工和我们来南京了，顺便和IFG交流一下，我把你拉到会上了，你参加一下 刘宏宇今天请假了？","record_id":"reczz28g12oUXLYf","问题类型":"工作沟通"}
+{"Question":"好的，万工 宏宇有事，我看他有时间吗","record_id":"reczz28g12oUYYiP","问题类型":"工作沟通"}
+{"Question":"不需要了，你听听就可以了。如果有需求我再电话联系你","record_id":"reczz28g12oUZV2b","问题类型":"产品需求"}
+{"Question":"好嘞OK","record_id":"reczz28g12oUXUnL","问题类型":"工作沟通"}
+{"Question":"[文件:应用系统部10月报-2026.pptx] 各位同事，又要更新月报啦，请各位按照如上模板更新月报后发给我汇总，并请各位在下周三（12月9号）下班前完成月报更新[碰拳]","record_id":"reczz28g12oUXgDD","问题类型":"工作沟通"}
+{"Question":"袁工，测试环境 ISC-SDC-SHJXSJ-CLIENT 也帮忙加一下鹰峰的那两个接口呗，感谢🙏","record_id":"reczz28g12oUWlqs","问题类型":"工具使用"}
+{"Question":"我来加","record_id":"reczz28g12oUZ5FK","问题类型":"工作沟通"}
+{"Question":"订单异常AI项目的问题，我们内部再复盘一下 看看接下来要怎么做","record_id":"reczz28g12oUZgJ4","问题类型":"运维问题"}
+{"Question":"基于OMS 回复的那些问题，我们这一侧要怎么做？ 改数据源吗？","record_id":"reczz28g12oUYVHr","问题类型":"流程咨询"}
+{"Question":"现在的问题改数据源也解决不了","record_id":"reczz28g12oUYQIC","问题类型":"工作沟通"}
+{"Question":"那就只能OMS 改造了？ 还有就是它那边推动数据质量改善 我们下午几个人先内部对齐下吧，看看接下来要怎么做 沈霜已经发了会议邀请了 我们内部对齐后，再跟老金对齐，需要老金怎么做","record_id":"reczz28g12oUWrFy","问题类型":"流程咨询"}
+{"Question":"除了计划那边有些数据没和OMS对接上以外，其他不是说都是订单统筹操作问题吗","record_id":"reczz28g12oUW5UL","问题类型":"工作沟通"}
+{"Question":"我觉得他们没有真正分析出问题 那个承诺上线时间的数据流，是订单统筹维护的，还是他们直接在MES 里面取的？ <p>还有那个数据总是为空的这件事情，他们说是业务解决方案如此</p> 那他们的业务解决方案如此，那我们该怎么办[笑哭] [文件:AI异常调查-OMS回复.xlsx] 这两条 第三条，WMS 里面也是显示已入库，为啥OMS 里面就是未入库","record_id":"reczz28g12oUYv4W","问题类型":"运维问题"}
+{"Question":"时间倒挂还是有问题，oms供应商把问题抛给业务了，说他们没有把规则考虑全 <p>此前承诺上线时间为空确实是供应商开发的问题</p>","record_id":"reczz28g12oUWytm","问题类型":"流程咨询"}
+{"Question":"他们回复的是业务维护错了 是订单统筹维护错了 这是他们顾问的回复","record_id":"reczz28g12oUXRX0","问题类型":"工作沟通"}
+{"Question":"行吧，那就都录入和规则的问题","record_id":"reczz28g12oUW4s7","问题类型":"流程咨询"}
+{"Question":"我们下午对齐下，看看下一步我们这一侧下一步的措施，达成共识后找老板","record_id":"reczz28g12oUYCDc","问题类型":"工作沟通"}
+{"Question":"明天本体那个会改到周三之后吧，我明天还在回去的路上","record_id":"reczz28g12oUXO9r","问题类型":"工作沟通"}
+{"Question":"老金咋没去南京","record_id":"reczz28g12oUZnPt","问题类型":"流程咨询"}
+{"Question":"明天，老板也不在 后天，他也不在 他去安徽","record_id":"reczz28g12oUa2Ej","问题类型":"工作沟通"}
+{"Question":"[图片] 企业版TRAE挂了吗","record_id":"reczz28g12oUXwgz","问题类型":"工作沟通"}
+{"Question":"trae企业版咋回事，都用不了","record_id":"reczz28g12oUZiYq","问题类型":"流程咨询"}
+{"Question":"trae 的以前任务在任务栏里怎么都不显示了","record_id":"reczz28g12oUX1Fv","问题类型":"流程咨询"}
+{"Question":"关于AI接线检测二期（2027年），以下是我的需求，几位看下是否有其它需求 1. AI接线检测覆盖所有机型，内置和外置柜； 2. 升级流程覆盖手工电票； 3. 检测作为必过站工序，数据上传MES过站； 4. 增加开关柜检测人工确认选项； 5. 拉通供应商，优化标签材料，提升检测准确性； @周志毅 @龚有铭 @张金超 @郑福天 [图片]","record_id":"reczz28g12oUXnEV","问题类型":"产品需求"}
+{"Question":" 以下是第三周AI检测结果通报如下： 1.总检测台数为：65台。 [2.AI](http://2.ai/)一次检测合格为：49台。 [3.AI](http://3.ai/)二次检测合格为：12台。 [4.AI](http://4.ai/)三次检测合格为：1台。 5.人工检测为：3台。 [6.AI](http://6.ai/)一次通过率为：75.38%。 [7.AI](http://7.ai/)二次通过率为：93.85%。 [8.AI](http://8.ai/)三次通过率为：95.38%。 [图片] 第一周，AI三次检测平均通过率：53.33%（7天数据） 第二周，AI三次检测平均通过率：81.63%（7天数据） 第三周，AI三次检测平均通过率：95.38%（7天数据）","record_id":"reczz28g12oUXLsa","问题类型":"工作沟通"}
+{"Question":"<forwarded_messages> [2026-11-30T14:25:16+08:00] 韩梓琪: @邱治钧 采购降本 paas接口uat环境：https://paas-uat-api.inovance.com/hitf/v2p/rest/invoke/SFpFUk86QklfSUZTX1VBVDpBRE1QVVJSRURVQ0VDQ09TVFRFQU1ETVNBVklOR1Y= [2026-11-30T14:25:36+08:00] 韩梓琪: https://inovance.feishu.cn/wiki/WyrcwIqJEiOF8dkdLrvc8ivMn7g [2026-11-30T14:26:27+08:00] 韩梓琪: 客户端发我，我给开一下权限 </forwarded_messages> <p>牛老师这个是怎么接 他要的什么客户端</p>","record_id":"reczz28g12pPbe4S","问题类型":"流程咨询"}
+{"Question":"ISC-SMDB-CLIENT","record_id":"reczz28g12pPbT3q","问题类型":"工作沟通"}
+{"Question":"<p>系统简称：人员技能矩阵的看板</p><p>英文简称：SMDB- Skills Matrix Dashboard</p><p>ISC-SMDB-CLIENT</p>","record_id":"reczz28g12pPbdig","问题类型":"工作沟通"}
+{"Question":"系统简称：采购降本看板 英文简称：PCRD - Procurement Cost Reduction Dashboard 系统编码：ISC-PCRD-CLIENT","record_id":"reczz28g12pPbP9m","问题类型":"工作沟通"}
+{"Question":"系统简称：采购降本看板 英文简称：PCRD - Procurement Cost Reduction Dashboard 系统编码：ISC-PCRD-CLIENT clientId：ISC-PCRD-CLIENT clientSecret：dMrfz3sX8qcmZ2cT **Token获取：** 1. 生产环境：[https://api.inovance.com/plt/oauth/oauth/token](https://api.inovance.com/plt/oauth/oauth/token) 2. 测试环境：[https://paas-test-api.inovance.com/oauth/oauth/token](https://paas-test-api.inovance.com/oauth/oauth/token) [图片]","record_id":"reczz28g12pPcHiI","问题类型":"工具使用"}
