@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_57a552e139fdb539be4269f26dc3f510",
+        "content": "\u003ccard title=\"可视化建模任务运行监控\"\u003e\n报警规则：执行失败\n任务名称：[叫料指令](https://ssda.inovance.com/bi/#/prep/dataPrep/detail/381?activeTab=execution_record\u0026appId=3)\n任务id：381\n输出节点：输出数据集_1\n业务日期：2026-12-08 00:00:00\n\u003c/card\u003e",
+        "create_time": "2026-12-09 04:06",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_57a552e139fdb539be4269f26dc3f510\u0026position=425",
+        "message_id": "om_x100b7eb27d5fd0acc491a083fb1b3dc",
+        "message_position": "425",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a8976a6ec8fe900b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "自助数据分析",
+          "open_bot_id": "ou_0a621ee35af66dc346cfe7e7ff730a07",
+          "sender_i18n_names": {
+            "en_us": "自助数据分析",
+            "zh_cn": "自助数据分析"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_57a552e139fdb539be4269f26dc3f510",
+        "content": "\u003ccard title=\"可视化建模任务运行监控\"\u003e\n报警规则：执行失败\n任务名称：[叫料指令](https://ssda.inovance.com/bi/#/prep/dataPrep/detail/381?activeTab=execution_record\u0026appId=3)\n任务id：381\n输出节点：输出数据集_1\n业务日期：2026-12-08 00:00:00\n\u003c/card\u003e",
+        "create_time": "2026-12-09 10:49",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_57a552e139fdb539be4269f26dc3f510\u0026position=426",
+        "message_id": "om_x100b7eb852a704b4c0cbaf35163dc64",
+        "message_position": "426",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a8976a6ec8fe900b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "自助数据分析",
+          "open_bot_id": "ou_0a621ee35af66dc346cfe7e7ff730a07",
+          "sender_i18n_names": {
+            "en_us": "自助数据分析",
+            "zh_cn": "自助数据分析"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 2
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 2
+    }
+  }
+}

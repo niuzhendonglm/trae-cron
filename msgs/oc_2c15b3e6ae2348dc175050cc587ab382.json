@@ -1,0 +1,91 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_2c15b3e6ae2348dc175050cc587ab382",
+        "content": "\u003ccard title=\"打卡记录\"\u003e\n**账号**\n10068181\n\n**时间**\n2026-12-09 08:28:03\n\n**地点**\nB3-1F东南角考勤\n📝 10分钟内的多次考勤不会重复提醒\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:28",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2c15b3e6ae2348dc175050cc587ab382\u0026position=910",
+        "message_id": "om_x100b7ebe47af2cb0c0b7258e818fdb3",
+        "message_position": "910",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3a0d2f81839d00b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "我的HR自助",
+          "open_bot_id": "ou_91e3a8a4be0ba2877a11d558467ce735",
+          "sender_i18n_names": {
+            "en_us": "HR self",
+            "zh_cn": "我的HR自助"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_2c15b3e6ae2348dc175050cc587ab382",
+        "content": "您好：系统检测到您2026-12-07考勤存在旷工，请及时处理。",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2c15b3e6ae2348dc175050cc587ab382\u0026position=911",
+        "message_id": "om_x100b7ebeedbbecb8c08742383283d8c",
+        "message_position": "911",
+        "msg_type": "text",
+        "sender": {
+          "id": "cli_a3a0d2f81839d00b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "我的HR自助",
+          "open_bot_id": "ou_91e3a8a4be0ba2877a11d558467ce735",
+          "sender_i18n_names": {
+            "en_us": "HR self",
+            "zh_cn": "我的HR自助"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:09",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_2c15b3e6ae2348dc175050cc587ab382",
+        "content": "\u003ccard title=\"打卡记录\"\u003e\n**账号**\n10068181\n\n**时间**\n2026-12-09 23:49:25\n\n**地点**\nB5-1F-20大厅电梯厅入口2考勤\n📝 10分钟内的多次考勤不会重复提醒\n\u003c/card\u003e",
+        "create_time": "2026-12-09 23:49",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2c15b3e6ae2348dc175050cc587ab382\u0026position=912",
+        "message_id": "om_x100b7ea3c6bbaca4df18f26916e77f1",
+        "message_position": "912",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3a0d2f81839d00b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "我的HR自助",
+          "open_bot_id": "ou_91e3a8a4be0ba2877a11d558467ce735",
+          "sender_i18n_names": {
+            "en_us": "HR self",
+            "zh_cn": "我的HR自助"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

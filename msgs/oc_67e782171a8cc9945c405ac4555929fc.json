@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_67e782171a8cc9945c405ac4555929fc",
+        "content": "![Image](img_v3_02187_9649ac0f-528d-4031-b107-6e230a19929g)\nhdfsplusreader spark 模式下，常量列不会自动追加 AS 别名，相同常量值会导致列名重复@杜彦永 之前跟杜老师也讲过，说这个是bug，什么时间可以修复？",
+        "create_time": "2026-12-09 11:12",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_e8afce6057f334dd46762f0047b88c03",
+            "key": "@_user_1",
+            "name": "杜彦永"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_67e782171a8cc9945c405ac4555929fc\u0026position=1656",
+        "message_id": "om_x100b7eb83ed608b0c3868bef144aea1",
+        "message_position": "1656",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_f2f82c42b985f76e7fe220194668f74f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张昌龙",
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:12",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

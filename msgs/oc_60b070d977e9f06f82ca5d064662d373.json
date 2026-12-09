@@ -1,0 +1,300 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "张泽军 invited 章育宣 to the group. New members can view all chat history.",
+        "create_time": "2026-12-09 17:08",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=68",
+        "message_id": "om_x100b7ea5e7471cacc3a62c59f509c33",
+        "message_position": "68",
+        "msg_type": "system",
+        "sender": {
+          "id": "",
+          "id_type": "",
+          "sender_type": "",
+          "tenant_key": ""
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@王帅飞 王工，我请教下，std_isc_mgf_delay_info_abnormal_base_info_a_d表要同步到Doris，我应该给哪边提需求",
+        "create_time": "2026-12-09 17:09",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_d341aeef71663ccabfc57ca8fd9679c1",
+            "key": "@_user_1",
+            "name": "王帅飞"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=69",
+        "message_id": "om_x100b7ea5e26bc8b0cf1105f2ecef696",
+        "message_position": "69",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张泽军",
+          "sender_i18n_names": {
+            "en_us": "zhangzejun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:09",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@张泽军 @杜彦永 杜老师，这个是数据开发这边负责吧",
+        "create_time": "2026-12-09 17:12",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+            "key": "@_user_1",
+            "name": "张泽军"
+          },
+          {
+            "id": "ou_e8afce6057f334dd46762f0047b88c03",
+            "key": "@_user_2",
+            "name": "杜彦永"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=70",
+        "message_id": "om_x100b7ea5f9ab6cacc4e830cf734b78c",
+        "message_position": "70",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea5e26bc8b0cf1105f2ecef696",
+        "sender": {
+          "id": "ou_d341aeef71663ccabfc57ca8fd9679c1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "王帅飞",
+          "sender_i18n_names": {
+            "en_us": "wangshuaifei"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:12",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@王帅飞 数据开发是谁，STD不直接提供消费",
+        "create_time": "2026-12-09 17:20",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_d341aeef71663ccabfc57ca8fd9679c1",
+            "key": "@_user_1",
+            "name": "王帅飞"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=71",
+        "message_id": "om_x100b7ea59bfa94a4df12b2ee03aad38",
+        "message_position": "71",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea5f9ab6cacc4e830cf734b78c",
+        "sender": {
+          "id": "ou_e8afce6057f334dd46762f0047b88c03",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杜彦永",
+          "sender_i18n_names": {
+            "en_us": "duyanyong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@牛振东 振东，这一块是不是你们负责",
+        "create_time": "2026-12-09 17:20",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_635008cc2affc45d23de666f2e7e7446",
+            "key": "@_user_1",
+            "name": "牛振东"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=72",
+        "message_id": "om_x100b7ea5994964a0cea4736148f9308",
+        "message_position": "72",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea5e26bc8b0cf1105f2ecef696",
+        "sender": {
+          "id": "ou_ce913959d9725774178dcf3b4bebdb91",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "郑庆云",
+          "sender_i18n_names": {
+            "en_us": "zhengqingyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "想开DataWind数据集权限做图表的话，应该怎么用std_isc_mgf_delay_info_abnormal_base_info_a_d表",
+        "create_time": "2026-12-09 17:34",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=73",
+        "message_id": "om_x100b7ea646287cb0cfb2afa5a1f6467",
+        "message_position": "73",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张泽军",
+          "sender_i18n_names": {
+            "en_us": "zhangzejun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@张泽军 张工，消费场景是什么？按平台要求，STD不能消费，需要结合原本宽表。",
+        "create_time": "2026-12-09 17:58",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+            "key": "@_user_1",
+            "name": "张泽军"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=74",
+        "message_id": "om_x100b7ea62a6a38bcceb45eab5521a6d",
+        "message_position": "74",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea5994964a0cea4736148f9308",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:58",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "https://inovance.feishu.cn/wiki/MmO4wSb98iw03ckoKGFcOmNcnFe",
+        "create_time": "2026-12-09 18:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=75",
+        "message_id": "om_x100b7ea6333e4100ce5c545f3bcad5a",
+        "message_position": "75",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张泽军",
+          "sender_i18n_names": {
+            "en_us": "zhangzejun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@牛振东 场景如文档",
+        "create_time": "2026-12-09 18:10",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_635008cc2affc45d23de666f2e7e7446",
+            "key": "@_user_1",
+            "name": "牛振东"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=76",
+        "message_id": "om_x100b7ea6de9978accd0938a083509dd",
+        "message_position": "76",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea62a6a38bcceb45eab5521a6d",
+        "sender": {
+          "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张泽军",
+          "sender_i18n_names": {
+            "en_us": "zhangzejun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:10",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_60b070d977e9f06f82ca5d064662d373",
+        "content": "@张泽军 原本延误报表用的是isc_dwd.dwd_isc_suzhou_abnormal_break_analysis_a_h，是缺字段吗？",
+        "create_time": "2026-12-09 18:29",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_a316e3d14f771f7fe1d2b060a70174d1",
+            "key": "@_user_1",
+            "name": "张泽军"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_60b070d977e9f06f82ca5d064662d373\u0026position=77",
+        "message_id": "om_x100b7ea694e5a0b0ce72061784a6b4d",
+        "message_position": "77",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ea6de9978accd0938a083509dd",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:29",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 10
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 10
+    }
+  }
+}

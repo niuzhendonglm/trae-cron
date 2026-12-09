@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_a18489656f10b14ef7e83f0449bd97dc",
+        "content": "@刘嫣然 刘工，精翔在问正式环境的地址，是不是我们还要申请",
+        "create_time": "2026-12-09 10:35",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_f31588c287e3b2237d964c7e77a4fe58",
+            "key": "@_user_1",
+            "name": "刘嫣然"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a18489656f10b14ef7e83f0449bd97dc\u0026position=89",
+        "message_id": "om_x100b7ebfab02f0acdf009404887150a",
+        "message_position": "89",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9aec84095f0b2b261cdfe03c731ae90a",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "王文义",
+          "sender_i18n_names": {
+            "en_us": "wangwenyi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:35",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_a18489656f10b14ef7e83f0449bd97dc",
+        "content": "测试都没通过呢",
+        "create_time": "2026-12-09 10:35",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a18489656f10b14ef7e83f0449bd97dc\u0026position=90",
+        "message_id": "om_x100b7ebfa9c308b8dfb9748389082b7",
+        "message_position": "90",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f31588c287e3b2237d964c7e77a4fe58",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘嫣然",
+          "sender_i18n_names": {
+            "en_us": "Ann Liu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_a18489656f10b14ef7e83f0449bd97dc",
+        "content": "现在先别给正式环境地址",
+        "create_time": "2026-12-09 10:35",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a18489656f10b14ef7e83f0449bd97dc\u0026position=91",
+        "message_id": "om_x100b7ebfa96124a0df18beb19643216",
+        "message_position": "91",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f31588c287e3b2237d964c7e77a4fe58",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘嫣然",
+          "sender_i18n_names": {
+            "en_us": "Ann Liu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

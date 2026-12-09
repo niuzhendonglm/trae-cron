@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_4269b1021820521691206abefec4e381",
+        "content": "方工，本体给我开个权限哈[碰拳]",
+        "create_time": "2026-12-09 17:48",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4269b1021820521691206abefec4e381\u0026position=285",
+        "message_id": "om_x100b7ea670b37484cf32afee108d78e",
+        "message_position": "285",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4269b1021820521691206abefec4e381",
+        "content": "我给你创建一个 ISC本体验证 项目空间",
+        "create_time": "2026-12-09 17:55",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4269b1021820521691206abefec4e381\u0026position=286",
+        "message_id": "om_x100b7ea61402f0a0cf3bcac907ebf49",
+        "message_position": "286",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_a61165efe52b2aa30b25b21441a35aef",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "方智",
+          "sender_i18n_names": {
+            "en_us": "fangzhi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:55",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4269b1021820521691206abefec4e381",
+        "content": "可以的",
+        "create_time": "2026-12-09 17:56",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4269b1021820521691206abefec4e381\u0026position=287",
+        "message_id": "om_x100b7ea612eee8b4b09227396261a9e",
+        "message_position": "287",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

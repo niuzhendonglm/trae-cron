@@ -1,0 +1,1541 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：约克\n二、SN:01283225PUC10004（第1台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 09:46",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83449",
+        "message_id": "om_x100b7ebf61467cacdfba9dd7d2502f2",
+        "message_position": "83449",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:46",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_eb20c027-0e59-43ec-a3b8-fbe40f3aee2g]",
+        "create_time": "2026-12-09 09:46",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83450",
+        "message_id": "om_x100b7ebf613d4480c4b664c0c34b118",
+        "message_position": "83450",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:46",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b1025b58-d7dd-40d9-b31e-9a97b7d2800g]",
+        "create_time": "2026-12-09 09:46",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83451",
+        "message_id": "om_x100b7ebf613818acc130a56c0495690",
+        "message_position": "83451",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:46",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：大连汇川\n二、SN:01283362PUC10008（第2台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 09:47",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83452",
+        "message_id": "om_x100b7ebf7ca914a4c1305565137f013",
+        "message_position": "83452",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:47",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_e20caa4a-c785-4657-bdb6-9c9df35c805g]",
+        "create_time": "2026-12-09 09:47",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83453",
+        "message_id": "om_x100b7ebf7c01d4b8c1b4ea55a679294",
+        "message_position": "83453",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:47",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_e7c90ab8-d5f0-4f6a-81ee-7c23f3b2cd2g]",
+        "create_time": "2026-12-09 09:47",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83454",
+        "message_id": "om_x100b7ebf7c1cd8a4dc0c0d3717c18e3",
+        "message_position": "83454",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：烟台欧能\n二、SN:01283297PUC10004（第3台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 10:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83455",
+        "message_id": "om_x100b7ebf2d15d0acb370daabc2ac32a",
+        "message_position": "83455",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:00",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_c797c4b7-7b09-4989-8205-5b54be5de61g]",
+        "create_time": "2026-12-09 10:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83456",
+        "message_id": "om_x100b7ebf2a5f58b4b4cecf18a34d144",
+        "message_position": "83456",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:00",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_48cc4a53-cf0d-4e5c-a11c-d93ad3695c9g]",
+        "create_time": "2026-12-09 10:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83457",
+        "message_id": "om_x100b7ebf2a0e08b8b32eca7e23c248d",
+        "message_position": "83457",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:00",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_0246fd6d-5336-41d9-891c-4af45f59d77g]",
+        "create_time": "2026-12-09 10:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83458",
+        "message_id": "om_x100b7ebf2a268ca0b37704722a74fd1",
+        "message_position": "83458",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:00",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：烟台欧能\n二、SN:01283197PUC10016（第4台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 10:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83459",
+        "message_id": "om_x100b7ebf248544bccd1972629d41e18",
+        "message_position": "83459",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:02",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b489b229-4504-4fdf-a73d-5a0410c4911g]",
+        "create_time": "2026-12-09 10:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83460",
+        "message_id": "om_x100b7ebf25c904a0c13b556ccc5f03e",
+        "message_position": "83460",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_3116a7aa-041a-47a0-904e-8394381573bg]",
+        "create_time": "2026-12-09 10:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83461",
+        "message_id": "om_x100b7ebf25e1b4b4b0f0043ebb37884",
+        "message_position": "83461",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:02",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_956c78af-c3d7-473c-9344-68d01b18ff2g]",
+        "create_time": "2026-12-09 10:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83462",
+        "message_id": "om_x100b7ebf25864518df7533696586bb4",
+        "message_position": "83462",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:02",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：万华化学\n二、SN:01283592PUC10006（第5台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 10:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83463",
+        "message_id": "om_x100b7ebf39ae9ca8cea915c9cfe5828",
+        "message_position": "83463",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:05",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_5620a76a-0324-491c-8fc5-bbcadf19454g]",
+        "create_time": "2026-12-09 10:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83464",
+        "message_id": "om_x100b7ebf390f20a8cea1eadf274c41a",
+        "message_position": "83464",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:05",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_220b86dc-282c-479f-a4f7-96bb21f6c72g]",
+        "create_time": "2026-12-09 10:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83465",
+        "message_id": "om_x100b7ebf390a4ca8b3ea13a0729a5d4",
+        "message_position": "83465",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_02f857a0-c96d-48d9-9e80-1672eb38a0fg]",
+        "create_time": "2026-12-09 10:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83466",
+        "message_id": "om_x100b7ebf390004bccf1948b91a7ce62",
+        "message_position": "83466",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：万华化学\n二、SN:01283592PUC10007（第6台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 11:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83467",
+        "message_id": "om_x100b7eb8081edcb8b3e062b3c3a5f6d",
+        "message_position": "83467",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:01",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_0fda03a3-c12a-4fab-afd0-d9af14cbe50g]",
+        "create_time": "2026-12-09 11:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83468",
+        "message_id": "om_x100b7eb809b84898cebe1ee5484e9a5",
+        "message_position": "83468",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:01",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_969ad51a-2200-4418-a060-9cd08ce5eeag]",
+        "create_time": "2026-12-09 11:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83469",
+        "message_id": "om_x100b7eb8097a0884cec046aa5141adf",
+        "message_position": "83469",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:01",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_7918736d-e95c-46d0-877d-bbe3e2a4e2dg]",
+        "create_time": "2026-12-09 11:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83470",
+        "message_id": "om_x100b7eb80939e8bcc4c248fefdca21b",
+        "message_position": "83470",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:01",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Invalid text JSON]",
+        "create_time": "2026-12-09 11:05",
+        "deleted": true,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83471",
+        "message_id": "om_x100b7eb81b3c1ca0de839be913d2ec8",
+        "message_position": "83471",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_51bf794a870c16f2bdffc111429359de",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "陈秀迪",
+          "sender_i18n_names": {
+            "en_us": "chenxiudi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:05",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b05f651c-4f06-47ec-aa48-2e86c0602e5g]",
+        "create_time": "2026-12-09 11:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83472",
+        "message_id": "om_x100b7eb81997b4bcde123804e0416b4",
+        "message_position": "83472",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "以上上电照片中标签确认无误",
+        "create_time": "2026-12-09 11:08",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83473",
+        "message_id": "om_x100b7eb82caa34b4c1369ed42577b49",
+        "message_position": "83473",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_51bf794a870c16f2bdffc111429359de",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "陈秀迪",
+          "sender_i18n_names": {
+            "en_us": "chenxiudi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:08",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：安徽博瑞\n二、SN:012833362PUC10010（第7台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 13:49",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83474",
+        "message_id": "om_x100b7ebaf0b66d14df09cf3f525d979",
+        "message_position": "83474",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:49",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_14b6dbf4-c544-4bd0-8566-9e2feda2725g]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83475",
+        "message_id": "om_x100b7eba8e7e94a0dd3e9611dad10ca",
+        "message_position": "83475",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:50",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_8a8b00a0-0dc4-4715-8237-946e501bf0fg]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83476",
+        "message_id": "om_x100b7eba8e75ccacc3aef47f2feca8b",
+        "message_position": "83476",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_045166cc-53d0-405e-9e82-f2c50110195g]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83477",
+        "message_id": "om_x100b7eba8e7094b0c369cad80fd180b",
+        "message_position": "83477",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：大连汇川\n二、SN:012833367PUC10008（第8台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83478",
+        "message_id": "om_x100b7eba8c1448a0de02b2b99b934f5",
+        "message_position": "83478",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:50",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_24ea9810-3df2-4c8e-a26d-0cea174e347g]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83479",
+        "message_id": "om_x100b7eba8db9b0a8c4af31cb212d040",
+        "message_position": "83479",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:50",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_dda3ee30-b8f4-41c1-aad9-9494db255dcg]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83480",
+        "message_id": "om_x100b7eba8db4ac44df812a4ee007ce8",
+        "message_position": "83480",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_f49e0a56-f750-4857-ab4c-6ddd4a4e94dg]",
+        "create_time": "2026-12-09 13:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83481",
+        "message_id": "om_x100b7eba8db3dca8c04b42a86a270da",
+        "message_position": "83481",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：烟台欧能\n二、SN:01283197PUC10015（第9台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 13:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83482",
+        "message_id": "om_x100b7eba8836e0accd1fe8621a90644",
+        "message_position": "83482",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:51",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_86bb35bd-492a-4931-ade8-4a9e5404f2fg]",
+        "create_time": "2026-12-09 13:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83483",
+        "message_id": "om_x100b7eba89be38a8cf1e189fcad1667",
+        "message_position": "83483",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:51",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_c25635ab-f16d-4a6f-8024-55799645626g]",
+        "create_time": "2026-12-09 13:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83484",
+        "message_id": "om_x100b7eba895474b0b3ae0f10711ce58",
+        "message_position": "83484",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_4e7cd692-1d9e-45f3-86a9-b3e06d3958eg]",
+        "create_time": "2026-12-09 13:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83485",
+        "message_id": "om_x100b7eba8908d4a8cd1a345544f944d",
+        "message_position": "83485",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：烟台欧能\n二、SN:01283197PUC10014（第10台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 13:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83486",
+        "message_id": "om_x100b7eba850b24b4b3ccd8c7d91cd2f",
+        "message_position": "83486",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:53",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_a529060a-c11b-48dd-8425-53d4651d4e6g]",
+        "create_time": "2026-12-09 13:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83487",
+        "message_id": "om_x100b7eba824580bcb4a4655ab49f7f2",
+        "message_position": "83487",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:53",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_f287afae-e891-4de7-b885-aad40dd9cb7g]",
+        "create_time": "2026-12-09 13:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83488",
+        "message_id": "om_x100b7eba826f10b4b3aaca2e99959d7",
+        "message_position": "83488",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:53",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_d7bdaf4f-f8c9-4251-9b60-d0066036bf3g]",
+        "create_time": "2026-12-09 13:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83489",
+        "message_id": "om_x100b7eba820cccb8b3a42d952b8bf56",
+        "message_position": "83489",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 13:53",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：万华化学\n二、SN:01283592PUC10015（第11台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 14:45",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83490",
+        "message_id": "om_x100b7ebbdf59b13cb49a788ce4ebf01",
+        "message_position": "83490",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:45",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_658148c1-236d-46cb-bef6-85e2065e648g]",
+        "create_time": "2026-12-09 14:45",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83491",
+        "message_id": "om_x100b7ebbdcf4f49ccfca32e7b5ad4c3",
+        "message_position": "83491",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:45",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_089a4588-2df5-4bec-99e5-c3122161aabg]",
+        "create_time": "2026-12-09 14:45",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83492",
+        "message_id": "om_x100b7ebbdcf300b0b093b06f08634c5",
+        "message_position": "83492",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_3e38654c-0d52-4973-98b7-e6767b8c97fg]",
+        "create_time": "2026-12-09 14:45",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83493",
+        "message_id": "om_x100b7ebbdc8e6088cf944c2f84303f8",
+        "message_position": "83493",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_8f3c9ae9a6c9571fd5019f5ee69bc637",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张立龙",
+          "sender_i18n_names": {
+            "en_us": "zhanglilong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:45",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：南京合智\n二、SN:01283116PUC10006（第12台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 18:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83494",
+        "message_id": "om_x100b7ea6e1fd7cb0c311a3cadb724a0",
+        "message_position": "83494",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:18",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_638e66e5-fd93-4ca1-b7d7-dfbae89e433g]",
+        "create_time": "2026-12-09 18:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83495",
+        "message_id": "om_x100b7ea6e1118d30c3224b96658e9e1",
+        "message_position": "83495",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:18",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_07b76ddd-c7ef-4062-82a1-9ad1ffb13e5g]",
+        "create_time": "2026-12-09 18:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83496",
+        "message_id": "om_x100b7ea6e12ca8a4df4ce7299b35929",
+        "message_position": "83496",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:18",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_2b0d63b0-6532-427f-bf9b-90e17597bd7g]",
+        "create_time": "2026-12-09 18:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83497",
+        "message_id": "om_x100b7ea6e12824a4c13368970243f3c",
+        "message_position": "83497",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：南京合智\n二、SN:01283116PUC10005（第13台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 18:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83498",
+        "message_id": "om_x100b7ea6fe2a30a4c0e5f1bb5364e44",
+        "message_position": "83498",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:18",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b480f51d-da4a-4eba-994a-4fe8a1517b6g]",
+        "create_time": "2026-12-09 18:19",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83499",
+        "message_id": "om_x100b7ea6ffb284a0dfdd543ca31f472",
+        "message_position": "83499",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:19",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_afc7bdd1-6ce1-4114-8250-d1c2aa83b93g]",
+        "create_time": "2026-12-09 18:19",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83500",
+        "message_id": "om_x100b7ea6ff4e7468de86e42e5c5a642",
+        "message_position": "83500",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_400c57c0-f250-4160-b127-8a6611f956cg]",
+        "create_time": "2026-12-09 18:19",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83501",
+        "message_id": "om_x100b7ea6ff450880de868e8b8aa4e9e",
+        "message_position": "83501",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_9b6e322dc3e44d41a16f2e46762a0563",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "文亚鑫",
+          "sender_i18n_names": {
+            "en_us": "wenyaxin"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：JUN XIN\n二、SN:01283197PUC10017（第14台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 18:20",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83502",
+        "message_id": "om_x100b7ea6f6bdeca0b3caffe9b11c337",
+        "message_position": "83502",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_980f7ceb-dc35-4258-ac0d-bb807c837b0g]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83503",
+        "message_id": "om_x100b7ea6f6256ca4b08d8b02d82935d",
+        "message_position": "83503",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_c6eb1370-7bab-449b-bea3-beaae9772ceg]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83504",
+        "message_id": "om_x100b7ea6f7c2c0b0b4966947b3ad009",
+        "message_position": "83504",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_70e8e127-a52b-4ad1-96d9-ecc7cdd672fg]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83505",
+        "message_id": "om_x100b7ea6f7fb40b8ce88a6ccacfbeb4",
+        "message_position": "83505",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：JUN XIN\n二、SN:01283197PUC10013（第15台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83506",
+        "message_id": "om_x100b7ea6f4f1f4e4b34a896535af4b6",
+        "message_position": "83506",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_6322bda5-c19c-4fef-a8b8-4f11965b6e3g]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83507",
+        "message_id": "om_x100b7ea6f4098cacb4b7b1dcabcad66",
+        "message_position": "83507",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b3d06fbc-d919-4588-b9ec-168ae790f10g]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83508",
+        "message_id": "om_x100b7ea6f42a90b4cf65e7a36fbee0b",
+        "message_position": "83508",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_5a3cb918-082e-4eb2-b7dc-312d2772f07g]",
+        "create_time": "2026-12-09 18:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83509",
+        "message_id": "om_x100b7ea6f5c6b8a0cf1cdc79a91b0d2",
+        "message_position": "83509",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_6ec8d0067fd213a2ac2972be9013aa82",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "蒲旭东",
+          "sender_i18n_names": {
+            "en_us": "puxudong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "济南工厂大传动高压测试上电前自检通报12月9日\n一、项目名称：江森自控\n二、SN:01283211PUC10001（第16台）\n三、自检内容\n 1、变压器接地线，高压线输入、输出已接好\n 2、线缆相序正确且紧固正常\n以上内容已自检完成请复检确认无误批准上电",
+        "create_time": "2026-12-09 19:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83510",
+        "message_id": "om_x100b7ea705b3cca0b05c90a21cc5e94",
+        "message_position": "83510",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 19:00",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_28087442-faa0-4de4-8787-f706fba7171g]",
+        "create_time": "2026-12-09 19:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83511",
+        "message_id": "om_x100b7ea702c37ca0dc0c3445b40cc1f",
+        "message_position": "83511",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_4811b3a2-e909-4e52-900b-ebd2dfedfa1g]",
+        "create_time": "2026-12-09 19:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83512",
+        "message_id": "om_x100b7ea702a77cb8de3767c8598f85d",
+        "message_position": "83512",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_b6939da6-70c9-4061-b836-9da7539eaceg]",
+        "create_time": "2026-12-09 19:12",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83513",
+        "message_id": "om_x100b7ea7342a70a4b49e8d6a402b0e9",
+        "message_position": "83513",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 19:12",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "[Image: img_v3_02187_7a2fd797-9415-45ae-a502-b4f6fa5cca2g]",
+        "create_time": "2026-12-09 19:12",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83514",
+        "message_id": "om_x100b7ea7343898accf302e983761a7c",
+        "message_position": "83514",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_d2fe5679fb674b5bc122af59311b5559",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李双云",
+          "sender_i18n_names": {
+            "en_us": "lishuangyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 19:12",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3a5089c00ab83c544f8b8cfeb6f4ec3e",
+        "content": "以上上电照片中标签确认无误",
+        "create_time": "2026-12-09 20:06",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3a5089c00ab83c544f8b8cfeb6f4ec3e\u0026position=83515",
+        "message_id": "om_x100b7ea00b335ca8c3a1d53b8825afb",
+        "message_position": "83515",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_51bf794a870c16f2bdffc111429359de",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "陈秀迪",
+          "sender_i18n_names": {
+            "en_us": "chenxiudi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 20:06",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 67
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 2,
+      "items": 67
+    }
+  }
+}

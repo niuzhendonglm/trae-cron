@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_e68a4121bdf58c3f0336e88f56dbf0dd",
+        "content": "\u003ccalendar_invite open_calendar_id=\"feishu.cn_KEqLHIUwWfzIryYknb7Prb@group.calendar.feishu.cn\" open_event_id=\"3d0a1b01-3e6c-4ae3-a982-2d4a1bda00e2_0\"\u003e\nDaaS平台需求沟通会\n2026-12-10 18:30:00 ~ 2026-12-10 20:00:00\n\u003c/calendar_invite\u003e",
+        "create_time": "2026-12-09 17:30",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_e68a4121bdf58c3f0336e88f56dbf0dd\u0026position=1278",
+        "message_id": "om_x100b7ea5b59880a4b343347841be0ad",
+        "message_position": "1278",
+        "msg_type": "calendar",
+        "sender": {
+          "id": "cli_a0d9fec6ffb8d00e",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "日历助手",
+          "open_bot_id": "ou_0bd5f93ae8b81a948b4ec6aeab287924",
+          "sender_i18n_names": {
+            "en_us": "Calendar Assistant",
+            "ja_jp": "カレンダーアシスタント",
+            "zh_cn": "日历助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

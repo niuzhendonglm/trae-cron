@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_239d01fc8df0e1aaf36b44b316885e10",
+        "content": "\u003ccard title=\"权限申请\"\u003e\n@杨婷婷(ou_5e7cc99fe45cd6c428a302116a59e440) 向你申请多维表格 [数据开发项目](https://inovance.feishu.cn/base/AnH9bCdGKaLWa8silwccgTqLn8b?from=botpush) 的高级权限\n[选择角色] [拒绝]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 10:05",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_5e7cc99fe45cd6c428a302116a59e440",
+            "key": "@_user_1",
+            "name": "杨婷婷"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_239d01fc8df0e1aaf36b44b316885e10\u0026position=159",
+        "message_id": "om_x100b7ebf36dd6080dc16dec83da1bbb",
+        "message_position": "159",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a136ebe23478900b",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "多维表格助手",
+          "open_bot_id": "ou_9992af32e23aa685e32f287359c93fe4",
+          "sender_i18n_names": {
+            "en_us": "Base Assistant",
+            "ja_jp": "Base アシスタント",
+            "zh_cn": "多维表格助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:06",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

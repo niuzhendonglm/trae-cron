@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_dd2901f34180808bc50b20d2493210f4",
+        "content": "📅 【2026-12-09 AI工具热点速报】\n\n今日核心动态Top3：\n1. 【Seedance Managed Agent】火山引擎上线视觉创作 Agent，Agent API 打通从需求到图片/视频成品全链路\n2. 【TDesign MCP Server】腾讯 TDesign 官方 MCP 上架腾讯云 MCP 广场，AI 编程可直查组件文档、DOM 与变更日志\n3. 【Qoder Video】接入 Wan 3.0 与 HappyWan，一句话生成短片并支持三栏导演工作台\n\n完整盘点与详情：[AI生态实用工具盘点与每日热点日报](https://inovance.feishu.cn/docx/MUp9dgNRrohOoyxq7LnchwzznKf)",
+        "create_time": "2026-12-09 07:08",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_dd2901f34180808bc50b20d2493210f4\u0026position=254",
+        "message_id": "om_x100b7ebc91be50a4cf919b2c2dfb535",
+        "message_position": "254",
+        "msg_type": "post",
+        "sender": {
+          "id": "cli_aa3b8cce14b85d23",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的InoClaw_AI架构师",
+          "open_bot_id": "ou_1655dba07585c6123811bb9d54fa9554",
+          "sender_i18n_names": {
+            "en_us": "牛振东的InoClaw_AI架构师",
+            "zh_cn": "牛振东的InoClaw_AI架构师"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 07:08",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_dd2901f34180808bc50b20d2493210f4",
+        "content": "\u003ccard title=\"每日 AI 新闻简报【Trae】\"\u003e\n**数据日期**：2026-12-09（周三）\n**本次收录**：8 条新闻\n**覆盖时段**：最近 24 小时\n\n### 1. 【标准】微软发布 AI 安全政策白皮书，呼吁立法强制评估前沿模型并赋予政府叫停权\n\n微软总裁 Brad Smith 发布博客与白皮书《AI safety can't wait》，呼吁美国国会在 2027 年上半年跨党派通过全面 AI 安全法案。五点方案包括：对最高风险 AI 能力设法律红线、政府对最前沿模型强制安全评估、云服务商核验高风险算力客户身份、建立事故响应机制、加强国际合作；并主张赋予政府在模型「过于危险」时暂停或延后发布的权力。\n\n**来源**：Microsoft 官方博客、Reuters/USA Today、财联社 ｜ **时间**：2026-12-08\n\n### 2. 【产品】Google 发布 Nano Banana 3，支持分层非破坏性编辑与 8K 放大\n\nGoogle 发布新一代图像生成与编辑模型 Nano Banana 3，在 Gemini App、Google Flow 与 Gemini API 上线。新模型提升多轮提示下的主体一致性，支持图层化非破坏编辑、对象隔离与可编辑文字导出，并可放大至 8K；所有 18 岁以上 Gemini 用户均可用，额度随订阅档位不同。\n\n**来源**：Google 官方博客、TechCrunch、Android Authority ｜ **时间**：2026-12-08\n\n### 3. 【标准】阿联酋发布联邦法令，规范联邦实体使用 AI 系统\n\n阿联酋政府发布关于联邦实体使用人工智能系统的联邦法令，为 AI 履行法定职能、办理政务流程与提供公共服务建立法律框架，强调合法使用、可问责与适当人工监督，目标是提升政府效率并加速安全、可靠、负责任的技术采用。\n\n**来源**：阿联酋通讯社（WAM） ｜ **时间**：2026-12-08\n\n### 4. 【产品】Intuit 与 Anthropic 合作，将 QuickBooks 财务平台接入 Claude\n\nIntuit 与 Anthropic 扩大合作，在 Claude 中上线 QuickBooks 插件并向美国用户全面开放，同时推出 Intuit Accountant Suite 测试版插件。企业用户可在 Claude 内完成交易分类、账户对账、账单管理与逾期发票提醒，所有改动需经人工审核确认后才写入账簿，每次变更可通过追踪 ID 回溯到对应对话。\n\n**来源**：Intuit 官方新闻稿、Anthropic/Claude 官网、Morningstar ｜ **时间**：2026-12-08\n\n### 5. 【融资】Overland AI 完成 3.6 亿美元 B 轮，扩建无人地面车辆产线\n\n西雅图无人地面系统公司 Overland AI 宣布完成 3.6 亿美元 B 轮，由 Benchmark 领投，Paradigm、NEA、Sands Capital、Manhattan Venture Partners 等参投。资金将用于建设高产能机器人工厂、扩大自主地面车辆量产并拓展国际市场，同时开发面向国家安全需求的新产品。\n\n**来源**：GlobeNewswire 官方新闻稿 ｜ **时间**：2026-12-08\n\n### 6. 【融资】开源 AI 网关 LiteLLM 获 2470 万美元融资，Kleiner Perkins 领投\n\nLiteLLM 宣布完成 2470 万美元融资，由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund、Pioneer Fund 参投。该开源项目位于企业应用与各家模型之间，统一多模型调用、密钥与成本管理，公司称将把网关定位为企业 AI 的「控制层」。\n\n**来源**：PR Newswire、Wisevoter ｜ **时间**：2026-12-08\n\n### 7. 【融资】Concept 携 1800 万美元种子轮出隐身，a16z 领投\n\n由 Ramp 第 20 号员工与前 OpenAI 研究员创立的 Concept 结束隐身，宣布 1800 万美元种子轮，由 Andreessen Horowitz 领投，Abstract、Definition、Conviction 及多位来自 OpenAI、Anthropic、Thinking Machines、DeepMind 的研究者参投。首款产品 Operator 是「公司对齐」智能体，学习组织优先级并主动推进业务结果。\n\n**来源**：Business Wire、TechCrunch ｜ **时间**：2026-12-08\n\n### 8. 【论文】华盛顿大学等提出 Action Decision Models，提升计算机使用智能体任务成功率\n\n华盛顿大学、波士顿大学、南加大与 AI2 等团队在 arXiv 发布 Action Decision Models（ADM），让模型通过教师的前瞻比较学习「动作偏好」，学生仅凭当前观察与交互历史即可复用。三个网页基准上任务成功率平均提升逾 5%（隐身浏览器下 7.2%），WebVoyager 提升约 10%；Qwen3.5-9B SFT+ADM 在 OSWorld-Verified 达 60.1%，4M 参数小头即可匹配 4B 解码器的网页表现且系统 FLOPs 少约 40%。\n\n**来源**：arXiv 2612.11711 ｜ **时间**：2026-12-08\n\n**今日趋势点评**\n\n今日主线是「产品迭代密集、监管共识成形」：Google Nano Banana 3 把多模态图像编辑推向分层工作流，Anthropic 则借 Intuit 把 Claude 嵌入企业财务场景。政策侧微软公开主张强制性前沿模型评估与政府叫停权、阿联酋落地联邦 AI 法令，监管正从行业倡议转向制度安排。资本继续流向国防自动驾驶、AI 网关与智能体基础设施，基础设施层与应用层同时升温。\n*本简报由 Trae 自动整理，关键事实已做多源交叉核对。*\n**本次收录**：8 条新闻\n**覆盖时段**：最近 24 小时\n\n### 1. 【标准】微软发布 AI 安全政策白皮书，呼吁立法强制评估前沿模型并赋予政府叫停权\n\n微软总裁 Brad Smith 发布博客与白皮书《AI safety can't wait》，呼吁美国国会在 2027 年上半年跨党派通过全面 AI 安全法案。五点方案包括：对最高风险 AI 能力设法律红线、政府对最前沿模型强制安全评估、云服务商核验高风险算力客户身份、建立事故响应机制、加强国际合作；并主张赋予政府在模型「过于危险」时暂停或延后发布的权力。\n\n**来源**：Microsoft 官方博客、Reuters/USA Today、财联社 ｜ **时间**：2026-12-08\n\n### 2. 【产品】Google 发布 Nano Banana 3，支持分层非破坏性编辑与 8K 放大\n\nGoogle 发布新一代图像生成与编辑模型 Nano Banana 3，在 Gemini App、Google Flow 与 Gemini API 上线。新模型提升多轮提示下的主体一致性，支持图层化非破坏编辑、对象隔离与可编辑文字导出，并可放大至 8K；所有 18 岁以上 Gemini 用户均可用，额度随订阅档位不同。\n\n**来源**：Google 官方博客、TechCrunch、Android Authority ｜ **时间**：2026-12-08\n\n### 3. 【标准】阿联酋发布联邦法令，规范联邦实体使用 AI 系统\n\n阿联酋政府发布关于联邦实体使用人工智能系统的联邦法令，为 AI 履行法定职能、办理政务流程与提供公共服务建立法律框架，强调合法使用、可问责与适当人工监督，目标是提升政府效率并加速安全、可靠、负责任的技术采用。\n\n**来源**：阿联酋通讯社（WAM） ｜ **时间**：2026-12-08\n\n### 4. 【产品】Intuit 与 Anthropic 合作，将 QuickBooks 财务平台接入 Claude\n\nIntuit 与 Anthropic 扩大合作，在 Claude 中上线 QuickBooks 插件并向美国用户全面开放，同时推出 Intuit Accountant Suite 测试版插件。企业用户可在 Claude 内完成交易分类、账户对账、账单管理与逾期发票提醒，所有改动需经人工审核确认后才写入账簿，每次变更可通过追踪 ID 回溯到对应对话。\n\n**来源**：Intuit 官方新闻稿、Anthropic/Claude 官网、Morningstar ｜ **时间**：2026-12-08\n\n### 5. 【融资】Overland AI 完成 3.6 亿美元 B 轮，扩建无人地面车辆产线\n\n西雅图无人地面系统公司 Overland AI 宣布完成 3.6 亿美元 B 轮，由 Benchmark 领投，Paradigm、NEA、Sands Capital、Manhattan Venture Partners 等参投。资金将用于建设高产能机器人工厂、扩大自主地面车辆量产并拓展国际市场，同时开发面向国家安全需求的新产品。\n\n**来源**：GlobeNewswire 官方新闻稿 ｜ **时间**：2026-12-08\n\n### 6. 【融资】开源 AI 网关 LiteLLM 获 2470 万美元融资，Kleiner Perkins 领投\n\nLiteLLM 宣布完成 2470 万美元融资，由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund、Pioneer Fund 参投。该开源项目位于企业应用与各家模型之间，统一多模型调用、密钥与成本管理，公司称将把网关定位为企业 AI 的「控制层」。\n\n**来源**：PR Newswire、Wisevoter ｜ **时间**：2026-12-08\n\n### 7. 【融资】Concept 携 1800 万美元种子轮出隐身，a16z 领投\n\n由 Ramp 第 20 号员工与前 OpenAI 研究员创立的 Concept 结束隐身，宣布 1800 万美元种子轮，由 Andreessen Horowitz 领投，Abstract、Definition、Conviction 及多位来自 OpenAI、Anthropic、Thinking Machines、DeepMind 的研究者参投。首款产品 Operator 是「公司对齐」智能体，学习组织优先级并主动推进业务结果。\n\n**来源**：Business Wire、TechCrunch ｜ **时间**：2026-12-08\n\n### 8. 【论文】华盛顿大学等提出 Action Decision Models，提升计算机使用智能体任务成功率\n\n华盛顿大学、波士顿大学、南加大与 AI2 等团队在 arXiv 发布 Action Decision Models（ADM），让模型通过教师的前瞻比较学习「动作偏好」，学生仅凭当前观察与交互历史即可复用。三个网页基准上任务成功率平均提升逾 5%（隐身浏览器下 7.2%），WebVoyager 提升约 10%；Qwen3.5-9B SFT+ADM 在 OSWorld-Verified 达 60.1%，4M 参数小头即可匹配 4B 解码器的网页表现且系统 FLOPs 少约 40%。\n\n**来源**：arXiv 2612.11711 ｜ **时间**：2026-12-08\n\n**今日趋势点评**\n\n今日主线是「产品迭代密集、监管共识成形」：Google Nano Banana 3 把多模态图像编辑推向分层工作流，Anthropic 则借 Intuit 把 Claude 嵌入企业财务场景。政策侧微软公开主张强制性前沿模型评估与政府叫停权、阿联酋落地联邦 AI 法令，监管正从行业倡议转向制度安排。资本继续流向国防自动驾驶、AI 网关与智能体基础设施，基础设施层与应用层同时升温。\n*本简报由 Trae 自动整理，关键事实已做多源交叉核对。*\n**覆盖时段**：最近 24 小时\n\n### 1. 【标准】微软发布 AI 安全政策白皮书，呼吁立法强制评估前沿模型并赋予政府叫停权\n\n微软总裁 Brad Smith 发布博客与白皮书《AI safety can't wait》，呼吁美国国会在 2027 年上半年跨党派通过全面 AI 安全法案。五点方案包括：对最高风险 AI 能力设法律红线、政府对最前沿模型强制安全评估、云服务商核验高风险算力客户身份、建立事故响应机制、加强国际合作；并主张赋予政府在模型「过于危险」时暂停或延后发布的权力。\n\n**来源**：Microsoft 官方博客、Reuters/USA Today、财联社 ｜ **时间**：2026-12-08\n\n### 2. 【产品】Google 发布 Nano Banana 3，支持分层非破坏性编辑与 8K 放大\n\nGoogle 发布新一代图像生成与编辑模型 Nano Banana 3，在 Gemini App、Google Flow 与 Gemini API 上线。新模型提升多轮提示下的主体一致性，支持图层化非破坏编辑、对象隔离与可编辑文字导出，并可放大至 8K；所有 18 岁以上 Gemini 用户均可用，额度随订阅档位不同。\n\n**来源**：Google 官方博客、TechCrunch、Android Authority ｜ **时间**：2026-12-08\n\n### 3. 【标准】阿联酋发布联邦法令，规范联邦实体使用 AI 系统\n\n阿联酋政府发布关于联邦实体使用人工智能系统的联邦法令，为 AI 履行法定职能、办理政务流程与提供公共服务建立法律框架，强调合法使用、可问责与适当人工监督，目标是提升政府效率并加速安全、可靠、负责任的技术采用。\n\n**来源**：阿联酋通讯社（WAM） ｜ **时间**：2026-12-08\n\n### 4. 【产品】Intuit 与 Anthropic 合作，将 QuickBooks 财务平台接入 Claude\n\nIntuit 与 Anthropic 扩大合作，在 Claude 中上线 QuickBooks 插件并向美国用户全面开放，同时推出 Intuit Accountant Suite 测试版插件。企业用户可在 Claude 内完成交易分类、账户对账、账单管理与逾期发票提醒，所有改动需经人工审核确认后才写入账簿，每次变更可通过追踪 ID 回溯到对应对话。\n\n**来源**：Intuit 官方新闻稿、Anthropic/Claude 官网、Morningstar ｜ **时间**：2026-12-08\n\n### 5. 【融资】Overland AI 完成 3.6 亿美元 B 轮，扩建无人地面车辆产线\n\n西雅图无人地面系统公司 Overland AI 宣布完成 3.6 亿美元 B 轮，由 Benchmark 领投，Paradigm、NEA、Sands Capital、Manhattan Venture Partners 等参投。资金将用于建设高产能机器人工厂、扩大自主地面车辆量产并拓展国际市场，同时开发面向国家安全需求的新产品。\n\n**来源**：GlobeNewswire 官方新闻稿 ｜ **时间**：2026-12-08\n\n### 6. 【融资】开源 AI 网关 LiteLLM 获 2470 万美元融资，Kleiner Perkins 领投\n\nLiteLLM 宣布完成 2470 万美元融资，由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund、Pioneer Fund 参投。该开源项目位于企业应用与各家模型之间，统一多模型调用、密钥与成本管理，公司称将把网关定位为企业 AI 的「控制层」。\n\n**来源**：PR Newswire、Wisevoter ｜ **时间**：2026-12-08\n\n### 7. 【融资】Concept 携 1800 万美元种子轮出隐身，a16z 领投\n\n由 Ramp 第 20 号员工与前 OpenAI 研究员创立的 Concept 结束隐身，宣布 1800 万美元种子轮，由 Andreessen Horowitz 领投，Abstract、Definition、Conviction 及多位来自 OpenAI、Anthropic、Thinking Machines、DeepMind 的研究者参投。首款产品 Operator 是「公司对齐」智能体，学习组织优先级并主动推进业务结果。\n\n**来源**：Business Wire、TechCrunch ｜ **时间**：2026-12-08\n\n### 8. 【论文】华盛顿大学等提出 Action Decision Models，提升计算机使用智能体任务成功率\n\n华盛顿大学、波士顿大学、南加大与 AI2 等团队在 arXiv 发布 Action Decision Models（ADM），让模型通过教师的前瞻比较学习「动作偏好」，学生仅凭当前观察与交互历史即可复用。三个网页基准上任务成功率平均提升逾 5%（隐身浏览器下 7.2%），WebVoyager 提升约 10%；Qwen3.5-9B SFT+ADM 在 OSWorld-Verified 达 60.1%，4M 参数小头即可匹配 4B 解码器的网页表现且系统 FLOPs 少约 40%。\n\n**来源**：arXiv 2612.11711 ｜ **时间**：2026-12-08\n\n**今日趋势点评**\n\n今日主线是「产品迭代密集、监管共识成形」：Google Nano Banana 3 把多模态图像编辑推向分层工作流，Anthropic 则借 Intuit 把 Claude 嵌入企业财务场景。政策侧微软公开主张强制性前沿模型评估与政府叫停权、阿联酋落地联邦 AI 法令，监管正从行业倡议转向制度安排。资本继续流向国防自动驾驶、AI 网关与智能体基础设施，基础设施层与应用层同时升温。\n*本简报由 Trae 自动整理，关键事实已做多源交叉核对。*\n---\n**【标准】微软发布 AI 安全政策白皮书，呼吁立法强制评估前沿模型并赋予政府叫停权**\n微软总裁 Brad Smith 发布博客与白皮书《AI safety can't wait》，呼吁美国国会在 2027 年上半年跨党派通过全面 AI 安全法案。五点方案包括：对最高风险 AI 能力设法律红线、政府对最前沿模型强制安全评估、云服务商核验高风险算力客户身份、建立事故响应机制、加强国际合作；并主张赋予政府在模型「过于危险」时暂停或延后发布的权力。\n**来源**：Microsoft 官方博客、Reuters/USA Today、财联社 ｜ **时间**：2026-12-08\n---\n**【产品】Google 发布 Nano Banana 3，支持分层非破坏性编辑与 8K 放大**\nGoogle 发布新一代图像生成与编辑模型 Nano Banana 3，在 Gemini App、Google Flow 与 Gemini API 上线。新模型提升多轮提示下的主体一致性，支持图层化非破坏编辑、对象隔离与可编辑文字导出，并可放大至 8K；所有 18 岁以上 Gemini 用户均可用，额度随订阅档位不同。\n**来源**：Google 官方博客、TechCrunch、Android Authority ｜ **时间**：2026-12-08\n---\n**【标准】阿联酋发布联邦法令，规范联邦实体使用 AI 系统**\n阿联酋政府发布关于联邦实体使用人工智能系统的联邦法令，为 AI 履行法定职能、办理政务流程与提供公共服务建立法律框架，强调合法使用、可问责与适当人工监督，目标是提升政府效率并加速安全、可靠、负责任的技术采用。\n**来源**：阿联酋通讯社（WAM） ｜ **时间**：2026-12-08\n---\n**【产品】Intuit 与 Anthropic 合作，将 QuickBooks 财务平台接入 Claude**\nIntuit 与 Anthropic 扩大合作，在 Claude 中上线 QuickBooks 插件并向美国用户全面开放，同时推出 Intuit Accountant Suite 测试版插件。企业用户可在 Claude 内完成交易分类、账户对账、账单管理与逾期发票提醒，所有改动需经人工审核确认后才写入账簿，每次变更可通过追踪 ID 回溯到对应对话。\n**来源**：Intuit 官方新闻稿、Anthropic/Claude 官网、Morningstar ｜ **时间**：2026-12-08\n---\n**【融资】Overland AI 完成 3.6 亿美元 B 轮，扩建无人地面车辆产线**\n西雅图无人地面系统公司 Overland AI 宣布完成 3.6 亿美元 B 轮，由 Benchmark 领投，Paradigm、NEA、Sands Capital、Manhattan Venture Partners 等参投。资金将用于建设高产能机器人工厂、扩大自主地面车辆量产并拓展国际市场，同时开发面向国家安全需求的新产品。\n**来源**：GlobeNewswire 官方新闻稿 ｜ **时间**：2026-12-08\n---\n**【融资】开源 AI 网关 LiteLLM 获 2470 万美元融资，Kleiner Perkins 领投**\nLiteLLM 宣布完成 2470 万美元融资，由 Kleiner Perkins 领投，First Harmonic、Y Combinator、Gravity Fund、Pioneer Fund 参投。该开源项目位于企业应用与各家模型之间，统一多模型调用、密钥与成本管理，公司称将把网关定位为企业 AI 的「控制层」。\n**来源**：PR Newswire、Wisevoter ｜ **时间**：2026-12-08\n---\n**【融资】Concept 携 1800 万美元种子轮出隐身，a16z 领投**\n由 Ramp 第 20 号员工与前 OpenAI 研究员创立的 Concept 结束隐身，宣布 1800 万美元种子轮，由 Andreessen Horowitz 领投，Abstract、Definition、Conviction 及多位来自 OpenAI、Anthropic、Thinking Machines、DeepMind 的研究者参投。首款产品 Operator 是「公司对齐」智能体，学习组织优先级并主动推进业务结果。\n**来源**：Business Wire、TechCrunch ｜ **时间**：2026-12-08\n---\n**【论文】华盛顿大学等提出 Action Decision Models，提升计算机使用智能体任务成功率**\n华盛顿大学、波士顿大学、南加大与 AI2 等团队在 arXiv 发布 Action Decision Models（ADM），让模型通过教师的前瞻比较学习「动作偏好」，学生仅凭当前观察与交互历史即可复用。三个网页基准上任务成功率平均提升逾 5%（隐身浏览器下 7.2%），WebVoyager 提升约 10%；Qwen3.5-9B SFT+ADM 在 OSWorld-Verified 达 60.1%，4M 参数小头即可匹配 4B 解码器的网页表现且系统 FLOPs 少约 40%。\n**来源**：arXiv 2612.11711 ｜ **时间**：2026-12-08\n---\n**今日趋势点评**\n今日主线是「产品迭代密集、监管共识成形」：Google Nano Banana 3 把多模态图像编辑推向分层工作流，Anthropic 则借 Intuit 把 Claude 嵌入企业财务场景。政策侧微软公开主张强制性前沿模型评估与政府叫停权、阿联酋落地联邦 AI 法令，监管正从行业倡议转向制度安排。资本继续流向国防自动驾驶、AI 网关与智能体基础设施，基础设施层与应用层同时升温。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:08",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_dd2901f34180808bc50b20d2493210f4\u0026position=255",
+        "message_id": "om_x100b7ebdf0e2f0a8ceb8440805c1a7f",
+        "message_position": "255",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_aa3b8cce14b85d23",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的InoClaw_AI架构师",
+          "open_bot_id": "ou_1655dba07585c6123811bb9d54fa9554",
+          "sender_i18n_names": {
+            "en_us": "牛振东的InoClaw_AI架构师",
+            "zh_cn": "牛振东的InoClaw_AI架构师"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_dd2901f34180808bc50b20d2493210f4",
+        "content": "\u003ccard title=\"AI 科技早报 · 2026-12-09【Qoder】\"\u003e\n\u003e 过去 24 小时 AI 领域最重要的 5 条动态 · 由 Qoder 自动整理---## 1. Anthropic 明确禁止用 Claude 研发破解主流加密的新方法，影响不到 0.006% 会话**来源**：Anthropic 官方 | **时间**：2026-12-08\n\nAnthropic 更新网络能力防护规则：禁止使用 Claude 开发「破解广泛使用加密算法的新方法或改进方法」，也限制对标准算法及其后量子替代方案发起攻击的研究。被允许的用途同时写清楚了——实现加密、修复弱随机种子这类代码缺陷、以及研发非密码学的量子算法都不在限制范围内。安全措施适用于 Opus 5.5、Fable 5.2 与 Mythos 5.2，官方称受影响会话不到 0.006%；被拦下的请求会在「cryptanalysis」分类下显示，误判可通过 /feedback 反馈。这条是本周密码学风波之后最先落地的厂商级动作：把「模型能做什么」的边界从能力讨论转成了产品策略，也把「谁来判定某项研究是否危险」这个问题交给了厂商的分类器。\n\n[阅读原文](https://claude.com/changelog/cyber-safeguards-cryptanalysis)---## 2. 英国 AISI：Kimi K3.1 Pro 在网络靶场上与 Claude Mythos 5 相当**来源**：英国 AI 安全研究所（AISI） | **时间**：2026-12-08\n\nAISI 发布新一轮网络靶场评测，结果显示开源权重的 Kimi K3.1 Pro 在两个新靶场「Doing Life」与「DL Advanced」上的表现与 Claude Mythos 5 相当，其中 DL 靶场里它在 10 次尝试中成功 3 次；两个模型都没有完成此前那套最难的「Zero Energy」。AISI 同时标注了评测边界：靶场是简化环境，没有主动防御方，也不会因触发告警而受到惩罚。这条的意义在于打破一个常见假设——「前沿网络能力只存在于闭源模型」，一旦开放权重模型在同类靶场上追平，攻击侧的获取成本就与防护侧的管控能力脱钩，防御方必须假设这类能力已经外溢。\n\n[阅读原文](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)---## 3. Claude 在公开天文数据里找到一个矮行星候选：靠自写「位移叠加」软件**来源**：Anthropic 官方 | **时间**：2026-12-08\n\nAnthropic 公布一项由 Claude 参与的发现：模型自行编写了「位移叠加（shift and stack）」软件，在公开的 TESS 档案数据中搜寻并找到一个矮行星候选体，随后通过 Subaru 望远镜的观测与 Minor Planet Center 的比对得到验证。需要明确的是它仍是「候选」而非确认天体，尺寸估计在 700 至 900 公里之间、取决于反照率假设。这条的价值不在「AI 发现新天体」这个标题，而在方法：模型把一段需要专业天文软件与调参能力的数据处理流程，直接写成了可运行的分析管线，并接上了真实的观测验证环节——这类「写工具 + 查数据 + 送验证」的组合，正在成为 AI 参与科学研究最可复制的形态。\n\n[阅读原文](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)---## 4. 微软呼吁美国国会立法：通过全面的 AI 安全法，并禁止无监督的递归自我改进**来源**：Microsoft 官方 | **时间**：2026-12-08\n\n微软发布博文，敦促美国国会通过「全面且有雄心」的 AI 安全立法，其中明确提出应禁止在缺乏监督的情况下进行自主递归自我改进（RSI）。官方未给出具体的算力或能力阈值，这与本周另一条线索形成对照——OpenAI 首席科学家此前主张为前沿进展设定「停止点」，而微软把落点放在了立法层面。对企业的直接影响在合规预期：一旦「无监督 RSI」被写进法律，前沿训练的组织方式、内部审批链与对外披露义务都会被重新定义，而不只是模型发布前的评测多一项。\n\n[阅读原文](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)---## 5. OpenRouter 年度报告：11 月智能体消耗了 79% 的 token，混合价格一年降 84%**来源**：OpenRouter 官方 | **时间**：2026-12-08\n\nOpenRouter 发布 2026 年度「State of AI」报告，基于 3.13 千万亿 token 的流量，用七信号分类器区分智能体与人类使用。核心数据有三个：11 月由智能体密钥产生的 token 占比达到 79%，而 2025 年 12 月这一比例是 19%；混合 token 价格一年下降 84%；开放权重模型承担了 73% 的调用量。这组数字把两件事同时说清了——API 流量的主体已经从「人问一句」变成「智能体连续调用」，而支撑这种转变的是价格与开源权重的双重下探。对做容量规划与成本模型的团队，这意味着按「人均对话数」估算需求已经失效，需要改按「智能体会话 × 工具调用轮次」来建模。\n\n[阅读原文](https://openrouter.ai/state-of-ai/2026)---**温馨提示**：今天有三件事值得马上做。第一，如果你们用 Claude 做安全研究，先对照 Anthropic 的新规则确认哪些方向会被拦（实现加密、修弱种子、非密码学量子算法是允许的），并把误判反馈渠道告诉团队。第二，AISI 的结论提醒防御方：开放权重模型的网络能力已追平闭源，你的威胁模型不能再默认「攻击者拿不到前沿能力」。第三，OpenRouter 的数据说明智能体已成为 API 流量的主体，成本模型该从「按对话」改成「按会话与工具轮次」，否则预算会系统性偏低。早安，今天也要保持好奇。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:32",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_dd2901f34180808bc50b20d2493210f4\u0026position=256",
+        "message_id": "om_x100b7ebe567d1cbcc3ae5885f394d7e",
+        "message_position": "256",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_aa3b8cce14b85d23",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的InoClaw_AI架构师",
+          "open_bot_id": "ou_1655dba07585c6123811bb9d54fa9554",
+          "sender_i18n_names": {
+            "en_us": "牛振东的InoClaw_AI架构师",
+            "zh_cn": "牛振东的InoClaw_AI架构师"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_dd2901f34180808bc50b20d2493210f4",
+        "content": "\u003ccard title=\"🤖 AI 科技早报【InoClaw】\"\u003e\n📅 2026 年 11 月 13 日 星期五\n**1. 英伟达、微软、OpenAI组建智能体联盟，打通跨Agent数据互通标准**\n\n💡 时间：2026-12-07  ⏰ 来源：彭博社/新浪新闻\n\n英伟达、微软、OpenAI和Notion联合成立\"Interoperable Context\"工作组，解决AI工具间知识库、技能和指令无法跨平台互通的问题，推动智能体生态标准化。\n---\n**2. 阶跃星辰发布6000亿参数Step 5旗舰模型**\n\n💡 时间：2026-12-01  ⏰ 来源：腾讯新闻/哔哩哔哩\n\n阶跃星辰推出原生支持音视频及文本输入的Step 5模型，综合智能指数跃升至40，展现国产大模型在超大规模参数领域的突破。\n---\n**3. 摩尔线程全功能GPU MTT S5000实现2万卡交付**\n\n💡 时间：2026-12-07  ⏰ 来源：摩尔线程公告/百度百家\n\n国产GPU厂商摩尔线程公告，其全功能GPU MTT S5000首次在单体智算集群层面实现2万卡交付并全部上架点亮，主要用于大模型训练，已完成2360亿参数科学基础模型训练。\n---\n**4. OpenAI宣称证伪四维光滑庞加莱猜想**\n\n💡 时间：2026-12-04  ⏰ 来源：OpenAI/AIDeepThink\n\nOpenAI在GitHub公开六篇手稿，宣称证伪1982年解决的四维拓扑版庞加莱猜想，核心命题的Lean证明经第三方74分钟编译通过，无sorry、无额外公理，引发数学界关注。\n---\n**5. 亚马逊发布1.1万亿参数开源模型Amazon Ergo**\n\n💡 时间：2026-12-01  ⏰ 来源：亚马逊云科技re:Invent大会/百度百家\n\n亚马逊云科技在re:Invent大会发布1.1万亿参数开源模型Amazon Ergo，在软件工程基准任务上耗时比Kimi K3.1 Pro少50%、成本低10%，首次以\"性价比\"作为开源模型主要卖点。\n---\n**6. 清华大学推出UniW(A)M统一世界模型**\n\n💡 时间：2026-12-06  ⏰ 来源：新智元/新浪新闻\n\n清华大学团队推出UniW(A)M，证明MoE架构是实现世界模型与多种世界动作模型统一的关键，将五种条件范式放入同一主干联合训练，解决具身智能领域世界模型与动作模型各自为战的问题。\n---\n**7. Cohere发布开源自动语音识别模型Transcribe 2**\n\n💡 时间：2026-12-08  ⏰ 来源：Cohere/SegmentFault\n\nCohere正式发布20亿参数Transcribe 2及4.5亿参数轻量版Transcribe 2 Nano，在Hugging Face Open ASR榜单英文及多语言赛道均位列开源模型第一，新增词级时间戳和自动语种检测功能。\n---\n**8. 中国电信星辰Xing4.1-Preview大模型发布**\n\n💡 时间：2026-12-06  ⏰ 来源：华为计算官微/新浪新闻\n\n中国电信星辰通用人工智能实验室自研的大规模混合专家（MoE）语言模型Xing4.1-Preview正式发布，总参数规模达285B，推理激活参数量17B，原生支持1M上下文窗口，基于昇腾Atlas 900超节点算力。\n---\n💡 *温馨提示：本早报由 InoClaw 智能助手自动生成，如需了解更多详情，请点击相关链接或咨询专业人士。*\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:32",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_dd2901f34180808bc50b20d2493210f4\u0026position=257",
+        "message_id": "om_x100b7ebe5757a4a8ddef4718e10411a",
+        "message_position": "257",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_aa3b8cce14b85d23",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的InoClaw_AI架构师",
+          "open_bot_id": "ou_1655dba07585c6123811bb9d54fa9554",
+          "sender_i18n_names": {
+            "en_us": "牛振东的InoClaw_AI架构师",
+            "zh_cn": "牛振东的InoClaw_AI架构师"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 4
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 4
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "问题点：一.OMS 承诺上线时间、实际上线时间错乱问题；\n            二 .OMS 承诺入库时间倒挂（早于承诺上线时间；\n            三.OMS /ERP/MES 承诺上线时间叫法不一致问题；  \n待办：  一、OMS 承诺上线时间、实际上线时间优化（OMS 与ERP取数逻辑拉通对齐后，OMS 优化）；\n           二、OMS 承诺入库时间计算方案研讨与优化；\n           三、统一数据标准（当前承诺上线时间三个系统三种命名，ERP里面为计划开工日期，OMS 里面为承诺上线日期。MES 里面为计划上线时间）；",
+        "create_time": "2026-12-09 08:47",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=63",
+        "message_id": "om_x100b7ebe1e3eeca0b34a9236ab87ab2",
+        "message_position": "63",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:47",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "马老师，你上面回复的是解决第一个问题的，是不是？",
+        "create_time": "2026-12-09 08:47",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=64",
+        "message_id": "om_x100b7ebe1cc3c4bccf543597a325e94",
+        "message_position": "64",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@马海峰",
+        "create_time": "2026-12-09 08:47",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+            "key": "@_user_1",
+            "name": "马海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=65",
+        "message_id": "om_x100b7ebe1c98d8a8b080f241e824d12",
+        "message_position": "65",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:47",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "\u003cp\u003e是的，第二个点是前天发现的新问题\u003c/p\u003e",
+        "create_time": "2026-12-09 08:48",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=66",
+        "message_id": "om_x100b7ebe1b362cb0b4f45f50a480095",
+        "message_position": "66",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:48",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "好的，谢谢，辛苦",
+        "create_time": "2026-12-09 08:48",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=67",
+        "message_id": "om_x100b7ebe1844a8a4cec44103e8a3bb7",
+        "message_position": "67",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:48",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "第二个和第三个问题也需要你这边帮忙带回OMS 项目组",
+        "create_time": "2026-12-09 08:49",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=68",
+        "message_id": "om_x100b7ebe163924acb4a8d8a51a30b27",
+        "message_position": "68",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:49",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "\u003cp\u003e第三个问题 是多领域数据标准的事情，第二个需要项目组去解决了，涉及到承诺入库的设计，目前未转换为库存供应前是取得开工日期+制造周期，转换为库存供应时是取得当前时点---这两个问题我整理阐述清楚给到项目组把\u003c/p\u003e",
+        "create_time": "2026-12-09 08:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=69",
+        "message_id": "om_x100b7ebe110f80acb32205754b899ce",
+        "message_position": "69",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:51",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "[抱拳][抱拳]",
+        "create_time": "2026-12-09 08:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=70",
+        "message_id": "om_x100b7ebe110ed0a0ce8626056167e3e",
+        "message_position": "70",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "\u003cp\u003e@沈霜 ORM2026120200035这条看下你们那边ERP和oms给的是否一致\u003c/p\u003e",
+        "create_time": "2026-12-09 08:55",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_9968b54f07671b7485ed328120d481e7",
+            "key": "@_user_1",
+            "name": "沈霜"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=71",
+        "message_id": "om_x100b7ebe21d7f0a8b345f8a15ba4ebd",
+        "message_position": "71",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:55",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "任务令也一起发我一下",
+        "create_time": "2026-12-09 08:55",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=72",
+        "message_id": "om_x100b7ebe3f0d5884cf5f23023a21cd6",
+        "message_position": "72",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "QPTO26B273100",
+        "create_time": "2026-12-09 08:56",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=73",
+        "message_id": "om_x100b7ebe3b41d4a8cd1b87426ac2cda",
+        "message_position": "73",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "早上发现上次清单好几条数据都一致了，等下要问下是不是改了啥",
+        "create_time": "2026-12-09 08:57",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=74",
+        "message_id": "om_x100b7ebe382a54acb4f515b6858cf42",
+        "message_position": "74",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "[Invalid text JSON]",
+        "create_time": "2026-12-09 08:57",
+        "deleted": true,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=75",
+        "message_id": "om_x100b7ebe365314b4b3295147cd0faf5",
+        "message_position": "75",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:01",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "这条是mes和erp的时候有问题吗 我看备注上",
+        "create_time": "2026-12-09 08:59",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=76",
+        "message_id": "om_x100b7ebeced744b8ce5ecae7658c8f6",
+        "message_position": "76",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebe21d7f0a8b345f8a15ba4ebd",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:59",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@沈霜 不用看了 看错了 还是没变 配置里面也还没改，还是取得历史最大值",
+        "create_time": "2026-12-09 09:02",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_9968b54f07671b7485ed328120d481e7",
+            "key": "@_user_1",
+            "name": "沈霜"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=77",
+        "message_id": "om_x100b7ebec577eca4b09940dc6685445",
+        "message_position": "77",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebe382a54acb4f515b6858cf42",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:02",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "还是取得最大值，还没改。开发说等下配置好，你们那边从视图拉数据频次是？等配置好跑一次后，我们这供需跑完，你们那边拉数据处理完，可以再拉下数据一起分析一版\n![Image](img_v3_02187_a4ac80a0-b878-4606-a8b2-42b814663a2g)",
+        "create_time": "2026-12-09 09:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=78",
+        "message_id": "om_x100b7ebec1cf88acb4b6dd46c3d588d",
+        "message_position": "78",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:06",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "这个开发什么时候配置好？我们可以手动跑下同步数据，然后再验证",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=79",
+        "message_id": "om_x100b7ebeeaf410a8ce5ed658e1eeae8",
+        "message_position": "79",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebec1cf88acb4b6dd46c3d588d",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:09",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "\u003cp\u003e催了，再配置，好了要等下我们这边的供需求匹配定时器，然后我通知你妹这边跑，然后 可以挑非库存供应的看看时间是不是一致了，不会出现取历史最大值。解决掉历史多批次供需匹配，一个工单供应给一个订单行多个开工日期取最大值问题。但是一个供需匹配批次，一个订单行两个工单供应，工单分别是两个开工日期的情况下目前oms是取得两个中最晚的那个日期作为订单行的承诺上线日期，这部分可能要再视图或者你们的逻辑中做区分处理\u003c/p\u003e",
+        "create_time": "2026-12-09 09:13",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=80",
+        "message_id": "om_x100b7ebefdabd884ce7d1cb44fc8d03",
+        "message_position": "80",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:15",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@马海峰 好的",
+        "create_time": "2026-12-09 09:15",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+            "key": "@_user_1",
+            "name": "马海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=81",
+        "message_id": "om_x100b7ebef2f948acb1ed4d051bf1949",
+        "message_position": "81",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebefdabd884ce7d1cb44fc8d03",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:15",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "\u003cp\u003e配置改好了，下一次供需匹配是下午三点，下午跑完你们那边处理下，然后再拉一份数据给我看下。有一些单子以及库存供应了或者结束了 就不会再刷新了\u003c/p\u003e",
+        "create_time": "2026-12-09 10:51",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=82",
+        "message_id": "om_x100b7eb86c92a084cfe878c222731d7",
+        "message_position": "82",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:51",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "比如这些\n![Image](img_v3_02187_0ad590fb-4915-438f-ba52-c96ac3bf00dg)",
+        "create_time": "2026-12-09 10:52",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=83",
+        "message_id": "om_x100b7eb869ce10b4b0fa2f730db6782",
+        "message_position": "83",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@牛振东 @蔺雨桐 牛工、雨桐，这个你们确认一下，针对一个供需匹配批次，一个订单行两个工单供应，工单分别是两个开工日期的情况下目前oms是取得两个中最晚的那个日期作为订单行的承诺上线日期，这部分可能要再视图或者你们的逻辑中做区分处理，这个对齐下怎么处理",
+        "create_time": "2026-12-09 10:56",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_635008cc2affc45d23de666f2e7e7446",
+            "key": "@_user_1",
+            "name": "牛振东"
+          },
+          {
+            "id": "ou_271c27ad206c31bf2b533474db2d9ef5",
+            "key": "@_user_2",
+            "name": "蔺雨桐"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=84",
+        "message_id": "om_x100b7eb87af048a0b4a9101e0fc0a12",
+        "message_position": "84",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebefdabd884ce7d1cb44fc8d03",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:56",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@牛振东 @蔺雨桐 下午三点后我们再同步下数据，@马海峰 同步后，我会根据此前统计的异常工单进行再次确认",
+        "create_time": "2026-12-09 10:58",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_635008cc2affc45d23de666f2e7e7446",
+            "key": "@_user_1",
+            "name": "牛振东"
+          },
+          {
+            "id": "ou_271c27ad206c31bf2b533474db2d9ef5",
+            "key": "@_user_2",
+            "name": "蔺雨桐"
+          },
+          {
+            "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+            "key": "@_user_3",
+            "name": "马海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=85",
+        "message_id": "om_x100b7eb870d368acb3a624c21d51487",
+        "message_position": "85",
+        "msg_type": "text",
+        "reply_to": "om_x100b7eb86c92a084cfe878c222731d7",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:58",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "下午我晚点看吧 一堆会\n![Image](img_v3_02187_80c8dd81-e898-4296-a3a2-19af562800fg)",
+        "create_time": "2026-12-09 11:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=86",
+        "message_id": "om_x100b7eb80be4ccb4ce73a0f01bd1c4d",
+        "message_position": "86",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@沈霜 数据每小时58分刷新的，已经刷新了。",
+        "create_time": "2026-12-09 11:04",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_9968b54f07671b7485ed328120d481e7",
+            "key": "@_user_1",
+            "name": "沈霜"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=87",
+        "message_id": "om_x100b7eb81c734488b4a795a9bf97158",
+        "message_position": "87",
+        "msg_type": "text",
+        "reply_to": "om_x100b7eb870d368acb3a624c21d51487",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:04",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "我们还没跑供需呢",
+        "create_time": "2026-12-09 11:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=88",
+        "message_id": "om_x100b7eb829a4d4b0b0ffca8d7238c58",
+        "message_position": "88",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "@沈霜  这块咱们这侧没法处理，可信数据源就是oms加工的视图。\n\n视图数据是安装订单行、任务令维度，如果一个订单行两个工单供应，两种处理：\n1. 跟oms逻辑一样，取订单行的最晚时间，作为两个工单的承诺上线日期\n2. oms增加每个工单的承诺上线日期，Agent按工单维度监控 @马海峰",
+        "create_time": "2026-12-09 11:11",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_9968b54f07671b7485ed328120d481e7",
+            "key": "@_user_1",
+            "name": "沈霜"
+          },
+          {
+            "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+            "key": "@_user_2",
+            "name": "马海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=89",
+        "message_id": "om_x100b7eb8207e18b0ce153998f7366ba",
+        "message_position": "89",
+        "msg_type": "post",
+        "reply_to": "om_x100b7eb87af048a0b4a9101e0fc0a12",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:11",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "![Image](img_v3_02187_54efa978-ad36-4524-92b9-ca6d860324ag)\n@何洁 这条早上跟杨威沟通了下，事情他是知道的，他建议那库存供应的wms的入库日期，济南场景下部分是所谓的一单一议，但是也有一部分分销业务，也就是库存供应的不是那个工单。他能接受这个区别点",
+        "create_time": "2026-12-09 11:12",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+            "key": "@_user_1",
+            "name": "何洁"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=90",
+        "message_id": "om_x100b7eb83cd35ca4cf6eb0d66a3c9d4",
+        "message_position": "90",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:25",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_4127d103d31f8c09be11d4907062fd0e",
+        "content": "![Image](img_v3_02187_2ffbc2d1-cae3-47b0-a3cf-70cf549278dg)\n第三条鞠鹏提给COE，让专家来搞吧",
+        "create_time": "2026-12-09 11:13",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_4127d103d31f8c09be11d4907062fd0e\u0026position=91",
+        "message_id": "om_x100b7eb83bdd30a4cfdfc86fe85270c",
+        "message_position": "91",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_dc403e1c0af2aed46ecdbae406924914",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "马海峰",
+          "sender_i18n_names": {
+            "en_us": "mahaifeng"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:13",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 29
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 29
+    }
+  }
+}

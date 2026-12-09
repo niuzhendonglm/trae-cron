@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_127eefba071997fecbda78dc3d991484",
+        "content": "\u003ccard title=\"SOP检测告警 · 自检测试\"\u003e\n**原因：** 这条只用于确认 Webhook 地址与签名密钥是否正确，看到即可忽略\n**工位：** C0005-H001-P005-L01-001\n**组件：** -\n**位置：** 配置页发起的通路自检，不是真实异常\n**SN：** SELFTEST\n**记录ID：** -\n**时间：** 2026-12-09 17:48:06\n\u003c/card\u003e",
+        "create_time": "2026-12-09 17:48",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_127eefba071997fecbda78dc3d991484\u0026position=7460",
+        "message_id": "om_x100b7ea673a35cb4b4f1dd596e7bc32",
+        "message_position": "7460",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "自定义机器人",
+          "open_bot_id": "ou_6f53d20bd10ce4125a1021bb96bba792",
+          "sender_i18n_names": {
+            "en_us": "自定义机器人",
+            "zh_cn": "自定义机器人"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

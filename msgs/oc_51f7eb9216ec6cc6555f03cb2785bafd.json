@@ -1,0 +1,1074 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B231302】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B231302\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已完工\n最后更新时间：2026-12-08 12:30\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102300010】存在交期延误与数量交付缺口风险。\n客户名称：济南汇川科技发展有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户济南汇川科技发展有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1214",
+        "message_id": "om_x100b7ea143da0ca0b3abc3db0979a06",
+        "message_position": "1214",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A304675】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A304675\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已完工\n最后更新时间：2026-12-09 16:00\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111800035】存在交期延误与数量交付缺口风险。\n客户名称：无锡新海特自动化科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户无锡新海特自动化科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1215",
+        "message_id": "om_x100b7ea140f6b0a0ce56105398c5f14",
+        "message_position": "1215",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26A281306】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26A281306\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-11-22\n实际时间：-\n当前状态：已创建\n最后更新时间：2026-10-29 16:00\n延迟时长：16天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102600034】存在交期延误与数量交付缺口风险。\n客户名称：扬州鼎阳自动化设备有限公司\n承诺入库日期：2026-11-22\n交期延误风险描述：客户扬州鼎阳自动化设备有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1216",
+        "message_id": "om_x100b7ea140b03c70ce75cd276461128",
+        "message_position": "1216",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300560】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300560\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-04 11:03\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900007】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1217",
+        "message_id": "om_x100b7ea1400560b0b4c4226e93c3a97",
+        "message_position": "1217",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300564】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300564\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-04 11:05\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900008】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1218",
+        "message_id": "om_x100b7ea141d6e0b0b3a804a8f06d7b3",
+        "message_position": "1218",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300548】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300548\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-03 13:55\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900015】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1219",
+        "message_id": "om_x100b7ea141ae5cb4b0f339cf05e54ff",
+        "message_position": "1219",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300540】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300540\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-03 13:31\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900018】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1220",
+        "message_id": "om_x100b7ea1411c14b8b36acfcfd8830b7",
+        "message_position": "1220",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300576】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300576\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-05 13:36\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900023】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1221",
+        "message_id": "om_x100b7ea15ee908a0b4fda302539bf13",
+        "message_position": "1221",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300572】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300572\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-05 13:34\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900024】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1222",
+        "message_id": "om_x100b7ea15eb6f4bcceb1eada8098975",
+        "message_position": "1222",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300552】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300552\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-04 10:57\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900025】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1223",
+        "message_id": "om_x100b7ea15e0320b4cffbf28387232e4",
+        "message_position": "1223",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300512】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300512\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 10:29\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900009】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1224",
+        "message_id": "om_x100b7ea15fc294b8cf5d447e04e3105",
+        "message_position": "1224",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300500】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300500\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 10:22\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900010】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1225",
+        "message_id": "om_x100b7ea15f4ff4a4cef228a5ea45da2",
+        "message_position": "1225",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300520】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300520\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 14:09\n**【订单交期影响信息】**\n履行订单【ORM2026102900014】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1226",
+        "message_id": "om_x100b7ea15f1e7cb4b08ddf0dcb591df",
+        "message_position": "1226",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【上线异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300524】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300524\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺时间上线生产\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已下发\n最后更新时间：2026-12-04 15:55\n**【订单交期影响信息】**\n履行订单【ORM2026102900017】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺上线日期：2026-12-09\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺时间上线生产】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1227",
+        "message_id": "om_x100b7ea15c8fd4bccf53936e92edeb9",
+        "message_position": "1227",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B091318】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B091318\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:17\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110600009】存在交期延误与数量交付缺口风险。\n客户名称：湖北晟荆电气有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户湖北晟荆电气有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1228",
+        "message_id": "om_x100b7ea15c53b4acb3755774bec7a35",
+        "message_position": "1228",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B091319】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B091319\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:20\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110600014】存在交期延误与数量交付缺口风险。\n客户名称：湖北晟荆电气有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户湖北晟荆电气有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1229",
+        "message_id": "om_x100b7ea15c24b0b4ce32e5bcd8113e5",
+        "message_position": "1229",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B191328】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B191328\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:44\n**【订单交期影响信息】**\n履行订单【ORM2026111900001】存在交期延误与数量交付缺口风险。\n客户名称：济南汇川科技发展有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户济南汇川科技发展有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1230",
+        "message_id": "om_x100b7ea15dfbc0a0cfc38a4be588afb",
+        "message_position": "1230",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B040500】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B040500\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-11-30\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-11-30 15:10\n延迟时长：8天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110300011】存在交期延误与数量交付缺口风险。\n客户名称：江森自控楼宇设备科技（无锡）有限公司\n承诺入库日期：2026-11-30\n交期延误风险描述：客户江森自控楼宇设备科技（无锡）有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1231",
+        "message_id": "om_x100b7ea15d7c54a0b372457dac114d4",
+        "message_position": "1231",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B101310】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B101310\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-04\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-04 11:19\n延迟时长：4天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110600005】存在交期延误与数量交付缺口风险。\n客户名称：湖南江荣信达电子科技有限公司\n承诺入库日期：2026-12-04\n交期延误风险描述：客户湖南江荣信达电子科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1232",
+        "message_id": "om_x100b7ea15d311cb8b4c3979f278db3a",
+        "message_position": "1232",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121331】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121331\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 11:34\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100055】存在交期延误与数量交付缺口风险。\n客户名称：四川依盾机电科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户四川依盾机电科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1233",
+        "message_id": "om_x100b7ea15aa4bca0ce98b1f76aae9fa",
+        "message_position": "1233",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B031309】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B031309\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:45\n**【订单交期影响信息】**\n履行订单【ORM2026102900043】存在交期延误与数量交付缺口风险。\n客户名称：陕西亚荣电气自动化设备有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户陕西亚荣电气自动化设备有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1234",
+        "message_id": "om_x100b7ea15a620ca0b097331ced77db5",
+        "message_position": "1234",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B101312】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B101312\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:08\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110600007】存在交期延误与数量交付缺口风险。\n客户名称：烟台欧能电子科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户烟台欧能电子科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1235",
+        "message_id": "om_x100b7ea15bdc74a0ce5a41ffc6158fe",
+        "message_position": "1235",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B101313】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B101313\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已完工\n最后更新时间：2026-12-09 20:30\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026110600015】存在交期延误与数量交付缺口风险。\n客户名称：烟台欧能电子科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户烟台欧能电子科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1236",
+        "message_id": "om_x100b7ea15b9b98a8b0857985907c58a",
+        "message_position": "1236",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121310】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121310\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:45\n**【订单交期影响信息】**\n履行订单【ORM2026111100020】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1237",
+        "message_id": "om_x100b7ea15b6ea4a0b083f438b687ce7",
+        "message_position": "1237",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121314】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121314\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 11:34\n延迟时长：1天 9.4小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100021】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1238",
+        "message_id": "om_x100b7ea15b108ca8b4cdb2302d51df9",
+        "message_position": "1238",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121318】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121318\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:08\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100024】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1239",
+        "message_id": "om_x100b7ea158db34a8b0e730ee3884108",
+        "message_position": "1239",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121311】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121311\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:45\n**【订单交期影响信息】**\n履行订单【ORM2026111100026】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1240",
+        "message_id": "om_x100b7ea15886c0a4ce17257c907fd95",
+        "message_position": "1240",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121315】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121315\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 11:34\n延迟时长：1天 9.4小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100027】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1241",
+        "message_id": "om_x100b7ea1584ea8b0cff1b66b2d9722a",
+        "message_position": "1241",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121319】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121319\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:08\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100029】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1242",
+        "message_id": "om_x100b7ea15800e0a8cec8c4ac070ee7c",
+        "message_position": "1242",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121320】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121320\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:08\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100032】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1243",
+        "message_id": "om_x100b7ea159ded8a0b4bc96683087f2f",
+        "message_position": "1243",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121312】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121312\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:45\n**【订单交期影响信息】**\n履行订单【ORM2026111100034】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1244",
+        "message_id": "om_x100b7ea15983f8b0b4ac013ec17bcb8",
+        "message_position": "1244",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121316】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121316\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 11:35\n延迟时长：1天 9.4小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100035】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1245",
+        "message_id": "om_x100b7ea1595bfca8b0541e3aed9b51d",
+        "message_position": "1245",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121321】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121321\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 13:08\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100036】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1246",
+        "message_id": "om_x100b7ea1591158b8cfbbdd0d0310e03",
+        "message_position": "1246",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121317】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121317\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 11:35\n延迟时长：1天 9.4小时\n**【订单交期影响信息】**\n履行订单【ORM2026111100037】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1247",
+        "message_id": "om_x100b7ea156d804acb094e6caf640d4a",
+        "message_position": "1247",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B121313】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B121313\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 13:46\n**【订单交期影响信息】**\n履行订单【ORM2026111100038】存在交期延误与数量交付缺口风险。\n客户名称：南京合智益昇智能科技有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户南京合智益昇智能科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1248",
+        "message_id": "om_x100b7ea15683b4b0b09ed4d39b77ee6",
+        "message_position": "1248",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26B124767】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26B124767\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-07 10:27\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026111800038】存在交期延误与数量交付缺口风险。\n客户名称：常州宏尔发机电有限公司\n承诺入库日期：2026-12-07\n交期延误风险描述：客户常州宏尔发机电有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1249",
+        "message_id": "om_x100b7ea1565474a0b0937253ff785ca",
+        "message_position": "1249",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300508】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300508\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 10:27\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900026】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1250",
+        "message_id": "om_x100b7ea1561b14a0b4ffd9a9ebd3ecc",
+        "message_position": "1250",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【上线异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300528】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300528\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺时间上线生产\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已下发\n最后更新时间：2026-12-04 15:54\n**【订单交期影响信息】**\n履行订单【ORM2026102900029】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺上线日期：2026-12-09\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺时间上线生产】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1251",
+        "message_id": "om_x100b7ea157fd5ca0b07b2e9b02ca86c",
+        "message_position": "1251",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300504】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300504\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-08\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 13:46\n延迟时长：21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900022】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-08\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1252",
+        "message_id": "om_x100b7ea15743c13cb3c860e1e42bdc9",
+        "message_position": "1252",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300516】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300516\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-09\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-09 14:06\n**【订单交期影响信息】**\n履行订单【ORM2026102900030】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-09\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1253",
+        "message_id": "om_x100b7ea1571cd0a4b32d007e1f47d4b",
+        "message_position": "1253",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B273076】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B273076\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-06\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-08 19:57\n延迟时长：2天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102700020】存在交期延误与数量交付缺口风险。\n客户名称：镇江卓佰电气有限公司\n承诺入库日期：2026-12-06\n交期延误风险描述：客户镇江卓佰电气有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1254",
+        "message_id": "om_x100b7ea154d1bca0cf2a60eb179614a",
+        "message_position": "1254",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26B194853】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26B194853\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-07\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-05 18:09\n延迟时长：1天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026120400004】存在交期延误与数量交付缺口风险。\n客户名称：-\n承诺入库日期：2026-12-07\n交期延误风险描述：客户-的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1255",
+        "message_id": "om_x100b7ea15493aca0b348f69f7ea557f",
+        "message_position": "1255",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QPTO26B120006】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QPTO26B120006\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-06\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-05 13:29\n延迟时长：2天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026120400025】存在交期延误与数量交付缺口风险。\n客户名称：湖南江荣信达电子科技有限公司\n承诺入库日期：2026-12-06\n交期延误风险描述：客户湖南江荣信达电子科技有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1256",
+        "message_id": "om_x100b7ea1545338acce9a8d1808cff62",
+        "message_position": "1256",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_51f7eb9216ec6cc6555f03cb2785bafd",
+        "content": "\u003ccard title=\"【入库异常】 告警通知： 任务令异常对订单交期影响告警通知\" subtitle=\"【异常任务令号：QYTO26A300556】　【严重程度：高】\"\u003e\n「2026/12/09 21:00」\n**【异常信息】**\n异常任务令号：QYTO26A300556\n异常发生时间：2026-12-09（周三）\n异常信息描述：未按承诺入库时间入库\n承诺时间：2026-12-05\n实际时间：-\n当前状态：已开工\n最后更新时间：2026-12-04 11:00\n延迟时长：3天 21小时\n**【订单交期影响信息】**\n履行订单【ORM2026102900027】存在交期延误与数量交付缺口风险。\n客户名称：万华化学集团物资有限公司\n承诺入库日期：2026-12-05\n交期延误风险描述：客户万华化学集团物资有限公司的履行订单受到【未按承诺入库时间入库】影响，履行订单整体交付存在延误风险。\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:03",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_51f7eb9216ec6cc6555f03cb2785bafd\u0026position=1257",
+        "message_id": "om_x100b7ea1543d68a0cf687e38e649209",
+        "message_position": "1257",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_c08abc1da138d00f",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "任务令异常订单影响通知",
+          "open_bot_id": "ou_8f8e0f24210e180dea7cd1a76ac1bd70",
+          "sender_i18n_names": {
+            "en_us": "任务令异常订单影响通知",
+            "zh_cn": "任务令异常订单影响通知"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 44
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 44
+    }
+  }
+}

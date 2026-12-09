@@ -1,0 +1,210 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@袁彬(ou_ecf3da2a84219af245eead88732b741d) 编辑了电子表格 [ST\u0026工厂驾驶舱指标开发方案](https://inovance.feishu.cn/wiki/EgS3wjiw8iI0xGkTlQWcuBHinmb?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/EgS3wjiw8iI0xGkTlQWcuBHinmb?subscription=1\u0026from=subscription_diff\u0026changes=CM%2BZhcTdq7LYaRADGLMGILMGKMTW4tgG) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 09:43",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_ecf3da2a84219af245eead88732b741d",
+            "key": "@_user_1",
+            "name": "袁彬"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1321",
+        "message_id": "om_x100b7ebf6a2c7480c1354a6e01da893",
+        "message_position": "1321",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@陈雨洁(ou_510f5c2851991ed329ba2cad34fb26f8) 编辑了文档 [岳阳实时线体\u0026部门看板方案](https://inovance.feishu.cn/wiki/DnniwYVEFiWsV6k9KtkcNDxunlh?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/DnniwYVEFiWsV6k9KtkcNDxunlh?subscription=1\u0026from=subscription_diff\u0026changes=CikKG1NrQnNkM201dG9CZTZTeDFWVUtjcjZPRm5RZhIERE9DWBoEgwyJDAo1ChtKS2ozd1k4eE9oTnVaTWJMY2RvY0Q5M1NuamgSEFdISVRFQk9BUkRfQkxPQ0saBIIaghoQgPri2AY%3D\u0026is_docx_wiki=1) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 10:59",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_510f5c2851991ed329ba2cad34fb26f8",
+            "key": "@_user_1",
+            "name": "陈雨洁"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1322",
+        "message_id": "om_x100b7eb80c0374a0c3184639a8308f4",
+        "message_position": "1322",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@张辉(ou_c3442294474e569b80425926291efeb8) 编辑了电子表格 [ISC数字化使能中心激励奖项提报](https://inovance.feishu.cn/wiki/ORn4waXKWi5tZMkrEA4cOlREnlE?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/ORn4waXKWi5tZMkrEA4cOlREnlE?subscription=1\u0026from=subscription_diff\u0026changes=CISAlPb7tv7JaBADGJYDIJYDKICp49gG) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 12:39",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c3442294474e569b80425926291efeb8",
+            "key": "@_user_1",
+            "name": "张辉"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1323",
+        "message_id": "om_x100b7eb9f655aca8cd01e89ba005579",
+        "message_position": "1323",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@黄金钢(ou_81c29721acf454ac727a80623cab8fcb) 编辑了电子表格 [ST\u0026工厂驾驶舱指标开发方案](https://inovance.feishu.cn/wiki/EgS3wjiw8iI0xGkTlQWcuBHinmb?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/EgS3wjiw8iI0xGkTlQWcuBHinmb?subscription=1\u0026from=subscription_diff\u0026changes=CM%2BZhcTdq7LYaRADGLQGILQGKOTi49gG) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 14:42",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_81c29721acf454ac727a80623cab8fcb",
+            "key": "@_user_1",
+            "name": "黄金钢"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1324",
+        "message_id": "om_x100b7ebbc8102888cf56f60c3ae45ac",
+        "message_position": "1324",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@张隆灿(ou_bea951464fdca49318929ded56731834) 编辑了文档 [电装数字化建设文档](https://inovance.feishu.cn/wiki/HCTswIzfHiaVTzkexcsc0AW8nWg?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/HCTswIzfHiaVTzkexcsc0AW8nWg?subscription=1\u0026from=subscription_diff\u0026oversize=1\u0026subscribe_change_id=7717228742921604044\u0026is_docx_wiki=1) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 17:11",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bea951464fdca49318929ded56731834",
+            "key": "@_user_1",
+            "name": "张隆灿"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1325",
+        "message_id": "om_x100b7ea5fd4c9c90cfccb12063daf82",
+        "message_position": "1325",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_9862a3c97f639ff3215bb757b9f7f9bc",
+        "content": "\u003ccard title=\"文档内容变更提醒\"\u003e\n@邱治钧(ou_ce3b309a1adb865c60cf7c112da25d62) 编辑了电子表格 [ISC数字化使能中心激励奖项提报](https://inovance.feishu.cn/wiki/ORn4waXKWi5tZMkrEA4cOlREnlE?from=subscription)\n[查看变更详情](https://inovance.feishu.cn/wiki/ORn4waXKWi5tZMkrEA4cOlREnlE?subscription=1\u0026from=subscription_diff\u0026changes=CISAlPb7tv7JaBADGJcDIJcDKNy75NgG) [取消关注]\n\u003c/card\u003e",
+        "create_time": "2026-12-09 17:52",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_ce3b309a1adb865c60cf7c112da25d62",
+            "key": "@_user_1",
+            "name": "邱治钧"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_9862a3c97f639ff3215bb757b9f7f9bc\u0026position=1326",
+        "message_id": "om_x100b7ea600abd490df8dc29cc23f60c",
+        "message_position": "1326",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0c2cea3eef8100d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "云文档助手",
+          "open_bot_id": "ou_bea63df3fdeb80b092045b7641b5b26d",
+          "sender_i18n_names": {
+            "en_us": "Docs Assistant",
+            "ja_jp": "Docs アシスタント",
+            "zh_cn": "云文档助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 6
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 6
+    }
+  }
+}

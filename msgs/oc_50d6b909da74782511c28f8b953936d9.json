@@ -1,0 +1,293 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "@孙桦君 孙工早，目前数据只同步到11月27号吗",
+        "create_time": "2026-12-09 08:39",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+            "key": "@_user_1",
+            "name": "孙桦君"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=140",
+        "message_id": "om_x100b7ebe7d978ca8dfd626dd09ae9a7",
+        "message_position": "140",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:39",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "得看看部署的服务器上定时任务是否开了，我看一下",
+        "create_time": "2026-12-09 09:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=141",
+        "message_id": "om_x100b7ebed85588a8c015976a82335f3",
+        "message_position": "141",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "如果是接口取的，那接口数据肯定是1小时更新一次的",
+        "create_time": "2026-12-09 09:06",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=142",
+        "message_id": "om_x100b7ebed63164a0c1bde784525e79b",
+        "message_position": "142",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "刘工，更新一次需要十几分钟到几十分钟，如果换成这样的设计，很有可能问数的时候卡到更新的窗口期",
+        "create_time": "2026-12-09 09:08",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=143",
+        "message_id": "om_x100b7ebed13d74bcdf1bc52adaea07b",
+        "message_position": "143",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "这个我知道啊，所以我问数据是只到11月27号吗",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=144",
+        "message_id": "om_x100b7ebeed89a4acc4a71952967df20",
+        "message_position": "144",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "[Image: img_v3_02187_985e2ced-218f-4fa0-a36d-f946be5d472g]",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=145",
+        "message_id": "om_x100b7ebeeaf1b8b0de392e28fa3d5d3",
+        "message_position": "145",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "[Image: img_v3_02187_367e80ca-ff7a-412f-8608-3b1098d54f5g]",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=146",
+        "message_id": "om_x100b7ebeeb0694b0c1f6341e6512ca1",
+        "message_position": "146",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "近7天没有数据",
+        "create_time": "2026-12-09 09:09",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=147",
+        "message_id": "om_x100b7ebee8f4d0b4de81b3e9e76ab42",
+        "message_position": "147",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "这次部署的时候还没开更新，我们马上处理下",
+        "create_time": "2026-12-09 09:14",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=148",
+        "message_id": "om_x100b7ebef9ef68b0c1e0a080e46838d",
+        "message_position": "148",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:14",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "更新完毕和您同步",
+        "create_time": "2026-12-09 09:14",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=149",
+        "message_id": "om_x100b7ebef90f8cb0c4359913ec3b0d6",
+        "message_position": "149",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:14",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "刘工，已经在同步中了，过程大概需要40-50min",
+        "create_time": "2026-12-09 09:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=150",
+        "message_id": "om_x100b7ebe86d8dcb4c30d2118894539d",
+        "message_position": "150",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:18",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_50d6b909da74782511c28f8b953936d9",
+        "content": "刘工，数据更新完毕，您可以试一下\n试用链接：https://ifg-ide.inovance.com/isc/delay-chatbi/",
+        "create_time": "2026-12-09 11:48",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_50d6b909da74782511c28f8b953936d9\u0026position=151",
+        "message_id": "om_x100b7eb8b99f74b0c3878652207802f",
+        "message_position": "151",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f9cc416cff7061b9388dc2e9a287a9f5",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙桦君",
+          "sender_i18n_names": {
+            "en_us": "ivy"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 12
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 12
+    }
+  }
+}

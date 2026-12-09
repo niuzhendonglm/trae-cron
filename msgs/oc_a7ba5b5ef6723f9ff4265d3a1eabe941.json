@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_a7ba5b5ef6723f9ff4265d3a1eabe941",
+        "content": "[Image: img_v3_02187_b3528325-d810-43cc-a558-4300bf47366g]",
+        "create_time": "2026-12-09 14:20",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a7ba5b5ef6723f9ff4265d3a1eabe941\u0026position=1108",
+        "message_id": "om_x100b7ebb7d7ea8b4c384ceb3a41a81e",
+        "message_position": "1108",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_854e0d9af66503644ccd1c816a174d35",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "姚中华",
+          "sender_i18n_names": {
+            "en_us": "yaozhonghua"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_a7ba5b5ef6723f9ff4265d3a1eabe941",
+        "content": "小时产出IT还在优化未完成@姚士坤",
+        "create_time": "2026-12-09 14:22",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_a2b203466c3ebc6851a1636b049077b1",
+            "key": "@_user_1",
+            "name": "姚士坤"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a7ba5b5ef6723f9ff4265d3a1eabe941\u0026position=1109",
+        "message_id": "om_x100b7ebb7667388cc300a0aa0dbe241",
+        "message_position": "1109",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_1afa5d0a1bb115f681f3bd9961b1e708",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "胡响超",
+          "sender_i18n_names": {
+            "en_us": "huxiangchao"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:22",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_a7ba5b5ef6723f9ff4265d3a1eabe941",
+        "content": "@姚中华",
+        "create_time": "2026-12-09 14:22",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_854e0d9af66503644ccd1c816a174d35",
+            "key": "@_user_1",
+            "name": "姚中华"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a7ba5b5ef6723f9ff4265d3a1eabe941\u0026position=1110",
+        "message_id": "om_x100b7ebb7624c4bcc485f45a7c5b6b8",
+        "message_position": "1110",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_1afa5d0a1bb115f681f3bd9961b1e708",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "胡响超",
+          "sender_i18n_names": {
+            "en_us": "huxiangchao"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:22",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_a7ba5b5ef6723f9ff4265d3a1eabe941",
+        "content": "好的",
+        "create_time": "2026-12-09 14:22",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a7ba5b5ef6723f9ff4265d3a1eabe941\u0026position=1111",
+        "message_id": "om_x100b7ebb749c78a4dd3ab740aee1dea",
+        "message_position": "1111",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_854e0d9af66503644ccd1c816a174d35",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "姚中华",
+          "sender_i18n_names": {
+            "en_us": "yaozhonghua"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 4
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 4
+    }
+  }
+}

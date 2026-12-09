@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_a89f2cb3fd27cc8fc4aa80f37bc12185",
+        "content": "解琦 invited 龚淑娴 to the group. New members can view all chat history.",
+        "create_time": "2026-12-09 17:32",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a89f2cb3fd27cc8fc4aa80f37bc12185\u0026position=679",
+        "message_id": "om_x100b7ea64c0be0b0de66f338115e766",
+        "message_position": "679",
+        "msg_type": "system",
+        "sender": {
+          "id": "",
+          "id_type": "",
+          "sender_type": "",
+          "tenant_key": ""
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

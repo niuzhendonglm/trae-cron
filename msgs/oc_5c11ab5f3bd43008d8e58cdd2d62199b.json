@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_5c11ab5f3bd43008d8e58cdd2d62199b",
+        "content": "**运维日报 - 2026-12-08**\n\n**统计区间**：2026-12-08 ~ 2026-12-08（共 1 天）\n**分日问题数**：2026-12-08:35\n**总问题数 35｜已回答 21｜待跟进 5｜AI 补充 9**\n\n**问题分类统计**\n- 运维问题 12（34.3%）\n- 工具使用 9（25.7%）\n- 工作沟通 5（14.3%）\n- 产品需求 3（8.6%）\n- 开发问题 3（8.6%）\n- 技术讨论 2（5.7%）\n- 流程咨询 1（2.9%）\n\n**🔔 待办事项**\n1. InoAI 知识社区：报错截图、频繁弹窗、自建 Skill 不显示，单呈祥/李炎杰排查中\n2. 电装中心 B2 PA 看板无数据，牛振东排查服务异常\n3. 报告解读智能体数据不一致，孙桦君/曾亚剑对齐数据来源\n4. 人员技能矩阵看板分层级展示及滚动条优化，本月底完成\n5. 采购 AI 项目明天 11:00 对接，需开通 InoPur/Gitlab 权限并梳理审批场景与数据源\n\n**📈 趋势分析**\n1. 12-08 共 35 条，较 12-07（31 条）增长 12.9%，较上周同日（48 条）下降 27.1%\n2. 近 7 天合计 160 条，12-03 峰值 47 条，周末问题量极低\n3. 运维问题占比最高（34.3%），工具使用次之（25.7%），需补充 InoAI 操作指引\n\n日报全文：https://inovance.feishu.cn/docx/SgW7dMmFcoHd3Tx8CoGcgl5VnGg\n数据来源：https://inovance.feishu.cn/base/KezfbQ2fDaNBonskSTZcM3YVnWf?table=tblrHaPTUI8x71ot",
+        "create_time": "2026-12-09 04:06",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_5c11ab5f3bd43008d8e58cdd2d62199b\u0026position=473",
+        "message_id": "om_x100b7eb27a5f74a0c1e5f7dd7dceab1",
+        "message_position": "473",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_5c11ab5f3bd43008d8e58cdd2d62199b",
+        "content": "\u003ccard title=\"Inoclaw 精选消息 · 每日QA精选\"\u003e\n**数据范围**：2026-12-08 ~ 2026-12-09\n**本次新增**：6 条QA（含回答要点）\n---\n**一、操作指南**\n\n**42. InoClaw 每次执行工具都重复弹出权限提醒，点了「始终允许」也没用，怎么办？**\n**回答**：\n1. 不同工具的执行权限分开，「始终允许」只对当前工具生效；\n2. 在设置里把权限改为「自动审批」；\n3. 也可在「当前会话的权限」里改为「自动审批」，减少重复弹窗。\n---\n**二、产品动态**\n\n**25. 计划开工日期与实际开工日期为什么要拆分？后续由哪个系统提供？**\n**回答**：\n1. 现状 ERP 中二者是同一字段，需要拆分；\n2. 计划开工由 ERP 生成后传给 MES，实际开工由 MES 产生后回写 ERP 任务令；\n3. ERP 可提供分开的两个字段、新开字段接收 MES 实际开工日期，ERP 侧本周完成，OMS 侧 12 月底版本；\n4. 计划完成日期 ERP 12 月底提供，实际完成日期暂无；MES 具有实际开工与实际下线日期。\n---\n**三、技术问答**\n\n**124. 实时同步 POC 中四张表数据都同步到同一个默认 topic、topic 映射配置不生效，如何处理？**\n**回答**：\n1. 四张表都打到同一个默认 topic（UNITVALUE_dsg），按表映射未生效，目标端只有一张表有数据；\n2. 删原任务，将大表与其余四表拆成两个任务重建，清理 _dsg 后缀表；\n3. 一 topic 对应一表、映射分开单独写，重启后自动清理并重同步；\n4. 初始化后无新数据也可能是 dp 授权到期，需申请续期（最终结果群里暂无确认）。\n\n**125. 驱控线头看板左上角「班次计划产出」与右侧「任务令计划产出」总和不一致，是什么原因？**\n**回答**：\n1. 两个模块统计口径不同；\n2. 班次计划产出取总的计划产出、未筛选；\n3. 任务令计划产出做了筛选、剔除已完成任务令，故合计偏小、易误导；\n4. 处理方向：统一两模块口径，评估是否纳入已完成任务令。\n\n**126. 承诺上线日期与任务令最新上线日期不一致，排查到的原因是什么？**\n**回答**：\n1. 履行通道节点配置为取 MAX 供需记录最大日期，导致与任务令最新上线日期不一致；\n2. 一个工单供应一个履行订单行时，未按单批次号取 MAX 日期，造成日期问题；\n3. 一行多工单供应取最晚本身不存在问题，但要解决多日期被判定异常需双方一起改方案、优化视图设计；\n4. 是否不应使用 MAX 口径待内部对齐。\n\n**127. 「本体建模」和我们平时做系统的建逻辑表有什么区别？**\n**回答**：\n1. 本体构建从业务视角梳理业务对象间逻辑关系，输出业务对象关系网图；\n2. 建逻辑表是在理清业务对象→数据实体→属性→实体关系后构建，属 IT 视角；\n3. 两者目标、操作对象、输出差异大，知识图谱相似但不等同；\n4. 本体是业务视角抽象、建模是数据视角（3 范式），智能体可绑定本体，需业务+技术复合能力。\n---\n[查看完整文档](https://inovance.feishu.cn/docx/UZqRddDCxoKy0VxxqjjcX4XZnfg)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 06:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_5c11ab5f3bd43008d8e58cdd2d62199b\u0026position=474",
+        "message_id": "om_x100b7eb3bdf324a0cecc04c231bb0c6",
+        "message_position": "474",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_5c11ab5f3bd43008d8e58cdd2d62199b",
+        "content": "[Image: img_v3_02187_5fd1f53b-3f7c-43dd-8c01-df0b336703bg]",
+        "create_time": "2026-12-09 09:02",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_5c11ab5f3bd43008d8e58cdd2d62199b\u0026position=475",
+        "message_id": "om_x100b7ebec53c7c84df2c40a5017f9bf",
+        "message_position": "475",
+        "msg_type": "image",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

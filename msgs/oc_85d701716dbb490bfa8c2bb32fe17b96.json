@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_85d701716dbb490bfa8c2bb32fe17b96",
+        "content": "\u003ccard title=\"致研发管理部工业AI团队的感谢信！\"\u003e\n[图片]\n**发件人：**\nwanxiangyang（万向阳） \u003c­wanxiangyang@inovance.com­\u003e\n**时间：**\n2026-12-09T07:21:17Z（2026-12-09T07:21:17Z）2026-12-09T07:21:17Z\n[分享至会话](https://applink.feishu.cn/client/mail/card/share?account_id=7507084092717678593\u0026thread_id=MigyDNkWTyhX13hZuxlYYAdF680%3D\u0026message_id=MigyDNkWTyhX13hZuxlYYAdF680%3D\u0026subject=%E8%87%B4%E7%A0%94%E5%8F%91%E7%AE%A1%E7%90%86%E9%83%A8%E5%B7%A5%E4%B8%9AAI%E5%9B%A2%E9%98%9F%E7%9A%84%E6%84%9F%E8%B0%A2%E4%BF%A1%EF%BC%81) ⋮ [删除邮件](https://applink.feishu.cn/client/mail/card/delete?account_id=7507084092717678593\u0026thread_id=MigyDNkWTyhX13hZuxlYYAdF680%3D\u0026message_id=MigyDNkWTyhX13hZuxlYYAdF680%3D), [标记为垃圾邮件](https://applink.feishu.cn/client/mail/card/spam?account_id=7507084092717678593\u0026thread_id=MigyDNkWTyhX13hZuxlYYAdF680%3D\u0026message_id=MigyDNkWTyhX13hZuxlYYAdF680%3D)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 15:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_85d701716dbb490bfa8c2bb32fe17b96\u0026position=102",
+        "message_id": "om_x100b7ea459496ca8c1e35fcef425447",
+        "message_position": "102",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a0d9f910adf8d00d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "邮箱助手",
+          "open_bot_id": "ou_ab6a2bd92438cfcf932f74fa550a87c5",
+          "sender_i18n_names": {
+            "en_us": "Mail Assistant",
+            "ja_jp": "メールアシスタント",
+            "zh_cn": "邮箱助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

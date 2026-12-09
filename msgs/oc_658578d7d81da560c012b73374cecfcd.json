@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_658578d7d81da560c012b73374cecfcd",
+        "content": "\u003cfile key=\"file_v3_00187_0fcba599-02d6-4d56-9f4f-aa75529fb3ag\" name=\"2026年IOC年度任务结项评审材料 V3  20261130 -.pptx\"/\u003e",
+        "create_time": "2026-12-09 10:38",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_658578d7d81da560c012b73374cecfcd\u0026position=379",
+        "message_id": "om_x100b7ebfbd1084a0b4bf896309109e0",
+        "message_position": "379",
+        "msg_type": "file",
+        "sender": {
+          "id": "ou_4e63341423c72c5725811bb7d839dc1e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "万向阳",
+          "sender_i18n_names": {
+            "en_us": "wanxiangyang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

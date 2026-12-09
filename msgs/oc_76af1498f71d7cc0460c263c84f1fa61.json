@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_76af1498f71d7cc0460c263c84f1fa61",
+        "content": "\u003ccard title=\"【需求】待处理清单，请关注\"\u003e\n@everyone 待处理清单如下：\n| 需求类型 | 所属看板/报表名称 | 所属模块/页面 | 现状描述 | 期望效果 | 期望完成时间 | 需求提出人 | 访问链接 | 开发负责人 | 计划开始时间 | 计划完成时间 | 需求状态 | 产品负责人 |\n|------|------|------|------|------|------|------|------|------|------|------|------|------|\n| 逻辑调整 | 计划侧库存可视数据集 |  | 计划侧库存可视数据集 没有海外公司的库存数据 | 添加海外公司的库存数据，当前主要添加韩国汇川 | 2026/09/25 |  |  |  |  |  | 已提交 |  |\n| 新增功能 | 职工技能矩阵看板 |  | 1、看板界面显示超出屏幕范围，无法上下左右滚动查看2、当前只允许以线体维度进行查阅，平台无法精准快速定位各异地工厂看板，不便于监管 | 1、看板增加上下左右滚动查看功能2、增加工厂/中心-部门-车间-线体等层架筛选功能 | 2026/12/31 |  |  |  |  |  | 已提交 |  |\n| 数据修正 | 工装、备件、刀具驾驶舱 | 所有模块 | TPM系统内仓库名称变更后，驾驶舱历史出入库、盘点、报废等模块的仓库名称仍然沿用旧名 | 驾驶舱仓库名称均在仓库名称表中通过id号查询获取 | 2026/12/11 |  |  |  | 2026/12/04 | 2026/12/14 | 已排期 |  |\n| 新增功能 | 驱控中心线体看板\u0026人员技能矩阵 |  | 新增线头看板对应人员岗位及产出直通率等信息 | 中心纤体看板及人员技能矩阵能够正常显示 | 2026/12/04 |  | https://ssda.inovance.com/bi/embed/3/vScreen/147?\u0026openMode=1\u0026accessKey=uif9ezYu\u0026inline=true |  | 2026/12/04 | 2026/12/09 | 已排期 |  |\n| 新增功能 | 驱控看板优化 | 驱控线体看板 |  | 1、各线体增加产品系列，产能，人数信息，方便外部客户快速了解生产信息；2、PA线体的目标产出，不显示，原因查询并纠正；3、任务令信息内容，滚动时间延长至30s，能够看完对应的信息在滚动 |  |  | https://ssda.inovance.com/bi/embed/3/vScreen/147?\u0026openMode=1\u0026accessKey=uif9ezYu\u0026inline=true |  | 2026/12/04 | 2026/12/10 | 开发中 |  |\n| 逻辑调整 | 备件驾驶舱 | 备件入库 | 备件入库存在部分数据缺失 | 取消备件入库数据中备件名称为空时去除的过滤条件 | 2026/12/01 |  | https://ssda.inovance.com/bi#/dashboard/36871?appId=3\u0026sheetId=1317 |   | 2026/12/04 | 2026/12/16 | 内部测试中 |  |\n| 样式优化 | 驱控线体看板UI优化 | 驱控线体看板 |  | 切换到新版UI页面 | 2026/11/13 |  | https://ssda.inovance.com/bi/embed/3/vScreen/147?\u0026openMode=1\u0026accessKey=uif9ezYu\u0026inline=true |   |  | 2026/11/13 | 等待用户验收 |  |\n| 新增功能 | 上岗履历分析表开发 |  |  |  | 2026/11/18 |  |  |  | 2026/11/16 | 2026/11/18 | 等待用户验收 |  |\n[去处理](https://inovance.feishu.cn/wiki/CKohwVm44i2kBlkHMYmcC9IknDc?table=tblt4Dt9YqqeGj2T\u0026view=vewvVET71z\u0026ccm_open_type=im_card_automation_button)\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:45",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_eb77726d5be78939100bd6cdb6ae96aa",
+            "key": "@_user_1",
+            "name": "赵甫"
+          },
+          {
+            "id": "ou_b085bf03c6a9d5f9ea65df0fbced4b12",
+            "key": "@_user_2",
+            "name": "杜腾飞"
+          },
+          {
+            "id": "ou_b1a90d1912f916b4ef287e3d3948c31f",
+            "key": "@_user_3",
+            "name": "周刚"
+          },
+          {
+            "id": "ou_9a014b8b8c8ac89789d87895edaee4c4",
+            "key": "@_user_4",
+            "name": "金星"
+          },
+          {
+            "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+            "key": "@_user_5",
+            "name": "刘宏宇"
+          },
+          {
+            "id": "ou_fda3a0c958ec0bae56b699596da5a87d",
+            "key": "@_user_6",
+            "name": "黄新明"
+          },
+          {
+            "id": "ou_721ec3e2d894f5ed50fd5bdbb76e6321",
+            "key": "@_user_7",
+            "name": "沈敏翔"
+          },
+          {
+            "id": "ou_ce3b309a1adb865c60cf7c112da25d62",
+            "key": "@_user_9",
+            "name": "邱治钧"
+          },
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_10",
+            "name": "宋海峰"
+          },
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_11",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_76af1498f71d7cc0460c263c84f1fa61\u0026position=875",
+        "message_id": "om_x100b7ebe07cc30a0de106f2142a406b",
+        "message_position": "875",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a87ba89658ba900e",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "数据开发项目",
+          "open_bot_id": "ou_2eeca1219f46eca3ab521293f9fceb47",
+          "sender_i18n_names": {
+            "en_us": "数据开发项目",
+            "ja_jp": "数据开发项目",
+            "zh_cn": "数据开发项目"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_76af1498f71d7cc0460c263c84f1fa61",
+        "content": "\u003ccard title=\"【新增功能需求一天后到达计划完成时间】——驱控看板优化\"\u003e\n**所属看板**：驱控看板优化\n**所属模块**：驱控线体看板\n**产品设计PRD**：\n**开发负责人**：@穆潇(ou_c1a8a63bf361f1163e28cdf9dc77b49e)\n[查看记录详情](https://inovance.feishu.cn/record/UCB9rRzfRe6xp2cbrGqcCBKPnAd?ccm_open_type=im_card_automation_button)\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 09:03",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_1",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_76af1498f71d7cc0460c263c84f1fa61\u0026position=876",
+        "message_id": "om_x100b7ebec10c38a8de0104cbb03a1de",
+        "message_position": "876",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9f869168d3adcc7",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "数据应用需求收集表",
+          "open_bot_id": "ou_882adb9c6d5fec435df3163526a3095c",
+          "sender_i18n_names": {
+            "en_us": "数据应用需求收集表",
+            "ja_jp": "数据应用需求收集表",
+            "zh_cn": "数据应用需求收集表"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_76af1498f71d7cc0460c263c84f1fa61",
+        "content": "\u003ccard title=\"【问题清单】待处理清单，请关注\"\u003e\n@everyone 待处理清单如下：\n| 问题分类 | 业务域 | 问题描述 | 提出人 | 处理人 (人员 ) |\n|------|------|------|------|------|\n| 数据质量 | 采购 | 许多供应商在SRM系统上线前已开始合作，取自SRM的合作起止时间存在严重偏差 |  |   |\n| 数据开发问题 | 采购 | 实体组织有重复，07040019 FPGA 就重复23次。具体重复原因需要确认 |  |  |\n| 数据质量问题 | 采购 | 制造商名称数据质量差 |  |  |\n[去处理](https://inovance.feishu.cn/base/AnH9bCdGKaLWa8silwccgTqLn8b?table=tbllkX353ZGArMhK\u0026view=vewFfBO351\u0026ccm_open_type=im_card_automation_button)\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 09:05",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_9968b54f07671b7485ed328120d481e7",
+            "key": "@_user_1",
+            "name": "沈霜"
+          },
+          {
+            "id": "ou_bbfd0293d32b6cf58bf3aa51ddab4cb5",
+            "key": "@_user_2",
+            "name": "曾凡荣"
+          },
+          {
+            "id": "ou_330557b732a2aa014463cc86f89eda3a",
+            "key": "@_user_4",
+            "name": "王晓蕾"
+          },
+          {
+            "id": "ou_950d51019cf7deec56341d5c9bf39100",
+            "key": "@_user_5",
+            "name": "徐彭"
+          },
+          {
+            "id": "ou_f00fa3f4c27f24de755b0695d3df5e83",
+            "key": "@_user_6",
+            "name": "黄逸峰"
+          },
+          {
+            "id": "ou_bf15538efcb56bb8499349bf74e843bd",
+            "key": "@_user_7",
+            "name": "汪显辉"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_76af1498f71d7cc0460c263c84f1fa61\u0026position=877",
+        "message_id": "om_x100b7ebeda6faca4b37f398d2556ba8",
+        "message_position": "877",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a87ba89658ba900e",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "数据开发项目",
+          "open_bot_id": "ou_2eeca1219f46eca3ab521293f9fceb47",
+          "sender_i18n_names": {
+            "en_us": "数据开发项目",
+            "ja_jp": "数据开发项目",
+            "zh_cn": "数据开发项目"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_76af1498f71d7cc0460c263c84f1fa61",
+        "content": "https://inovance.feishu.cn/wiki/J62Cw0sfOiJKlckmbfccE6f0nKh?create_from=copy_within_wiki\u0026renamingWikiNode=false\n@_all 各位小伙伴，后续每周五开团队周会，附件是周会需要填写内容，大家有疑问可以咨询宏宇和牛工",
+        "create_time": "2026-12-09 17:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_76af1498f71d7cc0460c263c84f1fa61\u0026position=878",
+        "message_id": "om_x100b7ea5c592d880b34a894eb3f88ec",
+        "message_position": "878",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_9968b54f07671b7485ed328120d481e7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "沈霜",
+          "sender_i18n_names": {
+            "en_us": "shenshuang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 4
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 4
+    }
+  }
+}

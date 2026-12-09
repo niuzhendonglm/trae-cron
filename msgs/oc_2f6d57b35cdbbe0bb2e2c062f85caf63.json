@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_2f6d57b35cdbbe0bb2e2c062f85caf63",
+        "content": "@黄金钢 物料品类和采购策略工程师已经一一对应https://inovance.feishu.cn/wiki/FcsFwyyD9iFZcmkRQ4ucy1tenah",
+        "create_time": "2026-12-09 10:56",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_81c29721acf454ac727a80623cab8fcb",
+            "key": "@_user_1",
+            "name": "黄金钢"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2f6d57b35cdbbe0bb2e2c062f85caf63\u0026position=28",
+        "message_id": "om_x100b7eb8786e4078cd123d7e58da826",
+        "message_position": "28",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_0552e0edd7e98ba837dda827a9b34263",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "朱鹏飞",
+          "sender_i18n_names": {
+            "en_us": "zhupengfei"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:56",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_2f6d57b35cdbbe0bb2e2c062f85caf63",
+        "content": "@朱鹏飞 以后取这个表格的对应关系嘛？  如果有变更还需要及时维护。@侯卓 @徐彭",
+        "create_time": "2026-12-09 11:41",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_0552e0edd7e98ba837dda827a9b34263",
+            "key": "@_user_1",
+            "name": "朱鹏飞"
+          },
+          {
+            "id": "ou_407974447a84abdd8ff6a4405f7a0895",
+            "key": "@_user_2",
+            "name": "侯卓"
+          },
+          {
+            "id": "ou_950d51019cf7deec56341d5c9bf39100",
+            "key": "@_user_3",
+            "name": "徐彭"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2f6d57b35cdbbe0bb2e2c062f85caf63\u0026position=29",
+        "message_id": "om_x100b7eb890997c88ce5c8743cd6fdad",
+        "message_position": "29",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_81c29721acf454ac727a80623cab8fcb",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "黄金钢",
+          "sender_i18n_names": {
+            "en_us": "John Huang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:41",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_2f6d57b35cdbbe0bb2e2c062f85caf63",
+        "content": "@朱鹏飞 朱工，刚跟牛工沟通过了，他们上游的数据还在使用，但是最近出了数据问题导致任务执行中断，这个问题他们还在排查，理论上我们可以在他们的结果上进行二次加工，但是那个飞书表格还需要朱工那边新增一列用来维护一下物料族编码，两边需要拉齐一下才能关联使用。\n![Image](img_v3_02187_0a6e08fa-acff-4c4d-a599-f331ab6e21cg)",
+        "create_time": "2026-12-09 17:44",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_0552e0edd7e98ba837dda827a9b34263",
+            "key": "@_user_1",
+            "name": "朱鹏飞"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2f6d57b35cdbbe0bb2e2c062f85caf63\u0026position=30",
+        "message_id": "om_x100b7ea661bd5cb0c4329b317d1036f",
+        "message_position": "30",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_e6e9fd8463f21cc34a9b285b35e6efa7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李英汉",
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:44",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_2f6d57b35cdbbe0bb2e2c062f85caf63",
+        "content": "黄金钢 invited 牛振东 to the group. New members can view all chat history.",
+        "create_time": "2026-12-09 18:06",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_2f6d57b35cdbbe0bb2e2c062f85caf63\u0026position=31",
+        "message_id": "om_x100b7ea6cc86cca0dc101fcf2b62071",
+        "message_position": "31",
+        "msg_type": "system",
+        "sender": {
+          "id": "",
+          "id_type": "",
+          "sender_type": "",
+          "tenant_key": ""
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 4
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 4
+    }
+  }
+}

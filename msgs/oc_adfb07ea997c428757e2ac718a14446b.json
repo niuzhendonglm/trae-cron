@@ -1,0 +1,110 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_adfb07ea997c428757e2ac718a14446b",
+        "content": "![Image](img_v3_02187_fb6c2917-2f69-46a1-a8fe-bd36fbf16e3g)\n数据开发AI提效工具可以快速新增功能，如图所示：快速**将生产环境数据服务API复刻至测试环境**，支撑应用系统测试环境调试",
+        "create_time": "2026-12-09 09:12",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_adfb07ea997c428757e2ac718a14446b\u0026position=454",
+        "message_id": "om_x100b7ebefe708084c491ff35a067116",
+        "message_position": "454",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_e8afce6057f334dd46762f0047b88c03",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杜彦永",
+          "sender_i18n_names": {
+            "en_us": "duyanyong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:12",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_adfb07ea997c428757e2ac718a14446b",
+        "content": "[Invalid text JSON]",
+        "create_time": "2026-12-09 09:13",
+        "deleted": true,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_adfb07ea997c428757e2ac718a14446b\u0026position=455",
+        "message_id": "om_x100b7ebefc5b64a4cf1943bd26cd302",
+        "message_position": "455",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_6d7296505aad11152c1fa679a46346d1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "孙奥迪",
+          "sender_i18n_names": {
+            "en_us": "sunaodi"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_adfb07ea997c428757e2ac718a14446b",
+        "content": "牛振东 invited 陈雨洁, 陶伟宇 to the group. New members can view all chat history.",
+        "create_time": "2026-12-09 12:17",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_adfb07ea997c428757e2ac718a14446b\u0026position=456",
+        "message_id": "om_x100b7eb92a73f0acc4a4321517b4696",
+        "message_position": "456",
+        "msg_type": "system",
+        "sender": {
+          "id": "",
+          "id_type": "",
+          "sender_type": "",
+          "tenant_key": ""
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_adfb07ea997c428757e2ac718a14446b",
+        "content": "@朱鹏飞 朱工，AI提效工具在这个群里边",
+        "create_time": "2026-12-09 15:33",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_0552e0edd7e98ba837dda827a9b34263",
+            "key": "@_user_1",
+            "name": "朱鹏飞"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_adfb07ea997c428757e2ac718a14446b\u0026position=457",
+        "message_id": "om_x100b7ea40d3ed4a0c42a04e02916aab",
+        "message_position": "457",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_e8afce6057f334dd46762f0047b88c03",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杜彦永",
+          "sender_i18n_names": {
+            "en_us": "duyanyong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 15:33",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 4
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 4
+    }
+  }
+}

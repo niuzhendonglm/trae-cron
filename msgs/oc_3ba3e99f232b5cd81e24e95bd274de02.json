@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_3ba3e99f232b5cd81e24e95bd274de02",
+        "content": "\u003cat user_id=\"all\"\u003e\u003c/at\u003e 大家空的时候，都回顾下 今年做的/即将开展的 事项，简单罗列一下。\n\n[https://inovance.feishu.cn/wiki/QvQrw1uaci7FFBkuRGacbQxbnCe](https://inovance.feishu.cn/wiki/QvQrw1uaci7FFBkuRGacbQxbnCe)\n![Image](img_v3_02187_07da9943-c1e4-4c7f-9b59-396dbbcc5d1g)",
+        "create_time": "2026-12-09 11:36",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3ba3e99f232b5cd81e24e95bd274de02\u0026position=2218",
+        "message_id": "om_x100b7eb8825e34bccfe8eedb730bd45",
+        "message_position": "2218",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_635008cc2affc45d23de666f2e7e7446",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "牛振东",
+          "sender_i18n_names": {
+            "en_us": "niuzhendong"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:48",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_3ba3e99f232b5cd81e24e95bd274de02",
+        "content": "{name} clipped content to top.",
+        "create_time": "2026-12-09 11:37",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_3ba3e99f232b5cd81e24e95bd274de02\u0026position=2219",
+        "message_id": "om_x100b7eb880e36cb4de8a811322be0bc",
+        "message_position": "2219",
+        "msg_type": "system",
+        "sender": {
+          "id": "",
+          "id_type": "",
+          "sender_type": "",
+          "tenant_key": ""
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 2
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 2
+    }
+  }
+}

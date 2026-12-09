@@ -1,0 +1,189 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "\u003ccard title=\"差旅人必看|出差申请、报销变化，12月10日起调整\"\u003e\n🖼️ Image(img_key:img_v3_02187_f6a6a61c-4a97-4ab8-b2db-5ee179c325dg)\n📝 🖼️ Image(img_key:img_v3_02187_afeb8cd8-9e8d-46c8-a824-9431990c857g) 集团行政\n\u003c/card\u003e",
+        "create_time": "2026-12-09 16:40",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2022",
+        "message_id": "om_x100b7ea570ac3888c1f43ee49c6b522",
+        "message_position": "2022",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "ou_cc336af9805c2ee2870ac41ff56c6985",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "徐会",
+          "sender_i18n_names": {
+            "en_us": "xuhui"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "\u003ccard title=\"【ISC数字化变革】Ino-LMS物流运输模块全量切换上线济南工厂\"\u003e\n🖼️ Image(img_key:img_v3_02187_b53a7b78-4a45-417a-bdaf-34fc2d261bag)\n📝 🖼️ Image(img_key:img_v3_02187_ae6a223f-2a15-4fbe-9357-22513e1c763g) 数字化变革专栏\n\u003c/card\u003e",
+        "create_time": "2026-12-09 17:19",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2023",
+        "message_id": "om_x100b7ea59d6318b0de1cee469b4aefb",
+        "message_position": "2023",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "ou_d0abd942eada4c1ab64ecc803bfe83af",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "鲍鲜",
+          "sender_i18n_names": {
+            "en_us": "baoxian"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "https://applink.feishu.cn/T9bVZ6XNMoLc",
+        "create_time": "2026-12-09 17:27",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2024",
+        "message_id": "om_x100b7ea5a192bca0cfb3052d6373e2c",
+        "message_position": "2024",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_fd1d785922f061efcbeeb97f62b07ce7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张巍",
+          "sender_i18n_names": {
+            "en_us": "Andy Zhang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "[Invalid rich text JSON]",
+        "create_time": "2026-12-09 17:42",
+        "deleted": true,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2025",
+        "message_id": "om_x100b7ea664d3b8a4ce4a6ea00afb8d7",
+        "message_position": "2025",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_fda3a0c958ec0bae56b699596da5a87d",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "黄新明",
+          "sender_i18n_names": {
+            "en_us": "huangxinming"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 18:52",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "@杨海云",
+        "create_time": "2026-12-09 17:50",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_f3a818d363b8c1a6d83e402ba7adeb66",
+            "key": "@_user_1",
+            "name": "杨海云"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2026",
+        "message_id": "om_x100b7ea60a75ccaccfdb0fa90623686",
+        "message_position": "2026",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_fd1d785922f061efcbeeb97f62b07ce7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张巍",
+          "sender_i18n_names": {
+            "en_us": "Andy Zhang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:50",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "@黄新明 哈哈哈！老黄，别问问题。\n![Image](img_v3_02187_4bc5c876-172d-436a-a5f8-7272154d812g)",
+        "create_time": "2026-12-09 17:52",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_fda3a0c958ec0bae56b699596da5a87d",
+            "key": "@_user_1",
+            "name": "黄新明"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2027",
+        "message_id": "om_x100b7ea600fb5480cfc153f6b37ccba",
+        "message_position": "2027",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_fd1d785922f061efcbeeb97f62b07ce7",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "张巍",
+          "sender_i18n_names": {
+            "en_us": "Andy Zhang"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 17:52",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_d66a5da4c22743c4fd1b510ed02913d1",
+        "content": "我给你们拉个群私聊",
+        "create_time": "2026-12-09 17:55",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d66a5da4c22743c4fd1b510ed02913d1\u0026position=2028",
+        "message_id": "om_x100b7ea6143d38c0b346c8f3819d177",
+        "message_position": "2028",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_f3a818d363b8c1a6d83e402ba7adeb66",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杨海云",
+          "sender_i18n_names": {
+            "en_us": "yanghaiyun"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 7
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 7
+    }
+  }
+}

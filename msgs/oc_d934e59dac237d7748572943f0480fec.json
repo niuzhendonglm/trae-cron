@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_d934e59dac237d7748572943f0480fec",
+        "content": "\u003ccard title=\"汇川R\u0026D〔2026〕85号 关于对第三届汇川技术创新大会专项团队表彰的通报 Inovance R\u0026D〔2026〕85 Notice on Commending the Special Team of the Third Inovance Technology Innovation Conference\"\u003e\n📝 创建时间：2026-12-09 09:52 \n创建人：韩艳\n---\n[查看详情](https://oa.inovance.com/sys/notify/sys_notify_todo/sysNotifyTodo.do?method=view\u0026fdId=1a25880baab4fd641681b9d4aa8aec17\u0026oauth=fs2ekp)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 09:54",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d934e59dac237d7748572943f0480fec\u0026position=1224",
+        "message_id": "om_x100b7ebf00ab38b0b4cc0732875b750",
+        "message_position": "1224",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3e1ef0cc0b8500d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "集团公告栏",
+          "open_bot_id": "ou_3144a28e071592d19cd07d67ad905f1d",
+          "sender_i18n_names": {
+            "en_us": "Group Announcement Board",
+            "zh_cn": "集团公告栏"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_d934e59dac237d7748572943f0480fec",
+        "content": "\u003ccard title=\"汇川ISC生产质量〔2026〕65号 关于机器人产品漏装螺钉问题处罚的通报\"\u003e\n📝 创建时间：2026-12-09 16:53 \n创建人：刘彤\n---\n[查看详情](https://oa.inovance.com/sys/notify/sys_notify_todo/sysNotifyTodo.do?method=view\u0026fdId=1a25a01bc90ffd67f2bc5974c7999a45\u0026oauth=fs2ekp)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 16:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d934e59dac237d7748572943f0480fec\u0026position=1225",
+        "message_id": "om_x100b7ea53f6fa09ccfdcfab96cf5b28",
+        "message_position": "1225",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3e1ef0cc0b8500d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "集团公告栏",
+          "open_bot_id": "ou_3144a28e071592d19cd07d67ad905f1d",
+          "sender_i18n_names": {
+            "en_us": "Group Announcement Board",
+            "zh_cn": "集团公告栏"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_d934e59dac237d7748572943f0480fec",
+        "content": "\u003ccard title=\"苏州汇川工会〔2026〕6号 关于召开苏州汇川技术有限公司第三届第一次职工代表大会暨第六届第一次工会会员代表大会及2025-2026年度评优表彰大会的通知\"\u003e\n📝 创建时间：2026-12-09 17:44 \n创建人：施乐婷\n---\n[查看详情](https://oa.inovance.com/sys/notify/sys_notify_todo/sysNotifyTodo.do?method=view\u0026fdId=1a25a307f8ce98b3beaf58d4b99b937f\u0026oauth=fs2ekp)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 17:45",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d934e59dac237d7748572943f0480fec\u0026position=1226",
+        "message_id": "om_x100b7ea67c8a7ca4c067b2b7ea864e3",
+        "message_position": "1226",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3e1ef0cc0b8500d",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "集团公告栏",
+          "open_bot_id": "ou_3144a28e071592d19cd07d67ad905f1d",
+          "sender_i18n_names": {
+            "en_us": "Group Announcement Board",
+            "zh_cn": "集团公告栏"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

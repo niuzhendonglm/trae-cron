@@ -1,0 +1,1226 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "我不行了   怎么感觉trae里面的模型有点蠢   人都变暴躁了[笑容满面]",
+        "create_time": "2026-12-09 08:55",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2fcbcc4e1ba4\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2fcbcc4e1ba4\u0026thread_position=-1",
+        "message_id": "om_x100b7ebe3ee328b0c08b8155742a25a",
+        "message_position": "13726",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_4ad147c3c36f0824ebf98772297e4425",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "李树鸿",
+          "sender_i18n_names": {
+            "zh_cn": "Doraemon"
+          },
+          "sender_type": "user",
+          "tenant_key": "1a869a03249a1be2"
+        },
+        "thread_id": "omt_187d2fcbcc4e1ba4",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n模型用着不顺手确实挺影响心情的。\n\n如果你遇到的是具体的某次回答跑偏、变慢或答不到点上，把当时的产品（TRAE Work / TRAE IDE / 插件）、你让它做什么、以及期望的结果说一下，我帮你看看能不能定位。只是单纯吐个槽也没问题。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796777731977fdbddc02001300932d59cb53af000010d1c996 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 08:55",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2fcbcc4e1ba4\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2fcbcc4e1ba4\u0026thread_position=0",
+            "message_id": "om_x100b7ebe3e9c60b8b3a40bbe323fb82",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d2fcbcc4e1ba4",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 08:55",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "[Sticker]",
+            "create_time": "2026-12-09 09:05",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2fcbcc4e1ba4\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2fcbcc4e1ba4\u0026thread_position=1",
+            "message_id": "om_x100b7ebedb0e80acc01cd8df1ca10d3",
+            "message_position": "-3",
+            "msg_type": "sticker",
+            "sender": {
+              "id": "ou_a58d07739eb4e5d9d79c80d2543c141c",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "用户906102",
+              "sender_i18n_names": {
+                "zh_cn": "fire"
+              },
+              "sender_type": "user",
+              "tenant_key": "1a3b90805fc45b9b"
+            },
+            "thread_id": "omt_187d2fcbcc4e1ba4",
+            "thread_message_position": "1",
+            "updated": false
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "识图怎么经常性失败，有时候重传就好了",
+        "create_time": "2026-12-09 09:20",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=-1",
+        "message_id": "om_x100b7ebe835898a8c46374fdd8f10f3",
+        "message_position": "13727",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_07d2c1d54ee5b0f84551acdb1827a164",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "卢培森",
+          "sender_type": "user",
+          "tenant_key": "1476af4e8ac75740"
+        },
+        "thread_id": "omt_187d2410774f9bea",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n你说的识图功能是哪个产品里的？可能是 **TRAE Work（原 TRAE SOLO）**、**TRAE IDE**，或安装在第三方 IDE 里的 **Trae 插件**。\n\n先确认产品，我再查对应的文档和已知情况帮你定位。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796779226320fdbddc02001300932d59cb53af0000109eafa6 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 09:20",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=0",
+            "message_id": "om_x100b7ebe837a08b4c3a0e64235f9af5",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d2410774f9bea",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 09:20",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@卢培森 截图看下具体什么表现",
+            "create_time": "2026-12-09 11:46",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_07d2c1d54ee5b0f84551acdb1827a164",
+                "key": "@_user_1",
+                "name": "卢培森"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=1",
+            "message_id": "om_x100b7eb8bdd9dcacce8ba316bc54377",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_f66233ee586f17ab9817ff3c41de6505",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高旋",
+              "sender_i18n_names": {
+                "en_us": "Xuan Gao",
+                "zh_cn": "高旋"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187d2410774f9bea",
+            "thread_message_position": "1",
+            "update_time": "2026-12-09 11:46",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "1417712567862841:7eb2d05bfb684887a70413819e61d228_6ac85660e9b6303aa04fbc69.6b18ac75027bb24c65474802.6b18ac75027bb24c65474801:TRAE CN.3.4.30.no_sid.no_ppe.T(2026/12/9 09:18:46)",
+            "create_time": "2026-12-09 13:55",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=2",
+            "message_id": "om_x100b7eba9b940904c0c72cde516b8ea",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_07d2c1d54ee5b0f84551acdb1827a164",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "卢培森",
+              "sender_type": "user",
+              "tenant_key": "1476af4e8ac75740"
+            },
+            "thread_id": "omt_187d2410774f9bea",
+            "thread_message_position": "2",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "[Image: img_v3_02187_32b94b81-3875-4be9-a4ba-7e5aae562ccg]",
+            "create_time": "2026-12-09 13:55",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=3",
+            "message_id": "om_x100b7eba9b44acacdfb0cb00359e693",
+            "message_position": "-3",
+            "msg_type": "image",
+            "sender": {
+              "id": "ou_07d2c1d54ee5b0f84551acdb1827a164",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "卢培森",
+              "sender_type": "user",
+              "tenant_key": "1476af4e8ac75740"
+            },
+            "thread_id": "omt_187d2410774f9bea",
+            "thread_message_position": "3",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@卢培森 我们看下～",
+            "create_time": "2026-12-09 14:22",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_07d2c1d54ee5b0f84551acdb1827a164",
+                "key": "@_user_1",
+                "name": "卢培森"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d2410774f9bea\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d2410774f9bea\u0026thread_position=4",
+            "message_id": "om_x100b7ebb77e76088b0801ae852aa6f3",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_f66233ee586f17ab9817ff3c41de6505",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高旋",
+              "sender_i18n_names": {
+                "en_us": "Xuan Gao",
+                "zh_cn": "高旋"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187d2410774f9bea",
+            "thread_message_position": "4",
+            "update_time": "2026-12-09 14:22",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "[Invalid text JSON]",
+        "create_time": "2026-12-09 09:27",
+        "deleted": true,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26afa2cf5a7d\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26afa2cf5a7d\u0026thread_position=-1",
+        "message_id": "om_x100b7ebea8a5c0a4dd1894ac5e70e1f",
+        "message_position": "13728",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_0c8f7f57983a628aa61fd4ca4f8735e1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "用户169779",
+          "sender_type": "user",
+          "tenant_key": "1ab3364eb8185bbd"
+        },
+        "thread_id": "omt_187d26afa2cf5a7d",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n你说的网页是指哪个？是 TRAE 的官网、文档页，还是 TRAE Work（work.trae.cn）这类具体页面？\n\n先告诉我具体是哪个链接或哪个产品，我帮你确认对应情况。另外也可以顺手试下换个网络（比如切手机热点）看是不是只有这一个站点打不开，这样能区分是网络还是页面本身的问题。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796779623843fdbddc02001300932d59cb53af000010b42c99 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 09:27",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26afa2cf5a7d\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26afa2cf5a7d\u0026thread_position=0",
+            "message_id": "om_x100b7ebea8461c9ccf3d634bf265c34",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d26afa2cf5a7d",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 09:27",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "[Image: img_v3_02187_0fa379f0-0b46-4431-8333-cf888133305g]",
+        "create_time": "2026-12-09 09:27",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26bc484fda6c\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26bc484fda6c\u0026thread_position=-1",
+        "message_id": "om_x100b7ebea99b68acdc006ddf70932d3",
+        "message_position": "13729",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_0c8f7f57983a628aa61fd4ca4f8735e1",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "用户169779",
+          "sender_type": "user",
+          "tenant_key": "1ab3364eb8185bbd"
+        },
+        "thread_id": "omt_187d26bc484fda6c",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n你发的截图显示访问页面时返回了 **504 回源请求超时**，页面上的提示说这是 CDN 节点向源服务器请求等待时间过长，网站用户可稍候重试或联系管理员。这类报错通常是访问站点/服务端的临时问题，先等一会儿重新加载一般能恢复。\n\n方便说下你是在打开哪个 TRAE 产品页面时遇到的吗，比如官网、TRAE Work，还是 TRAE IDE 里的某个操作？确认一下场景，我再帮你看是不是和 TRAE 这边有关。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796779640070fdbdfdbdfdbdfdbdffffffff0000026a16c67b · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 09:27",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26bc484fda6c\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26bc484fda6c\u0026thread_position=0",
+            "message_id": "om_x100b7ebea95f60a8c4edd032fa47cc4",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d26bc484fda6c",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 09:27",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "这是我网络问题吗，咋网页打不开",
+            "create_time": "2026-12-09 09:27",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26bc484fda6c\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26bc484fda6c\u0026thread_position=1",
+            "message_id": "om_x100b7ebea90ca884c048f1711cfb469",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_0c8f7f57983a628aa61fd4ca4f8735e1",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "用户169779",
+              "sender_type": "user",
+              "tenant_key": "1ab3364eb8185bbd"
+            },
+            "thread_id": "omt_187d26bc484fda6c",
+            "thread_message_position": "1",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@用户169779 无痕模式打开试下",
+            "create_time": "2026-12-09 11:47",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_0c8f7f57983a628aa61fd4ca4f8735e1",
+                "key": "@_user_1",
+                "name": "用户169779"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d26bc484fda6c\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d26bc484fda6c\u0026thread_position=2",
+            "message_id": "om_x100b7eb8bae100a8ce59d904ff57351",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_f66233ee586f17ab9817ff3c41de6505",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高旋",
+              "sender_i18n_names": {
+                "en_us": "Xuan Gao",
+                "zh_cn": "高旋"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187d26bc484fda6c",
+            "thread_message_position": "2",
+            "update_time": "2026-12-09 11:47",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "![Image](img_v3_02187_76cab121-4bae-4170-8731-d2025b12988g)\n侧栏对话下架了吗？",
+        "create_time": "2026-12-09 13:49",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=-1",
+        "message_id": "om_x100b7eba8ec804b4b32379cc510811b",
+        "message_position": "13731",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_c44783e25e8fe55adc4759d62fbc01f4",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "高虎伟",
+          "sender_i18n_names": {
+            "en_us": "gaohuwei"
+          },
+          "sender_type": "user",
+          "tenant_key": "13e554e6930e575f"
+        },
+        "thread_id": "omt_187d64c97e8e5c9e",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n从官方文档里没有查到「侧栏对话」被下架或取消的说明，所以目前还无法确认这是不是产品调整。\n\n你截图里的这个面板（任务摘要、文件、浏览器、终端、部署站点）需要先确认是哪个产品，我才能去查对应的文档：\n- **TRAE Work**（原 TRAE SOLO）\n- **TRAE IDE**是哪一个？确认后我再给你对应侧边对话的当前状态。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796795393494fdbddc02001300932d59cb53af000010afdb92 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 13:49",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=0",
+            "message_id": "om_x100b7eba8ee6f104cebe763f71f21cc",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 13:51",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "明白了，Trae发起的会话没有侧栏。但有的会话 Trae 宝发起之后，我人工想使用呀",
+            "create_time": "2026-12-09 13:51",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=1",
+            "message_id": "om_x100b7eba8ab5b0a4b3efbf084f686eb",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_c44783e25e8fe55adc4759d62fbc01f4",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高虎伟",
+              "sender_i18n_names": {
+                "en_us": "gaohuwei"
+              },
+              "sender_type": "user",
+              "tenant_key": "13e554e6930e575f"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "1",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "[Image: img_v3_02187_f8f1195f-ef54-44dd-a40d-e9da470663eg]",
+            "create_time": "2026-12-09 13:58",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=2",
+            "message_id": "om_x100b7eba904154acb4a998a796b73ea",
+            "message_position": "-3",
+            "msg_type": "image",
+            "sender": {
+              "id": "ou_a47790a5531251273834274fb05bd682",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "冯梦龙",
+              "sender_i18n_names": {
+                "en_us": "冯梦龙",
+                "zh_cn": "冯梦龙"
+              },
+              "sender_type": "user",
+              "tenant_key": "2c04f6f39bcf575e"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "2",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "![Image](img_v3_02187_c7737b0d-60f9-475d-8f85-9b240576d33g)\n一样的",
+            "create_time": "2026-12-09 14:26",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=3",
+            "message_id": "om_x100b7ebb076330a4b4f4da41f5d9dec",
+            "message_position": "-3",
+            "msg_type": "post",
+            "sender": {
+              "id": "ou_c44783e25e8fe55adc4759d62fbc01f4",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高虎伟",
+              "sender_i18n_names": {
+                "en_us": "gaohuwei"
+              },
+              "sender_type": "user",
+              "tenant_key": "13e554e6930e575f"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "3",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "你是哪个版本的？",
+            "create_time": "2026-12-09 14:31",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=4",
+            "message_id": "om_x100b7ebb15ad38a0ce8948a3205fd85",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_a47790a5531251273834274fb05bd682",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "冯梦龙",
+              "sender_i18n_names": {
+                "en_us": "冯梦龙",
+                "zh_cn": "冯梦龙"
+              },
+              "sender_type": "user",
+              "tenant_key": "2c04f6f39bcf575e"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "4",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "TRAE CN\n版本: 3.4.30\n提交: dce498ce06253fb6bdaf87f28f1cf7948d61e86f\n日期: 2026-12-06T06:04:03.582Z\nElectron: 39.2.7-release.1.61.0 (aha)\nNode.js: 22.21.1\nV8: 14.2.231.27-electron.0\nOS: Windows_NT x64 10.0.26200\n构建版本: 2.3.113839\n设备ID: 649e7266301e65f5cf4350f1d7dd96471fab1f6df9a79f85cd860aa869a7c532\nWeb SDK Version: workspace:*\nDevice Id: 1502405756993865",
+            "create_time": "2026-12-09 14:32",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=5",
+            "message_id": "om_x100b7ebb2ee1bc88ce713d54d80b095",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_c44783e25e8fe55adc4759d62fbc01f4",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高虎伟",
+              "sender_i18n_names": {
+                "en_us": "gaohuwei"
+              },
+              "sender_type": "user",
+              "tenant_key": "13e554e6930e575f"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "5",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "你这个项目对话，还是trae宝的对话？",
+            "create_time": "2026-12-09 14:35",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=6",
+            "message_id": "om_x100b7ebb222a44b4b0eae4c18851162",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_a47790a5531251273834274fb05bd682",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "冯梦龙",
+              "sender_i18n_names": {
+                "en_us": "冯梦龙",
+                "zh_cn": "冯梦龙"
+              },
+              "sender_type": "user",
+              "tenant_key": "2c04f6f39bcf575e"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "6",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "在会话中和trae包新建的对话接续对话",
+            "create_time": "2026-12-09 14:36",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=7",
+            "message_id": "om_x100b7ebb2118e4a8b3cf2527ee7c8f1",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_c44783e25e8fe55adc4759d62fbc01f4",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高虎伟",
+              "sender_i18n_names": {
+                "en_us": "gaohuwei"
+              },
+              "sender_type": "user",
+              "tenant_key": "13e554e6930e575f"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "7",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "这个好像确实是没有的，属于是TRAE宝主导的。在项目对话的是有的",
+            "create_time": "2026-12-09 14:39",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d64c97e8e5c9e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d64c97e8e5c9e\u0026thread_position=8",
+            "message_id": "om_x100b7ebb377384b0b07a6e2aa646dba",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_a47790a5531251273834274fb05bd682",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "冯梦龙",
+              "sender_i18n_names": {
+                "en_us": "冯梦龙",
+                "zh_cn": "冯梦龙"
+              },
+              "sender_type": "user",
+              "tenant_key": "2c04f6f39bcf575e"
+            },
+            "thread_id": "omt_187d64c97e8e5c9e",
+            "thread_message_position": "8",
+            "updated": false
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "斯，同一台电脑，如果换号登录，TRAE的配置如何快速同步呢",
+        "create_time": "2026-12-09 14:22",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d7b09d6d59ca2\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d7b09d6d59ca2\u0026thread_position=-1",
+        "message_id": "om_x100b7ebb72c28108b0ead959fac89f7",
+        "message_position": "13732",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_fc8b777dc3d3eba2f3dbc904ba30d927",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "用户852152",
+          "sender_i18n_names": {
+            "zh_cn": "Jkingood"
+          },
+          "sender_type": "user",
+          "tenant_key": "1adedf9da65c1c9b"
+        },
+        "thread_id": "omt_187d7b09d6d59ca2",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n换号登录后 TRAE 的配置能否快速同步，我这边没有检索到可直接确认的官方说明，暂时没法给你确定的做法。\n\n建议你到 TRAE 社区论坛的「帮助与支持」板块发帖，会有同学协助定位：\n🔗 [https://forum.trae.cn/c/7-category/7](https://forum.trae.cn/c/7-category/7)\n\n如果方便，发帖时说明一下你使用的是哪个 TRAE 产品（如 TRAE IDE），会更便于定位。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796797378645fdbddc0200130688ec59cb53af0000455a2ba9 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 14:23",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d7b09d6d59ca2\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d7b09d6d59ca2\u0026thread_position=0",
+            "message_id": "om_x100b7ebb72f378b4b085a796ddd0f04",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187d7b09d6d59ca2",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 14:24",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@用户852152 TRAE 目前没有 “账号级配置同步”的功能，设置、快捷键、插件、规则、技能、MCP 都不会跟着账号自动带过去。",
+            "create_time": "2026-12-09 14:40",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_fc8b777dc3d3eba2f3dbc904ba30d927",
+                "key": "@_user_1",
+                "name": "用户852152"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187d7b09d6d59ca2\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187d7b09d6d59ca2\u0026thread_position=1",
+            "message_id": "om_x100b7ebb301640a4ce4e41e699239ed",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_f66233ee586f17ab9817ff3c41de6505",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高旋",
+              "sender_i18n_names": {
+                "en_us": "Xuan Gao",
+                "zh_cn": "高旋"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187d7b09d6d59ca2",
+            "thread_message_position": "1",
+            "update_time": "2026-12-09 14:40",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "🎁抖音兴趣卡 CLI上线！用 TRAE 做抖音兴趣卡，发抖音，赢 300 元京东卡和会员积分\n\n@_all   👋嗨 TRAE 友们～「抖音兴趣卡 CLI」插件现已上线 TRAE 插件市场🧩！不用会写代码，把主题和玩法告诉 TRAE，就能制作答题、测评、剧情互动、小游戏等兴趣卡。\n\n即日起至 12 月 20 日，使用 TRAE 完成兴趣卡并通过抖音审核，再到论坛分享作品效果和创作过程，就有机会获得 300 元京东卡或 TRAE 会员积分 ✨\n\n⏰活动时间：12 月 7 日—12 月 20 日\n👉参与入口：[【兴趣卡创作有奖征集】用 TRAE 做兴趣卡，发到抖音，赢 300 元京东卡](https://forum.trae.cn/t/topic/609877)\n\n新作品、已有 H5 改造都可以参加，大家可以先去插件市场搜「抖音兴趣卡 CLI」试试，期待在抖音刷到你们做的作品～",
+        "create_time": "2026-12-09 15:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187c80e42ccf5cab\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187c80e42ccf5cab\u0026thread_position=-1",
+        "message_id": "om_x100b7ea4cc1d20a4b071e7a4d080c1b",
+        "message_position": "13734",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "吴于飞",
+          "sender_i18n_names": {
+            "en_us": "Yufei Wu",
+            "zh_cn": "吴于飞"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187c80e42ccf5cab",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n收到～「抖音兴趣卡 CLI」插件上线和这次创作征集的信息已经看到了，活动到 12 月 20 日。有需要帮忙的地方随时说。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796802606242fdbdfdbdfdbdfdbdffffffff0000026a47ee53 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 15:50",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187c80e42ccf5cab\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187c80e42ccf5cab\u0026thread_position=0",
+            "message_id": "om_x100b7ea4cc35d7c0ce735c114e84662",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187c80e42ccf5cab",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 15:50",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "嗯？又上线了么，之前好像被撤了",
+            "create_time": "2026-12-09 15:51",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187c80e42ccf5cab\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187c80e42ccf5cab\u0026thread_position=1",
+            "message_id": "om_x100b7ea4c976b8a0ce7a19db316255a",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_a1951a7a166c9504b09867f1863967e8",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "Steven Su",
+              "sender_i18n_names": {
+                "zh_cn": "Steven Su"
+              },
+              "sender_type": "user",
+              "tenant_key": "1adee41895041b95"
+            },
+            "thread_id": "omt_187c80e42ccf5cab",
+            "thread_message_position": "1",
+            "updated": false
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@Steven Su 快去试试[大笑]",
+            "create_time": "2026-12-09 15:51",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_a1951a7a166c9504b09867f1863967e8",
+                "key": "@_user_1",
+                "name": "Steven Su"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187c80e42ccf5cab\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187c80e42ccf5cab\u0026thread_position=2",
+            "message_id": "om_x100b7ea4c74bf084b08a697d1a5a98a",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "吴于飞",
+              "sender_i18n_names": {
+                "en_us": "Yufei Wu",
+                "zh_cn": "吴于飞"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187c80e42ccf5cab",
+            "thread_message_position": "2",
+            "update_time": "2026-12-09 15:51",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "\u003ccard title=\"📕 Last Call 报名倒计时｜TRAE 训练营第四期今晚 19:30 开课！\"\u003e\n🖼️ Image(img_key:img_v3_02187_cac4eeb6-153e-4b67-b727-1ff388b55c0g)\n**如果能用 TRAE 把一个脑洞做成作品，你最想让谁第一个玩到？一个小点子，怎么变成一张点开就能玩的卡片？如果想让别人走进去探索，又该从哪里开始？本期训练营教你给自己的创意搭一个可以探索的世界。从一张卡片到一个世界，让更多人在抖音看见你的作品，也能亲手玩一玩。**\n\n一切尽在本周的训练营，今晚 19:30 准时开启！期待大家本期训练营的作品创造！\n**📅 本周课程日程安排**\n- **第一节**：TRAE × 抖音兴趣卡——把你的创意变成能玩的卡片（今晚 19:30）\n- **第二节**：TRAE × 互动空间与造世界——给你的创意搭一个交互世界（明晚 19:30）---📺 **直播平台**：飞书会议、微信官号直播间、抖音官号直播间、B 站官号直播间、小红书官号直播间【TRAE.ai】\n**📖 课前准备**：\n1️⃣ **完成官方论坛注册**，后续作业都需要在论坛进行提交\n- 点击查看 [官方论坛训练营专区](https://forum.trae.cn/c/44-category/44)，也欢迎大家一起来和社区用户多多交流！2️⃣ **安装兴趣卡 CLI 插件**\n- 进入 TRAE 左侧插件市场 ——\u003e 搜索“兴趣卡” ——\u003e 安装“抖音兴趣卡 CLI”\n- 新建一个简单任务在对话框发送， 根据指引完成“抖音创作者中心” 的账号授权\n---\n**❓猜你想问**\n- **训练营有回放吗？**有的，我们所有的训练营直播回放都会同步沉淀在学习社群、官方论坛专区和 B 站官方账号。\n- **完成训练营学习可以获得什么？**顺利完成训练营的学习并提交有效作品，可以获得官方结营证书。优质作品也可以获得积分奖励。\n[🔗 了解往期训练营内容](https://forum.trae.cn/custom?trae_section=learning)\n\u003c/card\u003e",
+        "create_time": "2026-12-09 18:00",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cae09e20d9ca5\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cae09e20d9ca5\u0026thread_position=-1",
+        "message_id": "om_x100b7ea622c1cc88b0900e4dbba470a",
+        "message_position": "13737",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "ou_932bd2c58daaffceb153a0a290c7cc7a",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杜昔月",
+          "sender_i18n_names": {
+            "en_us": "Isabella Du",
+            "zh_cn": "杜昔月"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187cae09e20d9ca5",
+        "thread_message_position": "-1",
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": ":VRHeadset:**TRAE 官方训练营第四期今晚开课～**\n\u003cat user_id=\"all\"\u003e\u003c/at\u003e 用 TRAE 做出了作品，却不知道去哪里发布、怎样让更多用户看到？想做一款能玩的内容，又担心开发门槛高、上架流程复杂？今晚带大家认识一种更轻量的创作方式：** 「抖音兴趣卡 」。 **\n\n它的门槛更低，不需要编程基础；在 TRAE 中完成开发后，可以直接同步到抖音创作者后台发布；相比部分游戏上架还需要准备备案等材料，兴趣卡只需按平台要求提交审核，发布链路更简单。\n\n两位讲师将结合实际案例，带大家了解兴趣卡适合做什么、如何获得用户关注，以及怎样从一句话创意出发，用 TRAE 做出一张真正能玩的卡片，并发布到抖音。\n\n- **课程主题：**TRAE X 抖音兴趣卡，把你的创意变成能玩的卡片\n- **直播时间：**19:30-20:30\n- **直播平台：**TRAE 官方抖音 / 视频号 / bilibili / 小红书账号—\u003e直播间\n\n**🧑‍🏫 讲师：**阿卷 | Agentic 架构师\n**🧑‍🏫 讲师：**小媛| 抖音开放平台运营\n\n**可以直接进入飞书会议链接：****[TRAE 官方训练营第四期第一节](https://vc.larkoffice.com/j/932951569)**",
+        "create_time": "2026-12-09 19:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cbc34530f9b46\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cbc34530f9b46\u0026thread_position=-1",
+        "message_id": "om_x100b7ea7011adca8cea56f0a918d58a",
+        "message_position": "13738",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "吴于飞",
+          "sender_i18n_names": {
+            "en_us": "Yufei Wu",
+            "zh_cn": "吴于飞"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187cbc34530f9b46",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n收到～今晚 19:30 的 TRAE 官方训练营第四期，主题是「TRAE X 抖音兴趣卡」，感兴趣的同学可以按上面的直播间入口准时参加。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796814078475fdbddc0200130688ec59cb53af00004556a8ed · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 19:01",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cbc34530f9b46\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cbc34530f9b46\u0026thread_position=0",
+            "message_id": "om_x100b7ea70134cca8b0e0bb4059ab74e",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187cbc34530f9b46",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 19:01",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "上课链接：[TRAE 官方训练营第四期第一节](https://vc.larkoffice.com/j/932951569)",
+        "create_time": "2026-12-09 19:20",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cb144a80c1b5e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cb144a80c1b5e\u0026thread_position=-1",
+        "message_id": "om_x100b7ea7d6156c90cf2cc8d473d1665",
+        "message_position": "13739",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_932bd2c58daaffceb153a0a290c7cc7a",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "杜昔月",
+          "sender_i18n_names": {
+            "en_us": "Isabella Du",
+            "zh_cn": "杜昔月"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187cb144a80c1b5e",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n收到了，这是 TRAE 官方训练营第四期第一节的课堂链接，需要的话可以直接点开进入。如果你在听课或实操过程中遇到具体问题，随时把现象或报错发过来，我帮你看。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796815246397fdbddc02001300932d59cb53af000010eac053 · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 19:20",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cb144a80c1b5e\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cb144a80c1b5e\u0026thread_position=0",
+            "message_id": "om_x100b7ea7d63a38a0c37c4cedd737794",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187cb144a80c1b5e",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 19:20",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "@_all   开课啦！今晚的课程有积分抽奖哦，快来试试手气👍\n今晚课程的教材：https://bytedance.larkoffice.com/docx/K5dwdvdE4ofvxKx464EckxVInZe\n上课链接：[TRAE 官方训练营第四期第一节](https://vc.larkoffice.com/j/932951569)",
+        "create_time": "2026-12-09 19:31",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cb4ecc2821ce6\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cb4ecc2821ce6\u0026thread_position=-1",
+        "message_id": "om_x100b7ea78c93c470b4a34720cfe9968",
+        "message_position": "13740",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "吴于飞",
+          "sender_i18n_names": {
+            "en_us": "Yufei Wu",
+            "zh_cn": "吴于飞"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187cb4ecc2821ce6",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n收到，今晚有课程和积分抽奖，需要的时候我随时在～\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796815910906fdbddc02001300932d59cb53af000010f175ee · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 19:31",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cb4ecc2821ce6\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cb4ecc2821ce6\u0026thread_position=0",
+            "message_id": "om_x100b7ea78c4c10a8ce4d4d39d49f67d",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187cb4ecc2821ce6",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 19:31",
+            "updated": true
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "在哪抽奖哈",
+        "create_time": "2026-12-09 20:01",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187ccbdec80fda4a\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187ccbdec80fda4a\u0026thread_position=-1",
+        "message_id": "om_x100b7ea07fb36cacde6755d686c93f5",
+        "message_position": "13741",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_645903867b4e991e05f954b3ad38292f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刲炎先生",
+          "sender_type": "user",
+          "tenant_key": "13e172e48e4f1758"
+        },
+        "thread_id": "omt_187ccbdec80fda4a",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n抽奖入口不固定，通常跟着具体活动的公告走，得先确认你指的是哪一个。\n\n目前能查到最近的一期是 TRAE 社区 12 月 1 日发布的「社区焕新亮相」福利活动，这类活动的规则和入口都写在对应活动帖里，可以先到 TRAE 社区论坛查看：🔗 [https://forum.trae.cn/](https://forum.trae.cn/)\n\n你说的抽奖是社区这期活动，还是客户端（比如 TRAE IDE / TRAE Work）里弹出来的某个活动？告诉我是哪个，我再帮你定位具体入口。\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796817689019fdbddc0200130688ec59cb53af00004577a0ab · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 20:01",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187ccbdec80fda4a\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187ccbdec80fda4a\u0026thread_position=0",
+            "message_id": "om_x100b7ea07f6f9ca0c1ea2e1738ce944",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187ccbdec80fda4a",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 20:02",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "@刲炎先生 哪个活动呢",
+            "create_time": "2026-12-09 20:17",
+            "deleted": false,
+            "mentions": [
+              {
+                "id": "ou_645903867b4e991e05f954b3ad38292f",
+                "key": "@_user_1",
+                "name": "刲炎先生"
+              }
+            ],
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187ccbdec80fda4a\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187ccbdec80fda4a\u0026thread_position=1",
+            "message_id": "om_x100b7ea0232dd8acb0e72a838a85e87",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_f66233ee586f17ab9817ff3c41de6505",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "高旋",
+              "sender_i18n_names": {
+                "en_us": "Xuan Gao",
+                "zh_cn": "高旋"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187ccbdec80fda4a",
+            "thread_message_position": "1",
+            "update_time": "2026-12-09 20:17",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "飞书会议和抖音、视频号直播间",
+            "create_time": "2026-12-09 20:38",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187ccbdec80fda4a\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187ccbdec80fda4a\u0026thread_position=2",
+            "message_id": "om_x100b7ea0f50aacb0ce5c2027b515a8b",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "吴于飞",
+              "sender_i18n_names": {
+                "en_us": "Yufei Wu",
+                "zh_cn": "吴于飞"
+              },
+              "sender_type": "user",
+              "tenant_key": "736588c9260f175d"
+            },
+            "thread_id": "omt_187ccbdec80fda4a",
+            "thread_message_position": "2",
+            "updated": false
+          }
+        ],
+        "updated": false
+      },
+      {
+        "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+        "content": "下半场教材：https://bytedance.larkoffice.com/docx/RtHrdw4EKoEXdVxut7HcQhCQnL2\n上课链接：[TRAE 官方训练营第四期第一节](https://vc.larkoffice.com/j/932951569)\n课程结束还有一波积分抽奖哦～",
+        "create_time": "2026-12-09 20:38",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cc367c88f1b7d\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cc367c88f1b7d\u0026thread_position=-1",
+        "message_id": "om_x100b7ea0f42364a0cd1d7bfa9069efa",
+        "message_position": "13742",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_be6596d0943e67e9c82918b84b0af18c",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "吴于飞",
+          "sender_i18n_names": {
+            "en_us": "Yufei Wu",
+            "zh_cn": "吴于飞"
+          },
+          "sender_type": "user",
+          "tenant_key": "736588c9260f175d"
+        },
+        "thread_id": "omt_187cc367c88f1b7d",
+        "thread_message_position": "-1",
+        "thread_replies": [
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "\u003ccard\u003e\n收到～下半场教材和上课链接都记下了，课程结束还有积分抽奖。祝大家上课顺利，抽奖好运！\n---\n💡 更多使用问题请转移至 [TRAE 官方社区「帮助与支持」板块](https://forum.trae.cn/c/7-category/7) 发帖询问 \n · 021796819887642fdbddc02001300932d59cb53af0000104b3c8d · \n[已解决]\n[更多问题请到「官方社区」提问](https://forum.trae.cn/c/7-category/7)\n\u003c/card\u003e",
+            "create_time": "2026-12-09 20:38",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cc367c88f1b7d\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cc367c88f1b7d\u0026thread_position=0",
+            "message_id": "om_x100b7ea0f5c6dcb4dd57598ff2283a0",
+            "message_position": "-3",
+            "msg_type": "interactive",
+            "sender": {
+              "id": "cli_a9c7f80599f8dbc4",
+              "id_type": "app_id",
+              "is_agent": false,
+              "name": "TRAE问答小助手",
+              "open_bot_id": "ou_dfae499a31a17e270c3cc86c7275f2bd",
+              "sender_i18n_names": {
+                "en_us": "TRAE问答小助手",
+                "zh_cn": "TRAE问答小助手"
+              },
+              "sender_type": "app",
+              "tenant_key": "15d6d1e6e508d75e"
+            },
+            "thread_id": "omt_187cc367c88f1b7d",
+            "thread_message_position": "0",
+            "update_time": "2026-12-09 20:38",
+            "updated": true
+          },
+          {
+            "chat_id": "oc_116045b976a58256400df3e6c4a57c1b",
+            "content": "[奋斗]",
+            "create_time": "2026-12-09 20:46",
+            "deleted": false,
+            "message_app_link": "https://applink.feishu.cn/client/thread/open?open_chat_id=oc_116045b976a58256400df3e6c4a57c1b\u0026open_thread_id=omt_187cc367c88f1b7d\u0026openchatid=oc_116045b976a58256400df3e6c4a57c1b\u0026openthreadid=omt_187cc367c88f1b7d\u0026thread_position=1",
+            "message_id": "om_x100b7ea0958718a4c34097608f6a277",
+            "message_position": "-3",
+            "msg_type": "text",
+            "sender": {
+              "id": "ou_9bbc9e6748819d1b67a2a032f4a2be59",
+              "id_type": "open_id",
+              "is_agent": false,
+              "name": "余廷",
+              "sender_i18n_names": {
+                "zh_cn": "余廷"
+              },
+              "sender_type": "user",
+              "tenant_key": "1b95db1bb926d75f"
+            },
+            "thread_id": "omt_187cc367c88f1b7d",
+            "thread_message_position": "1",
+            "updated": false
+          }
+        ],
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 13
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 13
+    }
+  }
+}

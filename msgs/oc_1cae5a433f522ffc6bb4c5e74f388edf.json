@@ -1,0 +1,234 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🌏 全球早盘前瞻 · 12-09\"\u003e\n**2026-12-09 08:50 全球早盘前瞻**\n\n**🇺🇸 隔夜美股**\n- **VIX 恐慌指数** 21.84（-1.41%）\n- **中概互联ETF(KWEB)** 数据缺失**🇪🇺 隔夜欧股**\n\n**🛢️ 大宗商品与汇率**\n\n**🏦 债券收益率**\n- **美债10Y** 5.012%\n- **中债10Y** 1.551%**🧭 开盘预判（条件式参考）**\n- 隔夜美股数据缺失，无法给出开盘参考**📋 量化筛选观察池（上一交易日收盘数据，开盘参考）**\n筛选时点 2026-12-08 15:10 ｜ 全量通过 **101** 只，展示评分前 **10** 只：\n1. **大华股份**（002236·计算机设备）评分 4.03 ｜ 高共识 ｜ 命中 S02,S04,S06,S11,S16,S19收盘 15.05，支撑 13.37 / 压力 16.11，ATR参考止损 14.25 / 止盈 16.25\n2. **海油发展**（600968·油服工程）评分 3.97 ｜ 高共识 ｜ 命中 S02,S04,S06,S11,S16,S17,S19,S23收盘 4.49，支撑 3.82 / 压力 4.5，ATR参考止损 4.23 / 止盈 4.88\n3. **山西汾酒**（600809·白酒Ⅱ）评分 3.95 ｜ 高共识 ｜ 命中 S02,S04,S06,S08,S09,S16,S17,S19,S22收盘 159.83，支撑 108.15 / 压力 160.0，ATR参考止损 148.69 / 止盈 176.54\n4. **江苏金租**（600901·多元金融）评分 3.95 ｜ 高共识 ｜ 命中 S04,S06,S09,S11,S16,S17,S19,S23收盘 8.05，支撑 6.61 / 压力 8.1，ATR参考止损 7.65 / 止盈 8.65\n5. **中国长城**（000066·计算机设备）评分 3.94 ｜ 高共识 ｜ 命中 S01,S02,S04,S05,S16,S19,S22收盘 14.55，支撑 10.26 / 压力 16.32，ATR参考止损 13.13 / 止盈 16.68\n6. **上港集团**（600018·航运港口）评分 3.88 ｜ 高共识 ｜ 命中 S04,S06,S09,S11,S16,S17,S19,S23收盘 6.02，支撑 5.28 / 压力 6.02，ATR参考止损 5.74 / 止盈 6.44\n7. **泸州老窖**（000568·白酒Ⅱ）评分 3.79 ｜ 高共识 ｜ 命中 S02,S04,S06,S08,S16,S17,S19,S23收盘 88.1，支撑 67.79 / 压力 88.72，ATR参考止损 82.74 / 止盈 96.14\n8. **中远海控**（601919·航运港口）评分 3.71 ｜ 高共识 ｜ 命中 S04,S06,S11,S16,S17,S19,S23收盘 18.15，支撑 15.47 / 压力 18.2，ATR参考止损 17.35 / 止盈 19.35\n9. **青岛港**（601298·航运港口）评分 3.68 ｜ 高共识 ｜ 命中 S04,S06,S11,S16,S17,S19,S23收盘 10.5，支撑 9.0 / 压力 10.68，ATR参考止损 9.98 / 止盈 11.28\n10. **成都银行**（601838·银行Ⅱ）评分 3.65 ｜ 高共识 ｜ 命中 S04,S06,S09,S11,S16,S17,S23收盘 21.47，支撑 18.28 / 压力 21.48，ATR参考止损 20.59 / 止盈 22.79\u003e 📋 以上为多策略量化引擎的客观规则筛选结果（数据截至筛选时点），**不构成投资建议，不构成任何买入/卖出指令**。候选池为市值前500只抽样，可能遗漏中等市值标的。止损/止盈位为历史波动率（ATR）参考，非收益承诺。请结合自身风险承受能力独立决策。\u003e 📌 数据能力说明：北向资金实时净额自2024-08起已停止公开披露；龙虎榜/涨停池接口（datacenter-web/push2ex）在当前网络被URL过滤策略拦截。相关栏目以可得数据替代或如实缺省。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:50",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=731",
+        "message_id": "om_x100b7ebe12791ca0c4a00fb7659865e",
+        "message_position": "731",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🟡 黄色预警汇总 · 12-09 10:26\"\u003e\n**2026-12-09 10:26 触发 1 条预警**\n\n🟡 **[院线]** 行业板块 院线 +3.92%\n\n**⚠️ 风险提示**：以上为规则触发的客观数据预警，请结合盘面独立判断。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 10:26",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=732",
+        "message_id": "om_x100b7ebf8a9700a0c4228856abb073b",
+        "message_position": "732",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🟠 橙色预警 · 12-09 11:26\"\u003e\n**2026-12-09 11:26 触发 1 条预警**\n\n🟠 **[sector]** 行业板块 院线 +4.83%（领涨：横店影视）\n\n**⚠️ 风险提示**：以上为规则触发的客观数据预警，请结合盘面独立判断。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 11:26",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=733",
+        "message_id": "om_x100b7eb8ebd840b0df2a2c46b39f62f",
+        "message_position": "733",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🟡 黄色预警汇总 · 12-09 11:26\"\u003e\n**2026-12-09 11:26 触发 2 条预警**\n\n🟡 **[林业Ⅲ]** 行业板块 林业Ⅲ +3.06%\n🟡 **[院线]** 行业板块 院线 +3.52%\n\n**⚠️ 风险提示**：以上为规则触发的客观数据预警，请结合盘面独立判断。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 11:26",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=734",
+        "message_id": "om_x100b7eb8ebefb0a4c3072a28fd4cf18",
+        "message_position": "734",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🟡 黄色预警汇总 · 12-09 13:57\"\u003e\n**2026-12-09 13:57 触发 1 条预警**\n\n🟡 **[院线]** 行业板块 院线 +3.00%\n\n**⚠️ 风险提示**：以上为规则触发的客观数据预警，请结合盘面独立判断。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 13:57",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=735",
+        "message_id": "om_x100b7eba92bae0bcc389298dc0b5832",
+        "message_position": "735",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🟡 黄色预警汇总 · 12-09 14:56\"\u003e\n**2026-12-09 14:56 触发 1 条预警**\n\n🟡 **[院线]** 行业板块 院线 +3.03%\n\n**⚠️ 风险提示**：以上为规则触发的客观数据预警，请结合盘面独立判断。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 14:56",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=736",
+        "message_id": "om_x100b7ebbf684dcb8c3863bb21621f77",
+        "message_position": "736",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"📕 A股收盘日报 · 12-09\"\u003e\n**2026-12-09 A股收盘日报**\n\n**📈 全天指数表现**\n\n💰 成交额数据缺失\n\n🚦 涨跌停统计（近似口径）：涨停 **0** 家 / 跌停 **0** 家\n\n**🏭 行业板块**\n- 板块数据缺失**📋 今日量化筛选观察池（多策略规则筛选）**\n- （本次筛选数据缺省：引擎未运行或运行失败，如实标注，不编造结果）\u003e 📌 数据能力说明：北向资金实时净额自2024-08起已停止公开披露；龙虎榜/涨停池接口（datacenter-web/push2ex）在当前网络被URL过滤策略拦截。相关栏目以可得数据替代或如实缺省。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 15:10",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=737",
+        "message_id": "om_x100b7ebba01c28acde3ce8fe99314e2",
+        "message_position": "737",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🇭🇰 港股收盘速报 · 12-09\"\u003e\n**2026-12-09 港股收盘速报**\n\n**🇨🇳 中概/南向参考**\u003e 📌 数据能力说明：北向资金实时净额自2024-08起已停止公开披露；龙虎榜/涨停池接口（datacenter-web/push2ex）在当前网络被URL过滤策略拦截。相关栏目以可得数据替代或如实缺省。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 16:15",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=738",
+        "message_id": "om_x100b7ea4afca34a8df0b3316d4274d6",
+        "message_position": "738",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_1cae5a433f522ffc6bb4c5e74f388edf",
+        "content": "\u003ccard title=\"🌆 美股盘前速递 · 12-09\"\u003e\n**2026-12-09 21:30 美股盘前速递**\n\n**🇺🇸 上一交易日美股收盘**\n- **VIX** 22.01（+0.17%）**🇪🇺 欧股盘中**\n\n**🛢️ 大宗与汇率**\n\n**🇨🇳 中概股盘前参考（上一交易日收盘）**\u003e 📌 美股盘前实时数据在当前公开通道受限，以上为最近收盘口径。\u003e 以上为公开行情数据的客观整理，不构成投资建议。股市有风险，投资需谨慎。数据来源：东方财富/新浪/CNBC/腾讯公开接口，延迟约3-5分钟。\n\u003c/card\u003e",
+        "create_time": "2026-12-09 21:30",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_1cae5a433f522ffc6bb4c5e74f388edf\u0026position=739",
+        "message_id": "om_x100b7ea130fe38a4df68f673bc32557",
+        "message_position": "739",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 9
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 9
+    }
+  }
+}

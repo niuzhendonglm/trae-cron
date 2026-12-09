@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_6301620ba391166ee6f42dbaf2c66b03",
+        "content": "\u003ccard title=\"【在制任务令健康度晨报-2026/12/09】\"\u003e\n早上好！\n通报2026/12/09在制任务令健康度信息如下：\n🖼️ Image(img_key:img_v3_02187_596e42f8-4218-423c-8234-eb192d0328eg)\nMES刷新时间：2026/12/09 08:00\n---\n更多预警信息请点击链接查看~~~\n[更多详情](https://inovance.feishu.cn/app/U2gZbBbuJaIQMOsBjPvcxgz6nlh?pageId=pgeuWvecbDUlMLSA\u0026ccm_open_type=im_card_workflow_button)\n[用户体验建议](https://inovance.feishu.cn/share/base/form/shrcni55A1V4hMYPMxj8mZ93RMc?ccm_open_type=im_card_workflow_button)\n---\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:30",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_6301620ba391166ee6f42dbaf2c66b03\u0026position=627",
+        "message_id": "om_x100b7ebe5ac2c4a4c0c77f9bb4d516c",
+        "message_position": "627",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9edcf84be389cb0",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "【济南工厂】任务令健康度预警程序",
+          "open_bot_id": "ou_7437c43bd541ff8a3ea1f077d03f8c27",
+          "sender_i18n_names": {
+            "en_us": "【济南工厂】任务令健康度预警程序",
+            "ja_jp": "【济南工厂】任务令健康度预警程序",
+            "zh_cn": "【济南工厂】任务令健康度预警程序"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}

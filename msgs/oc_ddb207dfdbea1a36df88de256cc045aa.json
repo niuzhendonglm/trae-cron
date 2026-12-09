@@ -1,0 +1,228 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "\u003cfile key=\"file_v3_00187_257bad0e-c7f4-4556-bc45-1a4fcc6a135g\" name=\"ISC AI使能规划（2026-2027）_v1.5.pptx\"/\u003e",
+        "create_time": "2026-12-09 11:05",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=206",
+        "message_id": "om_x100b7eb8163318a0c08be09f1acfe7e",
+        "message_position": "206",
+        "msg_type": "file",
+        "sender": {
+          "id": "ou_e41d7538c671ace94d83136352e71f91",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何荣福",
+          "sender_i18n_names": {
+            "en_us": "herongfu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "\u003cp\u003e振东，我有个问题，一直卡在这里，这次我们的订单异常AI项目，上线的都是ETO场景的，是订单驱动，为啥好多订单OMS系统里面会存在库存供应呢？\u003c/p\u003e",
+        "create_time": "2026-12-09 14:19",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=207",
+        "message_id": "om_x100b7ebb7ecc48a4b34d975133a3f34",
+        "message_position": "207",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "@牛振东",
+        "create_time": "2026-12-09 14:19",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_635008cc2affc45d23de666f2e7e7446",
+            "key": "@_user_1",
+            "name": "牛振东"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=208",
+        "message_id": "om_x100b7ebb7eb95cb4b0819854c5fa96c",
+        "message_position": "208",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:19",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "我们AI 这边是怎么区分哪些产品是ETO的产品的？",
+        "create_time": "2026-12-09 14:20",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=209",
+        "message_id": "om_x100b7ebb7c9bd160ce72c69854bc268",
+        "message_position": "209",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "ETO的产品不应该都是工单供应吗",
+        "create_time": "2026-12-09 14:21",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=210",
+        "message_id": "om_x100b7ebb76f51cb0cd1a92fedcbce02",
+        "message_position": "210",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_12812c1a73cd277651c05fb1d2192e92",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何洁",
+          "sender_i18n_names": {
+            "en_us": "hejie"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:21",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "OMS里面是通用逻辑，不区分是不是ETO场景",
+        "create_time": "2026-12-09 14:43",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=211",
+        "message_id": "om_x100b7ebbc73740bcc380fb6992976fa",
+        "message_position": "211",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 14:43",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "![Image](img_v3_02187_5fc8d35c-98ca-431f-a609-a30ff340683g)\n看看，南京工业AI团队的成绩！好像iFG平台，在本体建模和agent开发上，还是不错的啊！",
+        "create_time": "2026-12-09 15:27",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=212",
+        "message_id": "om_x100b7ea4616694bcde3f18e5bd8feb9",
+        "message_position": "212",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_e41d7538c671ace94d83136352e71f91",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何荣福",
+          "sender_i18n_names": {
+            "en_us": "herongfu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "何老师，这个就是我们的需求呀，老万那边发个感谢信方便明年合作",
+        "create_time": "2026-12-09 15:40",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=213",
+        "message_id": "om_x100b7ea4130b70bcc304a26b4fc2456",
+        "message_position": "213",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 15:40",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_ddb207dfdbea1a36df88de256cc045aa",
+        "content": "哈哈，嗯呢",
+        "create_time": "2026-12-09 15:43",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_ddb207dfdbea1a36df88de256cc045aa\u0026position=214",
+        "message_id": "om_x100b7ea426b2a8a8c34a9f35fc3d830",
+        "message_position": "214",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_e41d7538c671ace94d83136352e71f91",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "何荣福",
+          "sender_i18n_names": {
+            "en_us": "herongfu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 9
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 9
+    }
+  }
+}

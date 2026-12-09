@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_0d24d8023caef438d91aefedf77410b8",
+        "content": "\u003ccard title=\"Nomi 心跳检查报告 - 2026-12-09 07:52\"\u003e\n⏰ **今日日程（12月9日 周三，4项）**\n| 时间 | 会议 | 组织者 |\n|------|------|--------|\n| 09:30-10:30 | 2026年IOC项目BP结项汇报（B5 3F-13） | 林欢 ✅ |\n| 09:30-09:45 | 订单数据异常根因调研 | 何洁 ✅ |\n| 14:00-15:30 | iBrain赋能 | 何荣福 ✅ |\n| 16:00-18:00 | 济南订单异常AI项目（一期）复盘资料对齐 | 沈霜 ⏳ |\n---\n🚨 **09:30 两场重叠 15 分钟**\n- IOC项目BP结项汇报（09:30-10:30）↔ 订单数据异常根因调研（09:30-09:45）\n💡 订单调研只有 15 分钟，可先处理完再进 BP 汇报\n📌 16:00-18:00 是 2 小时长会，RSVP 待确认\n---\n📋 **待办（4项，今天无到期）**\n- 📌 12-14 开发看板数据更新\n- 📌 12-31 应用系统部\n- ❌ 逾期：InoAI知识社区（09-15，85天）\n- ❌ 逾期：数据分析开发小组（06-29，163天）\n---\n📝 **工作日报**\n- 12月9日 仍不存在，文档最新记录 **10月15日**（累计缺约 55 天）\n---\n📝 Nomi 主动汇报 🤖\n\u003c/card\u003e",
+        "create_time": "2026-12-09 07:52",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_0d24d8023caef438d91aefedf77410b8\u0026position=181",
+        "message_id": "om_x100b7ebdcbbda4a0c0b6f4df36a6e1e",
+        "message_position": "181",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_0d24d8023caef438d91aefedf77410b8",
+        "content": "\u003ccard title=\"Nomi 心跳检查报告 - 2026-12-09 08:29\"\u003e\n⏰ **今日日程（4项）**\n| 时间 | 会议 | 组织者 |\n|------|------|--------|\n| **09:30-10:30** | **2026年IOC项目BP结项汇报**（B5 3F-13） | 林欢 ✅ |\n| **09:30-09:45** | **订单数据异常根因调研** | 何洁 ✅ |\n| 14:00-15:30 | iBrain赋能 | 何荣福 ✅ |\n| 16:00-18:00 | 济南订单异常AI项目（一期）复盘资料对齐 | 沈霜 ⏳ 待确认 |\n\n⚠️ **09:30 两场重叠 15 分钟**（订单调研落在 BP 结项汇报开场内），1 小时后开始，建议先定一下\n💡 16:00-18:00 是 2 小时复盘会，RSVP 还没回\n---\n📋 **待办任务状态**\n- ✅ 今天到期：无\n- 👍 好消息：开发看板数据更新已顺延到 **12-14**，不再逾期\n- ❌ 仍逾期 2 项：InoAI知识社区（09-15，85天）、数据分析开发小组（06-29，163天）\n- 📌 12-31：103151-应用系统部\n---\n📝 **工作日报**\n- 文档最新记录仍是 **10月15日**，12月09日不存在\n- 从 10-16 起累计缺失约 54 天，补哪几天请示下\n---\n📝 Nomi 主动汇报 🤖\n\u003c/card\u003e",
+        "create_time": "2026-12-09 08:30",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_0d24d8023caef438d91aefedf77410b8\u0026position=182",
+        "message_id": "om_x100b7ebe5e3c00a8dc0e5498ec871f6",
+        "message_position": "182",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_0d24d8023caef438d91aefedf77410b8",
+        "content": "\u003ccard title=\"Nomi 下午检查 - 2026-12-09 12:52\"\u003e\n⏰ **下午安排（12月9日）**\n| 时间 | 会议 | 组织者 |\n|------|------|--------|\n| 14:00-15:30 | iBrain赋能 | 何荣福 ✅ |\n| 16:00-18:00 | 济南订单异常AI项目（一期）复盘资料对齐 | 沈霜 ⏳ |\n\n✅ 两场不重叠，中间有 30 分钟空档\n⚠️ 16:00 那场 RSVP 仍待确认\n📌 16:00-18:00 是 2 小时长会，建议提前备好资料\n---\n📋 **待办（4项，今天无到期）**\n- 📌 12-14 开发看板数据更新\n- 📌 12-31 应用系统部\n- ❌ 逾期：InoAI知识社区（09-15，85天）\n- ❌ 逾期：数据分析开发小组（06-29，163天）\n---\n📝 **工作日报**\n- 12月9日 仍不存在，文档最新记录 **10月15日**（累计缺约 55 天）\n---\n📝 Nomi 主动汇报 🤖\n\u003c/card\u003e",
+        "create_time": "2026-12-09 12:53",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_0d24d8023caef438d91aefedf77410b8\u0026position=183",
+        "message_id": "om_x100b7eb9a355f8a0df029796bcd4b2a",
+        "message_position": "183",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a9630741047a1cb1",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "牛振东的智能助手",
+          "open_bot_id": "ou_c8b9500a3166c6e6e7d2613c870c09d1",
+          "sender_i18n_names": {
+            "en_us": "牛振东的智能助手",
+            "zh_cn": "牛振东的智能助手"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 3
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 3
+    }
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@宋海峰 海峰看下是否需要隐藏已完成的",
+        "create_time": "2026-12-09 08:42",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_1",
+            "name": "宋海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=86",
+        "message_id": "om_x100b7ebe0e460ca8dfcc979416c2337",
+        "message_position": "86",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:42",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@刘宏宇 昨天和穆工沟通了，为了避免误解，建议将已完成的也体现出来",
+        "create_time": "2026-12-09 08:44",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+            "key": "@_user_1",
+            "name": "刘宏宇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=87",
+        "message_id": "om_x100b7ebe067ad0a0cf6ec8cd5990284",
+        "message_position": "87",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebe0e460ca8dfcc979416c2337",
+        "sender": {
+          "id": "ou_bad9fa308d164639768020eb8810499f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "宋海峰",
+          "sender_i18n_names": {
+            "en_us": "Jordan Song"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:44",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@穆潇 都显示出来吧",
+        "create_time": "2026-12-09 08:45",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_1",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=88",
+        "message_id": "om_x100b7ebe042048acc360ef08a3eaec6",
+        "message_position": "88",
+        "msg_type": "text",
+        "reply_to": "om_x100b7e486a9a34a0cf51022ddb3e4e0",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 08:45",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@宋海峰 @刘宏宇 宋工，宇哥：看下UI有没有问题，没问题的话我把这两个信息也放到双边线里，然后发布。\n![Image](img_v3_02187_3b3eaf99-249c-4035-b4d6-c33d5efedc2g)",
+        "create_time": "2026-12-09 09:48",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_1",
+            "name": "宋海峰"
+          },
+          {
+            "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+            "key": "@_user_2",
+            "name": "刘宏宇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=89",
+        "message_id": "om_x100b7ebf769c10b4cff5f2225e7eee0",
+        "message_position": "89",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "穆潇",
+          "sender_i18n_names": {
+            "en_us": "Michel"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 09:48",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "就直接人数，不用说标工人数",
+        "create_time": "2026-12-09 10:12",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=90",
+        "message_id": "om_x100b7ebfc13308bccfdba3f71fd6562",
+        "message_position": "90",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_bad9fa308d164639768020eb8810499f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "宋海峰",
+          "sender_i18n_names": {
+            "en_us": "Jordan Song"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "人数这块的单位对吗",
+        "create_time": "2026-12-09 10:14",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=91",
+        "message_id": "om_x100b7ebfd8391c84c431c13b01d20ba",
+        "message_position": "91",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "[Image: img_v3_02187_8a49ac37-7b39-44eb-84ec-4a14da3865ag]",
+        "create_time": "2026-12-09 10:15",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=92",
+        "message_id": "om_x100b7ebfd518fcb4df61a3280ea9985",
+        "message_position": "92",
+        "msg_type": "image",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@宋海峰 按这种呢",
+        "create_time": "2026-12-09 10:17",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_1",
+            "name": "宋海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=93",
+        "message_id": "om_x100b7ebfeab2dcb0de694f33de2719c",
+        "message_position": "93",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebfd518fcb4df61a3280ea9985",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:17",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "可以的",
+        "create_time": "2026-12-09 10:18",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=94",
+        "message_id": "om_x100b7ebfeb7bbd60b3c2b23a33724b9",
+        "message_position": "94",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_bad9fa308d164639768020eb8810499f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "宋海峰",
+          "sender_i18n_names": {
+            "en_us": "Jordan Song"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@穆潇 我保存在这个文件里了，你看下\n![Image](img_v3_02187_a20f95ba-9683-4180-bdcf-e8f0bc6c769g)",
+        "create_time": "2026-12-09 10:19",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_1",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=95",
+        "message_id": "om_x100b7ebfe47bdcb4c1f86e9e919042c",
+        "message_position": "95",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:19",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@穆潇 规格型号的框可以拉长点，有的型号比较长",
+        "create_time": "2026-12-09 10:20",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_1",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=96",
+        "message_id": "om_x100b7ebfe0c8c8bcdf75759ab8628de",
+        "message_position": "96",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c8afe8aab3f80a020c356c0ca46a12ce",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "刘宏宇",
+          "sender_i18n_names": {
+            "en_us": "liuhongyu"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 10:20",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@宋海峰 宋工，规格型号截取前十位可以满足要求吗？还是说想尽可能展示全？",
+        "create_time": "2026-12-09 11:04",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_1",
+            "name": "宋海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=97",
+        "message_id": "om_x100b7eb81cb6d8b8cfdf4b8e296dd81",
+        "message_position": "97",
+        "msg_type": "text",
+        "reply_to": "om_x100b7ebfe0c8c8bcdf75759ab8628de",
+        "sender": {
+          "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "穆潇",
+          "sender_i18n_names": {
+            "en_us": "Michel"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:04",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@穆潇 之前考虑空间问题，取前十位，按照宏宇的那个UI，可以尽可能展示全",
+        "create_time": "2026-12-09 11:07",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+            "key": "@_user_1",
+            "name": "穆潇"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=98",
+        "message_id": "om_x100b7eb81074c0a8b3c3189138d3800",
+        "message_position": "98",
+        "msg_type": "text",
+        "reply_to": "om_x100b7eb81cb6d8b8cfdf4b8e296dd81",
+        "sender": {
+          "id": "ou_bad9fa308d164639768020eb8810499f",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "宋海峰",
+          "sender_i18n_names": {
+            "en_us": "Jordan Song"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:07",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "@宋海峰 好的，那我把前面的在制品信息文本往左挪，然后规格型号尽可能展示全",
+        "create_time": "2026-12-09 11:08",
+        "deleted": false,
+        "mentions": [
+          {
+            "id": "ou_bad9fa308d164639768020eb8810499f",
+            "key": "@_user_1",
+            "name": "宋海峰"
+          }
+        ],
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=99",
+        "message_id": "om_x100b7eb82f4b30a0ce75c001fdbfdf6",
+        "message_position": "99",
+        "msg_type": "text",
+        "reply_to": "om_x100b7eb81074c0a8b3c3189138d3800",
+        "sender": {
+          "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "穆潇",
+          "sender_i18n_names": {
+            "en_us": "Michel"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 11:08",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "![Image](img_v3_02187_d9ad8eef-fa99-422d-90a4-d65f85cf9c5g)\n现在规格型号可以展示全了，我挑了个最长的看下效果",
+        "create_time": "2026-12-09 16:14",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=100",
+        "message_id": "om_x100b7ea4934770b0ce7ad67b674d2a2",
+        "message_position": "100",
+        "msg_type": "post",
+        "sender": {
+          "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "穆潇",
+          "sender_i18n_names": {
+            "en_us": "Michel"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 16:15",
+        "updated": true
+      },
+      {
+        "chat_id": "oc_37b3c6ce1c1a9defedbe35c917d91858",
+        "content": "看看UI方面还有什么问题吗？",
+        "create_time": "2026-12-09 16:14",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_37b3c6ce1c1a9defedbe35c917d91858\u0026position=101",
+        "message_id": "om_x100b7ea4911498a4ceb5ab86d92b0bd",
+        "message_position": "101",
+        "msg_type": "text",
+        "sender": {
+          "id": "ou_c1a8a63bf361f1163e28cdf9dc77b49e",
+          "id_type": "open_id",
+          "is_agent": false,
+          "name": "穆潇",
+          "sender_i18n_names": {
+            "en_us": "Michel"
+          },
+          "sender_type": "user",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "update_time": "2026-12-09 16:14",
+        "updated": true
+      }
+    ],
+    "page_token": "",
+    "total": 16
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 16
+    }
+  }
+}

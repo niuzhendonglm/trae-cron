@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "messages": [
+      {
+        "chat_id": "oc_c8be723e7f371a1bff116b79aeace20b",
+        "content": "\u003ccard title=\"认准电压电流，搞定AI拨码与屏蔽\"\u003e\n🖼️ Image(img_key:img_v3_02187_8dcb18df-9c30-4136-b2f6-b9de5fc96a6g)\n尊敬的 牛振东，您好！\n有新课程上传到平台上，您可以去学习哦！\n课程名称：变频器模拟量输入AI\n点击查看详情，非常感谢您的支持！\n\u003c/card\u003e",
+        "create_time": "2026-12-09 09:30",
+        "deleted": false,
+        "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_c8be723e7f371a1bff116b79aeace20b\u0026position=596",
+        "message_id": "om_x100b7ebebf20c0a4b0ec7c0b1441b2e",
+        "message_position": "596",
+        "msg_type": "interactive",
+        "sender": {
+          "id": "cli_a3d26fefa57b500c",
+          "id_type": "app_id",
+          "is_agent": false,
+          "name": "汇川学习平台",
+          "open_bot_id": "ou_5538a2a790f012608248626e01a89e03",
+          "sender_i18n_names": {
+            "en_us": "INOVANCE ACADEMY",
+            "zh_cn": "汇川学习平台"
+          },
+          "sender_type": "app",
+          "tenant_key": "2cdb9633accfd75d"
+        },
+        "updated": false
+      }
+    ],
+    "page_token": "",
+    "total": 1
+  },
+  "meta": {
+    "pagination": {
+      "complete": true,
+      "pages": 1,
+      "items": 1
+    }
+  }
+}
