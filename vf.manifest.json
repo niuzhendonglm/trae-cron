@@ -1,0 +1,109 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "KezfbQ2fDaNBonskSTZcM3YVnWf",
+  "table_id": "tblrHaPTUI8x71ot",
+  "rev": 469,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "filtered_records"
+  },
+  "requested_limit": 100,
+  "records_count": 8,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/vf.ndjson",
+  "record_file_size_bytes": 6470,
+  "manifest_file": "/workspace/vf.manifest.json",
+  "columns": {
+    "AI回复": {
+      "field_id": "fldtSg9R3M",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 5,
+        "max_length": 166
+      },
+      "example": "建议以 ERP 为准核对：先在 ERP 对应模块（物料/订单等主数据）查同一对象的字段值，再与 PLM 导出结果逐字段比对；如存在差异，记录差异字段与时间点，反馈给 PLM 数据接口负责人确认同步口径，避免直接拿 PLM 数据做判定。"
+    },
+    "Answer": {
+      "field_id": "fldGVRHmev",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 166
+      },
+      "example": "ISC 领域的。"
+    },
+    "Question": {
+      "field_id": "flduTpz0TC",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 117
+      },
+      "example": "@葛士祺 葛工，AI IDE 没额度了，帮忙加些额度，感谢"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28rszLwe2ro"
+    },
+    "回复人": {
+      "field_id": "fldL8QOn5x",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "AI助手"
+    },
+    "提问人": {
+      "field_id": "fldY017GaS",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "罗尧"
+    },
+    "文本": {
+      "field_id": "fldyixshzh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 567
+      },
+      "example": "表名都是源库表名转大写加debezium后缀吗"
+    },
+    "问题日期": {
+      "field_id": "fldVyCiJ2m",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-30T08:46:00.000+08:00",
+        "max": "2026-12-30T18:50:00.000+08:00"
+      },
+      "example": "2026-12-30T08:46:00.000+08:00"
+    },
+    "问题类型": {
+      "field_id": "fldZ8OCMiW",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "运维问题"
+    }
+  }
+}
